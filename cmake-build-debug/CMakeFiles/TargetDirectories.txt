@@ -1,0 +1,3 @@
+G:/mh/game_server-develop/PhysX/cmake-build-debug/CMakeFiles/PhysX.dir
+G:/mh/game_server-develop/PhysX/cmake-build-debug/CMakeFiles/edit_cache.dir
+G:/mh/game_server-develop/PhysX/cmake-build-debug/CMakeFiles/rebuild_cache.dir
