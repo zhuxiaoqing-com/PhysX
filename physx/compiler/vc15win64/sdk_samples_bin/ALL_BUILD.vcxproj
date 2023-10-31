@@ -1,0 +1,200 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <ResolveNugetPackages>false</ResolveNugetPackages>
+  </PropertyGroup>
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="debug|x64">
+      <Configuration>debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="checked|x64">
+      <Configuration>checked</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="profile|x64">
+      <Configuration>profile</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="release|x64">
+      <Configuration>release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{B19426B4-496A-3A6A-BA7C-52E934A332A3}</ProjectGuid>
+    <Keyword>Win32Proj</Keyword>
+    <WindowsTargetPlatformVersion>10.0.17763.0</WindowsTargetPlatformVersion>
+    <Platform>x64</Platform>
+    <ProjectName>ALL_BUILD</ProjectName>
+    <VCProjectUpgraderObjectName>NoUpgrade</VCProjectUpgraderObjectName>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='debug|x64'" Label="Configuration">
+    <ConfigurationType>Utility</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v141</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='checked|x64'" Label="Configuration">
+    <ConfigurationType>Utility</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v141</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='profile|x64'" Label="Configuration">
+    <ConfigurationType>Utility</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v141</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='release|x64'" Label="Configuration">
+    <ConfigurationType>Utility</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v141</PlatformToolset>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup>
+    <_ProjectFileVersion>10.0.20506.1</_ProjectFileVersion>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='debug|x64'">$(Platform)\$(Configuration)\$(ProjectName)\</IntDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='checked|x64'">$(Platform)\$(Configuration)\$(ProjectName)\</IntDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='profile|x64'">$(Platform)\$(Configuration)\$(ProjectName)\</IntDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='release|x64'">$(Platform)\$(Configuration)\$(ProjectName)\</IntDir>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='debug|x64'">
+    <Midl>
+      <AdditionalIncludeDirectories>%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='checked|x64'">
+    <Midl>
+      <AdditionalIncludeDirectories>%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='profile|x64'">
+    <Midl>
+      <AdditionalIncludeDirectories>%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='release|x64'">
+    <Midl>
+      <AdditionalIncludeDirectories>%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <CustomBuild Include="G:\mh\game_server-develop\PhysX\physx\samples\compiler\cmake\CMakeLists.txt">
+      <Message Condition="'$(Configuration)|$(Platform)'=='debug|x64'">Building Custom Rule G:/mh/game_server-develop/PhysX/physx/samples/compiler/cmake/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='debug|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SG:/mh/game_server-develop/PhysX/physx/compiler/public -BG:/mh/game_server-develop/PhysX/physx/compiler/vc15win64 --check-stamp-file G:/mh/game_server-develop/PhysX/physx/compiler/vc15win64/sdk_samples_bin/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='debug|x64'">G:\mh\game_server-develop\PhysX\externals\cmakemodules\ConfigureFileMT.cmake;G:\mh\game_server-develop\PhysX\externals\cmakemodules\GetCompilerAndPlatform.cmake;G:\mh\game_server-develop\PhysX\externals\cmakemodules\NvidiaBuildOptions.cmake;G:\mh\game_server-develop\PhysX\externals\cmakemodules\SetOutputPaths.cmake;G:\mh\game_server-develop\PhysX\externals\targa\targa-config-version.cmake;G:\mh\game_server-develop\PhysX\externals\targa\targa-config.cmake;G:\mh\game_server-develop\PhysX\physx\samples\compiler\cmake\SampleBase.cmake;G:\mh\game_server-develop\PhysX\physx\samples\compiler\cmake\SampleFramework.cmake;G:\mh\game_server-develop\PhysX\physx\samples\compiler\cmake\SamplePlatform.cmake;G:\mh\game_server-develop\PhysX\physx\samples\compiler\cmake\SampleRenderer.cmake;G:\mh\game_server-develop\PhysX\physx\samples\compiler\cmake\Samples.cmake;G:\mh\game_server-develop\PhysX\physx\samples\compiler\cmake\SamplesToolkit.cmake;G:\mh\game_server-develop\PhysX\physx\samples\compiler\cmake\windows\CMakeLists.txt;G:\mh\game_server-develop\PhysX\physx\samples\compiler\cmake\windows\SampleBase.cmake;G:\mh\game_server-develop\PhysX\physx\samples\compiler\cmake\windows\SampleFramework.cmake;G:\mh\game_server-develop\PhysX\physx\samples\compiler\cmake\windows\SamplePlatform.cmake;G:\mh\game_server-develop\PhysX\physx\samples\compiler\cmake\windows\SampleRenderer.cmake;G:\mh\game_server-develop\PhysX\physx\samples\compiler\cmake\windows\Samples.cmake;G:\mh\game_server-develop\PhysX\physx\samples\compiler\cmake\windows\SamplesToolkit.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='debug|x64'">G:\mh\game_server-develop\PhysX\physx\compiler\vc15win64\sdk_samples_bin\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='debug|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='checked|x64'">Building Custom Rule G:/mh/game_server-develop/PhysX/physx/samples/compiler/cmake/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='checked|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SG:/mh/game_server-develop/PhysX/physx/compiler/public -BG:/mh/game_server-develop/PhysX/physx/compiler/vc15win64 --check-stamp-file G:/mh/game_server-develop/PhysX/physx/compiler/vc15win64/sdk_samples_bin/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='checked|x64'">G:\mh\game_server-develop\PhysX\externals\cmakemodules\ConfigureFileMT.cmake;G:\mh\game_server-develop\PhysX\externals\cmakemodules\GetCompilerAndPlatform.cmake;G:\mh\game_server-develop\PhysX\externals\cmakemodules\NvidiaBuildOptions.cmake;G:\mh\game_server-develop\PhysX\externals\cmakemodules\SetOutputPaths.cmake;G:\mh\game_server-develop\PhysX\externals\targa\targa-config-version.cmake;G:\mh\game_server-develop\PhysX\externals\targa\targa-config.cmake;G:\mh\game_server-develop\PhysX\physx\samples\compiler\cmake\SampleBase.cmake;G:\mh\game_server-develop\PhysX\physx\samples\compiler\cmake\SampleFramework.cmake;G:\mh\game_server-develop\PhysX\physx\samples\compiler\cmake\SamplePlatform.cmake;G:\mh\game_server-develop\PhysX\physx\samples\compiler\cmake\SampleRenderer.cmake;G:\mh\game_server-develop\PhysX\physx\samples\compiler\cmake\Samples.cmake;G:\mh\game_server-develop\PhysX\physx\samples\compiler\cmake\SamplesToolkit.cmake;G:\mh\game_server-develop\PhysX\physx\samples\compiler\cmake\windows\CMakeLists.txt;G:\mh\game_server-develop\PhysX\physx\samples\compiler\cmake\windows\SampleBase.cmake;G:\mh\game_server-develop\PhysX\physx\samples\compiler\cmake\windows\SampleFramework.cmake;G:\mh\game_server-develop\PhysX\physx\samples\compiler\cmake\windows\SamplePlatform.cmake;G:\mh\game_server-develop\PhysX\physx\samples\compiler\cmake\windows\SampleRenderer.cmake;G:\mh\game_server-develop\PhysX\physx\samples\compiler\cmake\windows\Samples.cmake;G:\mh\game_server-develop\PhysX\physx\samples\compiler\cmake\windows\SamplesToolkit.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='checked|x64'">G:\mh\game_server-develop\PhysX\physx\compiler\vc15win64\sdk_samples_bin\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='checked|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='profile|x64'">Building Custom Rule G:/mh/game_server-develop/PhysX/physx/samples/compiler/cmake/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='profile|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SG:/mh/game_server-develop/PhysX/physx/compiler/public -BG:/mh/game_server-develop/PhysX/physx/compiler/vc15win64 --check-stamp-file G:/mh/game_server-develop/PhysX/physx/compiler/vc15win64/sdk_samples_bin/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='profile|x64'">G:\mh\game_server-develop\PhysX\externals\cmakemodules\ConfigureFileMT.cmake;G:\mh\game_server-develop\PhysX\externals\cmakemodules\GetCompilerAndPlatform.cmake;G:\mh\game_server-develop\PhysX\externals\cmakemodules\NvidiaBuildOptions.cmake;G:\mh\game_server-develop\PhysX\externals\cmakemodules\SetOutputPaths.cmake;G:\mh\game_server-develop\PhysX\externals\targa\targa-config-version.cmake;G:\mh\game_server-develop\PhysX\externals\targa\targa-config.cmake;G:\mh\game_server-develop\PhysX\physx\samples\compiler\cmake\SampleBase.cmake;G:\mh\game_server-develop\PhysX\physx\samples\compiler\cmake\SampleFramework.cmake;G:\mh\game_server-develop\PhysX\physx\samples\compiler\cmake\SamplePlatform.cmake;G:\mh\game_server-develop\PhysX\physx\samples\compiler\cmake\SampleRenderer.cmake;G:\mh\game_server-develop\PhysX\physx\samples\compiler\cmake\Samples.cmake;G:\mh\game_server-develop\PhysX\physx\samples\compiler\cmake\SamplesToolkit.cmake;G:\mh\game_server-develop\PhysX\physx\samples\compiler\cmake\windows\CMakeLists.txt;G:\mh\game_server-develop\PhysX\physx\samples\compiler\cmake\windows\SampleBase.cmake;G:\mh\game_server-develop\PhysX\physx\samples\compiler\cmake\windows\SampleFramework.cmake;G:\mh\game_server-develop\PhysX\physx\samples\compiler\cmake\windows\SamplePlatform.cmake;G:\mh\game_server-develop\PhysX\physx\samples\compiler\cmake\windows\SampleRenderer.cmake;G:\mh\game_server-develop\PhysX\physx\samples\compiler\cmake\windows\Samples.cmake;G:\mh\game_server-develop\PhysX\physx\samples\compiler\cmake\windows\SamplesToolkit.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='profile|x64'">G:\mh\game_server-develop\PhysX\physx\compiler\vc15win64\sdk_samples_bin\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='profile|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='release|x64'">Building Custom Rule G:/mh/game_server-develop/PhysX/physx/samples/compiler/cmake/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='release|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SG:/mh/game_server-develop/PhysX/physx/compiler/public -BG:/mh/game_server-develop/PhysX/physx/compiler/vc15win64 --check-stamp-file G:/mh/game_server-develop/PhysX/physx/compiler/vc15win64/sdk_samples_bin/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='release|x64'">G:\mh\game_server-develop\PhysX\externals\cmakemodules\ConfigureFileMT.cmake;G:\mh\game_server-develop\PhysX\externals\cmakemodules\GetCompilerAndPlatform.cmake;G:\mh\game_server-develop\PhysX\externals\cmakemodules\NvidiaBuildOptions.cmake;G:\mh\game_server-develop\PhysX\externals\cmakemodules\SetOutputPaths.cmake;G:\mh\game_server-develop\PhysX\externals\targa\targa-config-version.cmake;G:\mh\game_server-develop\PhysX\externals\targa\targa-config.cmake;G:\mh\game_server-develop\PhysX\physx\samples\compiler\cmake\SampleBase.cmake;G:\mh\game_server-develop\PhysX\physx\samples\compiler\cmake\SampleFramework.cmake;G:\mh\game_server-develop\PhysX\physx\samples\compiler\cmake\SamplePlatform.cmake;G:\mh\game_server-develop\PhysX\physx\samples\compiler\cmake\SampleRenderer.cmake;G:\mh\game_server-develop\PhysX\physx\samples\compiler\cmake\Samples.cmake;G:\mh\game_server-develop\PhysX\physx\samples\compiler\cmake\SamplesToolkit.cmake;G:\mh\game_server-develop\PhysX\physx\samples\compiler\cmake\windows\CMakeLists.txt;G:\mh\game_server-develop\PhysX\physx\samples\compiler\cmake\windows\SampleBase.cmake;G:\mh\game_server-develop\PhysX\physx\samples\compiler\cmake\windows\SampleFramework.cmake;G:\mh\game_server-develop\PhysX\physx\samples\compiler\cmake\windows\SamplePlatform.cmake;G:\mh\game_server-develop\PhysX\physx\samples\compiler\cmake\windows\SampleRenderer.cmake;G:\mh\game_server-develop\PhysX\physx\samples\compiler\cmake\windows\Samples.cmake;G:\mh\game_server-develop\PhysX\physx\samples\compiler\cmake\windows\SamplesToolkit.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='release|x64'">G:\mh\game_server-develop\PhysX\physx\compiler\vc15win64\sdk_samples_bin\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='release|x64'">false</LinkObjects>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="G:\mh\game_server-develop\PhysX\physx\compiler\vc15win64\ZERO_CHECK.vcxproj">
+      <Project>{9D9C65C8-9B8E-37B0-9802-E4F3ED9FAAF9}</Project>
+      <Name>ZERO_CHECK</Name>
+      <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </ProjectReference>
+    <ProjectReference Include="G:\mh\game_server-develop\PhysX\physx\compiler\vc15win64\sdk_samples_bin\SampleBase.vcxproj">
+      <Project>{FF3F3BC7-727B-3BE4-A05F-1ACC0057322B}</Project>
+      <Name>SampleBase</Name>
+    </ProjectReference>
+    <ProjectReference Include="G:\mh\game_server-develop\PhysX\physx\compiler\vc15win64\sdk_samples_bin\SampleFramework.vcxproj">
+      <Project>{42347EE4-349E-3E9C-B24B-2392BD80C5DB}</Project>
+      <Name>SampleFramework</Name>
+    </ProjectReference>
+    <ProjectReference Include="G:\mh\game_server-develop\PhysX\physx\compiler\vc15win64\sdk_samples_bin\SamplePlatform.vcxproj">
+      <Project>{77539164-8FEF-39E0-9DE4-7B4628A5AEB4}</Project>
+      <Name>SamplePlatform</Name>
+    </ProjectReference>
+    <ProjectReference Include="G:\mh\game_server-develop\PhysX\physx\compiler\vc15win64\sdk_samples_bin\SampleRenderer.vcxproj">
+      <Project>{F700A9FE-44AA-3480-8E40-76BDE10B489E}</Project>
+      <Name>SampleRenderer</Name>
+    </ProjectReference>
+    <ProjectReference Include="G:\mh\game_server-develop\PhysX\physx\compiler\vc15win64\sdk_samples_bin\SampleToolkit.vcxproj">
+      <Project>{01EF2F16-6EDB-339A-8388-3D7378E05563}</Project>
+      <Name>SampleToolkit</Name>
+    </ProjectReference>
+    <ProjectReference Include="G:\mh\game_server-develop\PhysX\physx\compiler\vc15win64\sdk_samples_bin\Samples.vcxproj">
+      <Project>{A56B8B93-6CB2-35F0-A29E-67D820F76578}</Project>
+      <Name>Samples</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

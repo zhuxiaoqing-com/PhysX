@@ -1,0 +1,13 @@
+﻿  Building Custom Rule G:/mh/game_server-develop/PhysX/physx/source/compiler/cmake/CMakeLists.txt
+  PxProfileEventImpl.cpp
+  PxPvd.cpp
+  PxPvdDataStream.cpp
+  PxPvdDefaultFileTransport.cpp
+  PxPvdDefaultSocketTransport.cpp
+  PxPvdImpl.cpp
+  PxPvdMemClient.cpp
+  PxPvdObjectModelMetaData.cpp
+  PxPvdObjectRegistrar.cpp
+  PxPvdProfileZoneClient.cpp
+  PxPvdUserRenderer.cpp
+  PhysXPvdSDK.vcxproj -> G:\mh\game_server-develop\PhysX\physx\bin\win.x86_64.vc141.mt\checked\PhysXPvdSDK_static_64.lib

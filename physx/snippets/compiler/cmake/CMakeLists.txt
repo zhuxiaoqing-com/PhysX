@@ -85,7 +85,7 @@ SET(SOURCE_DISTRO_FILE_LIST "")
 SET(SNIPPETS_LIST Articulation BVHStructure ContactModification ContactReport ContactReportCCD ConvexMeshCreate
 	CustomJoint CustomProfiler DeformableMesh HelloWorld ImmediateArticulation ImmediateMode Joint MBP MultiThreading
 	PrunerSerialization RaycastCCD Serialization SplitFetchResults 
-	SplitSim Stepper ToleranceScale TriangleMeshCreate Triggers)
+	SplitSim Stepper ToleranceScale TriangleMeshCreate Triggers HelloWorld_my)
 	
 LIST(APPEND SNIPPETS_LIST ${PLATFORM_SNIPPETS_LIST})
 		

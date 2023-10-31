@@ -1,0 +1,5 @@
+﻿  Building Custom Rule G:/mh/game_server-develop/PhysX/physx/snippets/compiler/cmake/CMakeLists.txt
+  ClassicMain.cpp
+  SnippetHelloWorld.cpp
+  SnippetHelloWorldRender.cpp
+  SnippetHelloWorld.vcxproj -> G:\mh\game_server-develop\PhysX\physx\bin\win.x86_64.vc141.mt\checked\SnippetHelloWorld_64.exe

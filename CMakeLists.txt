@@ -2034,4 +2034,4 @@ add_executable(PhysX
         pxshared/include/foundation/PxUnionCast.h
         pxshared/include/foundation/PxVec2.h
         pxshared/include/foundation/PxVec3.h
-        pxshared/include/foundation/PxVec4.h)
+        pxshared/include/foundation/PxVec4.h physx/snippets/HelloWorld_my/SnippetHelloWorld.cpp)

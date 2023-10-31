@@ -1,0 +1,475 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="debug|x64">
+      <Configuration>debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="checked|x64">
+      <Configuration>checked</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="profile|x64">
+      <Configuration>profile</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="release|x64">
+      <Configuration>release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{A56B8B93-6CB2-35F0-A29E-67D820F76578}</ProjectGuid>
+    <Keyword>Win32Proj</Keyword>
+    <WindowsTargetPlatformVersion>10.0.17763.0</WindowsTargetPlatformVersion>
+    <Platform>x64</Platform>
+    <ProjectName>Samples</ProjectName>
+    <VCProjectUpgraderObjectName>NoUpgrade</VCProjectUpgraderObjectName>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v141</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='checked|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v141</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='profile|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v141</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v141</PlatformToolset>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup>
+    <_ProjectFileVersion>10.0.20506.1</_ProjectFileVersion>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='debug|x64'">G:\mh\game_server-develop\PhysX\physx\bin\win.x86_64.vc141.mt\debug\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='debug|x64'">Samples.dir\debug\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='debug|x64'">Samples_64</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='debug|x64'">.exe</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='debug|x64'">true</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='debug|x64'">true</GenerateManifest>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='checked|x64'">G:\mh\game_server-develop\PhysX\physx\bin\win.x86_64.vc141.mt\checked\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='checked|x64'">Samples.dir\checked\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='checked|x64'">Samples_64</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='checked|x64'">.exe</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='checked|x64'">true</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='checked|x64'">true</GenerateManifest>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='profile|x64'">G:\mh\game_server-develop\PhysX\physx\bin\win.x86_64.vc141.mt\profile\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='profile|x64'">Samples.dir\profile\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='profile|x64'">Samples_64</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='profile|x64'">.exe</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='profile|x64'">true</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='profile|x64'">true</GenerateManifest>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='release|x64'">G:\mh\game_server-develop\PhysX\physx\bin\win.x86_64.vc141.mt\release\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='release|x64'">Samples.dir\release\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='release|x64'">Samples_64</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='release|x64'">.exe</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='release|x64'">false</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='release|x64'">true</GenerateManifest>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='debug|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>G:\mh\game_server-develop\PhysX\physx\include;G:\mh\game_server-develop\PhysX\physx\samples\samplecctsharedcode;G:\mh\game_server-develop\PhysX\physx\samples\samplebase;G:\mh\game_server-develop\PhysX\physx\samples\sampleframework\framework\include;G:\mh\game_server-develop\PhysX\physx\samples\sampleframework\renderer\include;G:\mh\game_server-develop\PhysX\physx\samples\sampleframework\platform\include;G:\mh\game_server-develop\PhysX\physx\source\common\include;G:\mh\game_server-develop\PhysX\physx\source\common\src;G:\mh\game_server-develop\PhysX\physx\source\geomutils\include;G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\contact;G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\common;G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\convex;G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\distance;G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\gjk;G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\intersection;G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\mesh;G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\hf;G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\pcm;G:\mh\game_server-develop\PhysX\physx\source\PhysXVehicle\src;G:\mh\game_server-develop\PhysX\physx\samples\pxtoolkit\include;G:\mh\game_server-develop\PhysX\physx\..\pxshared\include;G:\mh\game_server-develop\PhysX\physx\source\foundation\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /d2Zi+</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>UninitializedLocalUsageCheck</BasicRuntimeChecks>
+      <BufferSecurityCheck>false</BufferSecurityCheck>
+      <CallingConvention>Cdecl</CallingConvention>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <DisableSpecificWarnings>4514;4820;4127;4710;4711;4577;4996;4245;4512;4996;4244;4100;4456;4189;4505;4389</DisableSpecificWarnings>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <FloatingPointModel>Fast</FloatingPointModel>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <OmitFramePointers>true</OmitFramePointers>
+      <Optimization>Disabled</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RuntimeLibrary>MultiThreadedDebug</RuntimeLibrary>
+      <RuntimeTypeInfo>false</RuntimeTypeInfo>
+      <StringPooling>true</StringPooling>
+      <TreatWarningAsError>true</TreatWarningAsError>
+      <UseFullPaths>false</UseFullPaths>
+      <WarningLevel>Level4</WarningLevel>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);_DEBUG;WIN32;WIN64;_CRT_SECURE_NO_DEPRECATE;_CRT_NONSTDC_NO_DEPRECATE;_WINSOCK_DEPRECATED_NO_WARNINGS;_HAS_EXCEPTIONS=0;PX_DEBUG=1;PX_CHECKED=1;PX_NVTX=0;PX_SUPPORT_PVD=1;CMAKE_INTDIR="debug"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_DEBUG;WIN64;_CRT_SECURE_NO_DEPRECATE;_CRT_NONSTDC_NO_DEPRECATE;_WINSOCK_DEPRECATED_NO_WARNINGS;_HAS_EXCEPTIONS=0;PX_DEBUG=1;PX_CHECKED=1;PX_NVTX=0;PX_SUPPORT_PVD=1;CMAKE_INTDIR=\"debug\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>G:\mh\game_server-develop\PhysX\physx\include;G:\mh\game_server-develop\PhysX\physx\samples\samplecctsharedcode;G:\mh\game_server-develop\PhysX\physx\samples\samplebase;G:\mh\game_server-develop\PhysX\physx\samples\sampleframework\framework\include;G:\mh\game_server-develop\PhysX\physx\samples\sampleframework\renderer\include;G:\mh\game_server-develop\PhysX\physx\samples\sampleframework\platform\include;G:\mh\game_server-develop\PhysX\physx\source\common\include;G:\mh\game_server-develop\PhysX\physx\source\common\src;G:\mh\game_server-develop\PhysX\physx\source\geomutils\include;G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\contact;G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\common;G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\convex;G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\distance;G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\gjk;G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\intersection;G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\mesh;G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\hf;G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\pcm;G:\mh\game_server-develop\PhysX\physx\source\PhysXVehicle\src;G:\mh\game_server-develop\PhysX\physx\samples\pxtoolkit\include;G:\mh\game_server-develop\PhysX\physx\..\pxshared\include;G:\mh\game_server-develop\PhysX\physx\source\foundation\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>G:\mh\game_server-develop\PhysX\physx\include;G:\mh\game_server-develop\PhysX\physx\samples\samplecctsharedcode;G:\mh\game_server-develop\PhysX\physx\samples\samplebase;G:\mh\game_server-develop\PhysX\physx\samples\sampleframework\framework\include;G:\mh\game_server-develop\PhysX\physx\samples\sampleframework\renderer\include;G:\mh\game_server-develop\PhysX\physx\samples\sampleframework\platform\include;G:\mh\game_server-develop\PhysX\physx\source\common\include;G:\mh\game_server-develop\PhysX\physx\source\common\src;G:\mh\game_server-develop\PhysX\physx\source\geomutils\include;G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\contact;G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\common;G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\convex;G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\distance;G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\gjk;G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\intersection;G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\mesh;G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\hf;G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\pcm;G:\mh\game_server-develop\PhysX\physx\source\PhysXVehicle\src;G:\mh\game_server-develop\PhysX\physx\samples\pxtoolkit\include;G:\mh\game_server-develop\PhysX\physx\..\pxshared\include;G:\mh\game_server-develop\PhysX\physx\source\foundation\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Link>
+      <AdditionalDependencies>G:\mh\game_server-develop\PhysX\physx\bin\win.x86_64.vc141.mt\debug\SampleBase_static_64.lib;G:\mh\game_server-develop\PhysX\physx\bin\win.x86_64.vc141.mt\debug\SamplePlatform_static_64.lib;G:\mh\game_server-develop\PhysX\physx\bin\win.x86_64.vc141.mt\debug\SampleFramework_static_64.lib;G:\mh\game_server-develop\PhysX\physx\bin\win.x86_64.vc141.mt\debug\SampleRenderer_static_64.lib;G:\mh\game_server-develop\PhysX\physx\bin\win.x86_64.vc141.mt\debug\SamplesToolkit_static_64.lib;G:\mh\game_server-develop\PhysX\physx\bin\win.x86_64.vc141.mt\debug\PhysXPvdSDK_static_64.lib;G:\mh\game_server-develop\PhysX\physx\bin\win.x86_64.vc141.mt\debug\PhysXVehicle_static_64.lib;G:\mh\game_server-develop\PhysX\physx\bin\win.x86_64.vc141.mt\debug\PhysXCharacterKinematic_static_64.lib;G:\mh\game_server-develop\PhysX\physx\bin\win.x86_64.vc141.mt\debug\PhysXExtensions_static_64.lib;G:\mh\game_server-develop\PhysX\physx\bin\win.x86_64.vc141.mt\debug\PhysXCooking_64.lib;G:\mh\game_server-develop\PhysX\physx\bin\win.x86_64.vc141.mt\debug\SamplesToolkit_static_64.lib;Winmm.lib;G:\mh\game_server-develop\PhysX\physx\bin\win.x86_64.vc141.mt\debug\PhysXExtensions_static_64.lib;G:\mh\game_server-develop\PhysX\physx\bin\win.x86_64.vc141.mt\debug\PhysX_64.lib;G:\mh\game_server-develop\PhysX\physx\bin\win.x86_64.vc141.mt\debug\PhysXPvdSDK_static_64.lib;G:\mh\game_server-develop\PhysX\physx\bin\win.x86_64.vc141.mt\debug\PhysXCommon_64.lib;G:\mh\game_server-develop\PhysX\physx\bin\win.x86_64.vc141.mt\debug\PhysXFoundation_64.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImportLibrary>G:/mh/game_server-develop/PhysX/physx/bin/win.x86_64.vc141.mt/debug/Samples_64.lib</ImportLibrary>
+      <ProgramDataBaseFile>G:/mh/game_server-develop/PhysX/physx/bin/win.x86_64.vc141.mt/debug/Samples_64.pdb</ProgramDataBaseFile>
+      <SubSystem>Console</SubSystem>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='checked|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>G:\mh\game_server-develop\PhysX\physx\include;G:\mh\game_server-develop\PhysX\physx\samples\samplecctsharedcode;G:\mh\game_server-develop\PhysX\physx\samples\samplebase;G:\mh\game_server-develop\PhysX\physx\samples\sampleframework\framework\include;G:\mh\game_server-develop\PhysX\physx\samples\sampleframework\renderer\include;G:\mh\game_server-develop\PhysX\physx\samples\sampleframework\platform\include;G:\mh\game_server-develop\PhysX\physx\source\common\include;G:\mh\game_server-develop\PhysX\physx\source\common\src;G:\mh\game_server-develop\PhysX\physx\source\geomutils\include;G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\contact;G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\common;G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\convex;G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\distance;G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\gjk;G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\intersection;G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\mesh;G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\hf;G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\pcm;G:\mh\game_server-develop\PhysX\physx\source\PhysXVehicle\src;G:\mh\game_server-develop\PhysX\physx\samples\pxtoolkit\include;G:\mh\game_server-develop\PhysX\physx\..\pxshared\include;G:\mh\game_server-develop\PhysX\physx\source\foundation\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /d2Zi+</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BufferSecurityCheck>false</BufferSecurityCheck>
+      <CallingConvention>Cdecl</CallingConvention>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <DisableSpecificWarnings>4514;4820;4127;4710;4711;4577;4996;4245;4512;4996;4244;4100;4456;4189;4505;4389</DisableSpecificWarnings>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <FloatingPointModel>Fast</FloatingPointModel>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <OmitFramePointers>true</OmitFramePointers>
+      <Optimization>MaxSpeed</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
+      <RuntimeTypeInfo>false</RuntimeTypeInfo>
+      <StringPooling>true</StringPooling>
+      <TreatWarningAsError>true</TreatWarningAsError>
+      <UseFullPaths>false</UseFullPaths>
+      <WarningLevel>Level4</WarningLevel>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);_HAS_ITERATOR_DEBUGGING=0;_ITERATOR_DEBUG_LEVEL=0;NDEBUG;WIN32;WIN64;_CRT_SECURE_NO_DEPRECATE;_CRT_NONSTDC_NO_DEPRECATE;_WINSOCK_DEPRECATED_NO_WARNINGS;_HAS_EXCEPTIONS=0;PX_CHECKED=1;PX_NVTX=0;PX_SUPPORT_PVD=1;CMAKE_INTDIR="checked"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_HAS_ITERATOR_DEBUGGING=0;_ITERATOR_DEBUG_LEVEL=0;NDEBUG;WIN64;_CRT_SECURE_NO_DEPRECATE;_CRT_NONSTDC_NO_DEPRECATE;_WINSOCK_DEPRECATED_NO_WARNINGS;_HAS_EXCEPTIONS=0;PX_CHECKED=1;PX_NVTX=0;PX_SUPPORT_PVD=1;CMAKE_INTDIR=\"checked\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>G:\mh\game_server-develop\PhysX\physx\include;G:\mh\game_server-develop\PhysX\physx\samples\samplecctsharedcode;G:\mh\game_server-develop\PhysX\physx\samples\samplebase;G:\mh\game_server-develop\PhysX\physx\samples\sampleframework\framework\include;G:\mh\game_server-develop\PhysX\physx\samples\sampleframework\renderer\include;G:\mh\game_server-develop\PhysX\physx\samples\sampleframework\platform\include;G:\mh\game_server-develop\PhysX\physx\source\common\include;G:\mh\game_server-develop\PhysX\physx\source\common\src;G:\mh\game_server-develop\PhysX\physx\source\geomutils\include;G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\contact;G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\common;G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\convex;G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\distance;G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\gjk;G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\intersection;G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\mesh;G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\hf;G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\pcm;G:\mh\game_server-develop\PhysX\physx\source\PhysXVehicle\src;G:\mh\game_server-develop\PhysX\physx\samples\pxtoolkit\include;G:\mh\game_server-develop\PhysX\physx\..\pxshared\include;G:\mh\game_server-develop\PhysX\physx\source\foundation\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>G:\mh\game_server-develop\PhysX\physx\include;G:\mh\game_server-develop\PhysX\physx\samples\samplecctsharedcode;G:\mh\game_server-develop\PhysX\physx\samples\samplebase;G:\mh\game_server-develop\PhysX\physx\samples\sampleframework\framework\include;G:\mh\game_server-develop\PhysX\physx\samples\sampleframework\renderer\include;G:\mh\game_server-develop\PhysX\physx\samples\sampleframework\platform\include;G:\mh\game_server-develop\PhysX\physx\source\common\include;G:\mh\game_server-develop\PhysX\physx\source\common\src;G:\mh\game_server-develop\PhysX\physx\source\geomutils\include;G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\contact;G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\common;G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\convex;G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\distance;G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\gjk;G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\intersection;G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\mesh;G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\hf;G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\pcm;G:\mh\game_server-develop\PhysX\physx\source\PhysXVehicle\src;G:\mh\game_server-develop\PhysX\physx\samples\pxtoolkit\include;G:\mh\game_server-develop\PhysX\physx\..\pxshared\include;G:\mh\game_server-develop\PhysX\physx\source\foundation\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Link>
+      <AdditionalDependencies>G:\mh\game_server-develop\PhysX\physx\bin\win.x86_64.vc141.mt\checked\SampleBase_static_64.lib;G:\mh\game_server-develop\PhysX\physx\bin\win.x86_64.vc141.mt\checked\SamplePlatform_static_64.lib;G:\mh\game_server-develop\PhysX\physx\bin\win.x86_64.vc141.mt\checked\SampleFramework_static_64.lib;G:\mh\game_server-develop\PhysX\physx\bin\win.x86_64.vc141.mt\checked\SampleRenderer_static_64.lib;G:\mh\game_server-develop\PhysX\physx\bin\win.x86_64.vc141.mt\checked\SamplesToolkit_static_64.lib;G:\mh\game_server-develop\PhysX\physx\bin\win.x86_64.vc141.mt\checked\PhysXPvdSDK_static_64.lib;G:\mh\game_server-develop\PhysX\physx\bin\win.x86_64.vc141.mt\checked\PhysXVehicle_static_64.lib;G:\mh\game_server-develop\PhysX\physx\bin\win.x86_64.vc141.mt\checked\PhysXCharacterKinematic_static_64.lib;G:\mh\game_server-develop\PhysX\physx\bin\win.x86_64.vc141.mt\checked\PhysXExtensions_static_64.lib;G:\mh\game_server-develop\PhysX\physx\bin\win.x86_64.vc141.mt\checked\PhysXCooking_64.lib;G:\mh\game_server-develop\PhysX\physx\bin\win.x86_64.vc141.mt\checked\SamplesToolkit_static_64.lib;Winmm.lib;G:\mh\game_server-develop\PhysX\physx\bin\win.x86_64.vc141.mt\checked\PhysXExtensions_static_64.lib;G:\mh\game_server-develop\PhysX\physx\bin\win.x86_64.vc141.mt\checked\PhysX_64.lib;G:\mh\game_server-develop\PhysX\physx\bin\win.x86_64.vc141.mt\checked\PhysXPvdSDK_static_64.lib;G:\mh\game_server-develop\PhysX\physx\bin\win.x86_64.vc141.mt\checked\PhysXCommon_64.lib;G:\mh\game_server-develop\PhysX\physx\bin\win.x86_64.vc141.mt\checked\PhysXFoundation_64.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+      <GenerateDebugInformation>false</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImportLibrary>G:/mh/game_server-develop/PhysX/physx/bin/win.x86_64.vc141.mt/checked/Samples_64.lib</ImportLibrary>
+      <ProgramDataBaseFile>G:/mh/game_server-develop/PhysX/physx/bin/win.x86_64.vc141.mt/checked/Samples_64.pdb</ProgramDataBaseFile>
+      <SubSystem>Console</SubSystem>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='profile|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>G:\mh\game_server-develop\PhysX\physx\include;G:\mh\game_server-develop\PhysX\physx\samples\samplecctsharedcode;G:\mh\game_server-develop\PhysX\physx\samples\samplebase;G:\mh\game_server-develop\PhysX\physx\samples\sampleframework\framework\include;G:\mh\game_server-develop\PhysX\physx\samples\sampleframework\renderer\include;G:\mh\game_server-develop\PhysX\physx\samples\sampleframework\platform\include;G:\mh\game_server-develop\PhysX\physx\source\common\include;G:\mh\game_server-develop\PhysX\physx\source\common\src;G:\mh\game_server-develop\PhysX\physx\source\geomutils\include;G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\contact;G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\common;G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\convex;G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\distance;G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\gjk;G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\intersection;G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\mesh;G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\hf;G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\pcm;G:\mh\game_server-develop\PhysX\physx\source\PhysXVehicle\src;G:\mh\game_server-develop\PhysX\physx\samples\pxtoolkit\include;G:\mh\game_server-develop\PhysX\physx\..\pxshared\include;G:\mh\game_server-develop\PhysX\physx\source\foundation\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /d2Zi+</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BufferSecurityCheck>false</BufferSecurityCheck>
+      <CallingConvention>Cdecl</CallingConvention>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <DisableSpecificWarnings>4514;4820;4127;4710;4711;4577;4996;4245;4512;4996;4244;4100;4456;4189;4505;4389</DisableSpecificWarnings>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <FloatingPointModel>Fast</FloatingPointModel>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <OmitFramePointers>true</OmitFramePointers>
+      <Optimization>MaxSpeed</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
+      <RuntimeTypeInfo>false</RuntimeTypeInfo>
+      <StringPooling>true</StringPooling>
+      <TreatWarningAsError>true</TreatWarningAsError>
+      <UseFullPaths>false</UseFullPaths>
+      <WarningLevel>Level4</WarningLevel>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);_HAS_ITERATOR_DEBUGGING=0;_ITERATOR_DEBUG_LEVEL=0;NDEBUG;WIN32;WIN64;_CRT_SECURE_NO_DEPRECATE;_CRT_NONSTDC_NO_DEPRECATE;_WINSOCK_DEPRECATED_NO_WARNINGS;_HAS_EXCEPTIONS=0;PX_PROFILE=1;PX_NVTX=0;PX_SUPPORT_PVD=1;CMAKE_INTDIR="profile"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_HAS_ITERATOR_DEBUGGING=0;_ITERATOR_DEBUG_LEVEL=0;NDEBUG;WIN64;_CRT_SECURE_NO_DEPRECATE;_CRT_NONSTDC_NO_DEPRECATE;_WINSOCK_DEPRECATED_NO_WARNINGS;_HAS_EXCEPTIONS=0;PX_PROFILE=1;PX_NVTX=0;PX_SUPPORT_PVD=1;CMAKE_INTDIR=\"profile\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>G:\mh\game_server-develop\PhysX\physx\include;G:\mh\game_server-develop\PhysX\physx\samples\samplecctsharedcode;G:\mh\game_server-develop\PhysX\physx\samples\samplebase;G:\mh\game_server-develop\PhysX\physx\samples\sampleframework\framework\include;G:\mh\game_server-develop\PhysX\physx\samples\sampleframework\renderer\include;G:\mh\game_server-develop\PhysX\physx\samples\sampleframework\platform\include;G:\mh\game_server-develop\PhysX\physx\source\common\include;G:\mh\game_server-develop\PhysX\physx\source\common\src;G:\mh\game_server-develop\PhysX\physx\source\geomutils\include;G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\contact;G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\common;G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\convex;G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\distance;G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\gjk;G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\intersection;G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\mesh;G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\hf;G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\pcm;G:\mh\game_server-develop\PhysX\physx\source\PhysXVehicle\src;G:\mh\game_server-develop\PhysX\physx\samples\pxtoolkit\include;G:\mh\game_server-develop\PhysX\physx\..\pxshared\include;G:\mh\game_server-develop\PhysX\physx\source\foundation\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>G:\mh\game_server-develop\PhysX\physx\include;G:\mh\game_server-develop\PhysX\physx\samples\samplecctsharedcode;G:\mh\game_server-develop\PhysX\physx\samples\samplebase;G:\mh\game_server-develop\PhysX\physx\samples\sampleframework\framework\include;G:\mh\game_server-develop\PhysX\physx\samples\sampleframework\renderer\include;G:\mh\game_server-develop\PhysX\physx\samples\sampleframework\platform\include;G:\mh\game_server-develop\PhysX\physx\source\common\include;G:\mh\game_server-develop\PhysX\physx\source\common\src;G:\mh\game_server-develop\PhysX\physx\source\geomutils\include;G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\contact;G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\common;G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\convex;G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\distance;G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\gjk;G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\intersection;G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\mesh;G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\hf;G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\pcm;G:\mh\game_server-develop\PhysX\physx\source\PhysXVehicle\src;G:\mh\game_server-develop\PhysX\physx\samples\pxtoolkit\include;G:\mh\game_server-develop\PhysX\physx\..\pxshared\include;G:\mh\game_server-develop\PhysX\physx\source\foundation\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Link>
+      <AdditionalDependencies>G:\mh\game_server-develop\PhysX\physx\bin\win.x86_64.vc141.mt\profile\SampleBase_static_64.lib;G:\mh\game_server-develop\PhysX\physx\bin\win.x86_64.vc141.mt\profile\SamplePlatform_static_64.lib;G:\mh\game_server-develop\PhysX\physx\bin\win.x86_64.vc141.mt\profile\SampleFramework_static_64.lib;G:\mh\game_server-develop\PhysX\physx\bin\win.x86_64.vc141.mt\profile\SampleRenderer_static_64.lib;G:\mh\game_server-develop\PhysX\physx\bin\win.x86_64.vc141.mt\profile\SamplesToolkit_static_64.lib;G:\mh\game_server-develop\PhysX\physx\bin\win.x86_64.vc141.mt\profile\PhysXPvdSDK_static_64.lib;G:\mh\game_server-develop\PhysX\physx\bin\win.x86_64.vc141.mt\profile\PhysXVehicle_static_64.lib;G:\mh\game_server-develop\PhysX\physx\bin\win.x86_64.vc141.mt\profile\PhysXCharacterKinematic_static_64.lib;G:\mh\game_server-develop\PhysX\physx\bin\win.x86_64.vc141.mt\profile\PhysXExtensions_static_64.lib;G:\mh\game_server-develop\PhysX\physx\bin\win.x86_64.vc141.mt\profile\PhysXCooking_64.lib;G:\mh\game_server-develop\PhysX\physx\bin\win.x86_64.vc141.mt\profile\SamplesToolkit_static_64.lib;Winmm.lib;G:\mh\game_server-develop\PhysX\physx\bin\win.x86_64.vc141.mt\profile\PhysXExtensions_static_64.lib;G:\mh\game_server-develop\PhysX\physx\bin\win.x86_64.vc141.mt\profile\PhysX_64.lib;G:\mh\game_server-develop\PhysX\physx\bin\win.x86_64.vc141.mt\profile\PhysXPvdSDK_static_64.lib;G:\mh\game_server-develop\PhysX\physx\bin\win.x86_64.vc141.mt\profile\PhysXCommon_64.lib;G:\mh\game_server-develop\PhysX\physx\bin\win.x86_64.vc141.mt\profile\PhysXFoundation_64.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+      <GenerateDebugInformation>false</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImportLibrary>G:/mh/game_server-develop/PhysX/physx/bin/win.x86_64.vc141.mt/profile/Samples_64.lib</ImportLibrary>
+      <ProgramDataBaseFile>G:/mh/game_server-develop/PhysX/physx/bin/win.x86_64.vc141.mt/profile/Samples_64.pdb</ProgramDataBaseFile>
+      <SubSystem>Console</SubSystem>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='release|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>G:\mh\game_server-develop\PhysX\physx\include;G:\mh\game_server-develop\PhysX\physx\samples\samplecctsharedcode;G:\mh\game_server-develop\PhysX\physx\samples\samplebase;G:\mh\game_server-develop\PhysX\physx\samples\sampleframework\framework\include;G:\mh\game_server-develop\PhysX\physx\samples\sampleframework\renderer\include;G:\mh\game_server-develop\PhysX\physx\samples\sampleframework\platform\include;G:\mh\game_server-develop\PhysX\physx\source\common\include;G:\mh\game_server-develop\PhysX\physx\source\common\src;G:\mh\game_server-develop\PhysX\physx\source\geomutils\include;G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\contact;G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\common;G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\convex;G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\distance;G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\gjk;G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\intersection;G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\mesh;G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\hf;G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\pcm;G:\mh\game_server-develop\PhysX\physx\source\PhysXVehicle\src;G:\mh\game_server-develop\PhysX\physx\samples\pxtoolkit\include;G:\mh\game_server-develop\PhysX\physx\..\pxshared\include;G:\mh\game_server-develop\PhysX\physx\source\foundation\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /d2Zi+</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BufferSecurityCheck>false</BufferSecurityCheck>
+      <CallingConvention>Cdecl</CallingConvention>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <DisableSpecificWarnings>4514;4820;4127;4710;4711;4577;4996;4245;4512;4996;4244;4100;4456;4189;4505;4389</DisableSpecificWarnings>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <FloatingPointModel>Fast</FloatingPointModel>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <OmitFramePointers>true</OmitFramePointers>
+      <Optimization>MaxSpeed</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
+      <RuntimeTypeInfo>false</RuntimeTypeInfo>
+      <StringPooling>true</StringPooling>
+      <TreatWarningAsError>true</TreatWarningAsError>
+      <UseFullPaths>false</UseFullPaths>
+      <WarningLevel>Level4</WarningLevel>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);_HAS_ITERATOR_DEBUGGING=0;_ITERATOR_DEBUG_LEVEL=0;NDEBUG;WIN32;WIN64;_CRT_SECURE_NO_DEPRECATE;_CRT_NONSTDC_NO_DEPRECATE;_WINSOCK_DEPRECATED_NO_WARNINGS;_HAS_EXCEPTIONS=0;PX_SUPPORT_PVD=0;CMAKE_INTDIR="release"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_HAS_ITERATOR_DEBUGGING=0;_ITERATOR_DEBUG_LEVEL=0;NDEBUG;WIN64;_CRT_SECURE_NO_DEPRECATE;_CRT_NONSTDC_NO_DEPRECATE;_WINSOCK_DEPRECATED_NO_WARNINGS;_HAS_EXCEPTIONS=0;PX_SUPPORT_PVD=0;CMAKE_INTDIR=\"release\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>G:\mh\game_server-develop\PhysX\physx\include;G:\mh\game_server-develop\PhysX\physx\samples\samplecctsharedcode;G:\mh\game_server-develop\PhysX\physx\samples\samplebase;G:\mh\game_server-develop\PhysX\physx\samples\sampleframework\framework\include;G:\mh\game_server-develop\PhysX\physx\samples\sampleframework\renderer\include;G:\mh\game_server-develop\PhysX\physx\samples\sampleframework\platform\include;G:\mh\game_server-develop\PhysX\physx\source\common\include;G:\mh\game_server-develop\PhysX\physx\source\common\src;G:\mh\game_server-develop\PhysX\physx\source\geomutils\include;G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\contact;G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\common;G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\convex;G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\distance;G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\gjk;G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\intersection;G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\mesh;G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\hf;G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\pcm;G:\mh\game_server-develop\PhysX\physx\source\PhysXVehicle\src;G:\mh\game_server-develop\PhysX\physx\samples\pxtoolkit\include;G:\mh\game_server-develop\PhysX\physx\..\pxshared\include;G:\mh\game_server-develop\PhysX\physx\source\foundation\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>G:\mh\game_server-develop\PhysX\physx\include;G:\mh\game_server-develop\PhysX\physx\samples\samplecctsharedcode;G:\mh\game_server-develop\PhysX\physx\samples\samplebase;G:\mh\game_server-develop\PhysX\physx\samples\sampleframework\framework\include;G:\mh\game_server-develop\PhysX\physx\samples\sampleframework\renderer\include;G:\mh\game_server-develop\PhysX\physx\samples\sampleframework\platform\include;G:\mh\game_server-develop\PhysX\physx\source\common\include;G:\mh\game_server-develop\PhysX\physx\source\common\src;G:\mh\game_server-develop\PhysX\physx\source\geomutils\include;G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\contact;G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\common;G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\convex;G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\distance;G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\gjk;G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\intersection;G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\mesh;G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\hf;G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\pcm;G:\mh\game_server-develop\PhysX\physx\source\PhysXVehicle\src;G:\mh\game_server-develop\PhysX\physx\samples\pxtoolkit\include;G:\mh\game_server-develop\PhysX\physx\..\pxshared\include;G:\mh\game_server-develop\PhysX\physx\source\foundation\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Link>
+      <AdditionalDependencies>G:\mh\game_server-develop\PhysX\physx\bin\win.x86_64.vc141.mt\release\SampleBase_static_64.lib;G:\mh\game_server-develop\PhysX\physx\bin\win.x86_64.vc141.mt\release\SamplePlatform_static_64.lib;G:\mh\game_server-develop\PhysX\physx\bin\win.x86_64.vc141.mt\release\SampleFramework_static_64.lib;G:\mh\game_server-develop\PhysX\physx\bin\win.x86_64.vc141.mt\release\SampleRenderer_static_64.lib;G:\mh\game_server-develop\PhysX\physx\bin\win.x86_64.vc141.mt\release\SamplesToolkit_static_64.lib;G:\mh\game_server-develop\PhysX\physx\bin\win.x86_64.vc141.mt\release\PhysXPvdSDK_static_64.lib;G:\mh\game_server-develop\PhysX\physx\bin\win.x86_64.vc141.mt\release\PhysXVehicle_static_64.lib;G:\mh\game_server-develop\PhysX\physx\bin\win.x86_64.vc141.mt\release\PhysXCharacterKinematic_static_64.lib;G:\mh\game_server-develop\PhysX\physx\bin\win.x86_64.vc141.mt\release\PhysXExtensions_static_64.lib;G:\mh\game_server-develop\PhysX\physx\bin\win.x86_64.vc141.mt\release\PhysXCooking_64.lib;G:\mh\game_server-develop\PhysX\physx\bin\win.x86_64.vc141.mt\release\SamplesToolkit_static_64.lib;Winmm.lib;G:\mh\game_server-develop\PhysX\physx\bin\win.x86_64.vc141.mt\release\PhysXExtensions_static_64.lib;G:\mh\game_server-develop\PhysX\physx\bin\win.x86_64.vc141.mt\release\PhysX_64.lib;G:\mh\game_server-develop\PhysX\physx\bin\win.x86_64.vc141.mt\release\PhysXPvdSDK_static_64.lib;G:\mh\game_server-develop\PhysX\physx\bin\win.x86_64.vc141.mt\release\PhysXCommon_64.lib;G:\mh\game_server-develop\PhysX\physx\bin\win.x86_64.vc141.mt\release\PhysXFoundation_64.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+      <GenerateDebugInformation>false</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImportLibrary>G:/mh/game_server-develop/PhysX/physx/bin/win.x86_64.vc141.mt/release/Samples_64.lib</ImportLibrary>
+      <ProgramDataBaseFile>G:/mh/game_server-develop/PhysX/physx/bin/win.x86_64.vc141.mt/release/Samples_64.pdb</ProgramDataBaseFile>
+      <SubSystem>Console</SubSystem>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <CustomBuild Include="G:\mh\game_server-develop\PhysX\physx\samples\compiler\cmake\CMakeLists.txt">
+      <Message Condition="'$(Configuration)|$(Platform)'=='debug|x64'">Building Custom Rule G:/mh/game_server-develop/PhysX/physx/samples/compiler/cmake/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='debug|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SG:/mh/game_server-develop/PhysX/physx/compiler/public -BG:/mh/game_server-develop/PhysX/physx/compiler/vc15win64 --check-stamp-file G:/mh/game_server-develop/PhysX/physx/compiler/vc15win64/sdk_samples_bin/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='debug|x64'">G:\mh\game_server-develop\PhysX\externals\cmakemodules\ConfigureFileMT.cmake;G:\mh\game_server-develop\PhysX\externals\cmakemodules\GetCompilerAndPlatform.cmake;G:\mh\game_server-develop\PhysX\externals\cmakemodules\NvidiaBuildOptions.cmake;G:\mh\game_server-develop\PhysX\externals\cmakemodules\SetOutputPaths.cmake;G:\mh\game_server-develop\PhysX\externals\targa\targa-config-version.cmake;G:\mh\game_server-develop\PhysX\externals\targa\targa-config.cmake;G:\mh\game_server-develop\PhysX\physx\samples\compiler\cmake\SampleBase.cmake;G:\mh\game_server-develop\PhysX\physx\samples\compiler\cmake\SampleFramework.cmake;G:\mh\game_server-develop\PhysX\physx\samples\compiler\cmake\SamplePlatform.cmake;G:\mh\game_server-develop\PhysX\physx\samples\compiler\cmake\SampleRenderer.cmake;G:\mh\game_server-develop\PhysX\physx\samples\compiler\cmake\Samples.cmake;G:\mh\game_server-develop\PhysX\physx\samples\compiler\cmake\SamplesToolkit.cmake;G:\mh\game_server-develop\PhysX\physx\samples\compiler\cmake\windows\CMakeLists.txt;G:\mh\game_server-develop\PhysX\physx\samples\compiler\cmake\windows\SampleBase.cmake;G:\mh\game_server-develop\PhysX\physx\samples\compiler\cmake\windows\SampleFramework.cmake;G:\mh\game_server-develop\PhysX\physx\samples\compiler\cmake\windows\SamplePlatform.cmake;G:\mh\game_server-develop\PhysX\physx\samples\compiler\cmake\windows\SampleRenderer.cmake;G:\mh\game_server-develop\PhysX\physx\samples\compiler\cmake\windows\Samples.cmake;G:\mh\game_server-develop\PhysX\physx\samples\compiler\cmake\windows\SamplesToolkit.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='debug|x64'">G:\mh\game_server-develop\PhysX\physx\compiler\vc15win64\sdk_samples_bin\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='debug|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='checked|x64'">Building Custom Rule G:/mh/game_server-develop/PhysX/physx/samples/compiler/cmake/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='checked|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SG:/mh/game_server-develop/PhysX/physx/compiler/public -BG:/mh/game_server-develop/PhysX/physx/compiler/vc15win64 --check-stamp-file G:/mh/game_server-develop/PhysX/physx/compiler/vc15win64/sdk_samples_bin/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='checked|x64'">G:\mh\game_server-develop\PhysX\externals\cmakemodules\ConfigureFileMT.cmake;G:\mh\game_server-develop\PhysX\externals\cmakemodules\GetCompilerAndPlatform.cmake;G:\mh\game_server-develop\PhysX\externals\cmakemodules\NvidiaBuildOptions.cmake;G:\mh\game_server-develop\PhysX\externals\cmakemodules\SetOutputPaths.cmake;G:\mh\game_server-develop\PhysX\externals\targa\targa-config-version.cmake;G:\mh\game_server-develop\PhysX\externals\targa\targa-config.cmake;G:\mh\game_server-develop\PhysX\physx\samples\compiler\cmake\SampleBase.cmake;G:\mh\game_server-develop\PhysX\physx\samples\compiler\cmake\SampleFramework.cmake;G:\mh\game_server-develop\PhysX\physx\samples\compiler\cmake\SamplePlatform.cmake;G:\mh\game_server-develop\PhysX\physx\samples\compiler\cmake\SampleRenderer.cmake;G:\mh\game_server-develop\PhysX\physx\samples\compiler\cmake\Samples.cmake;G:\mh\game_server-develop\PhysX\physx\samples\compiler\cmake\SamplesToolkit.cmake;G:\mh\game_server-develop\PhysX\physx\samples\compiler\cmake\windows\CMakeLists.txt;G:\mh\game_server-develop\PhysX\physx\samples\compiler\cmake\windows\SampleBase.cmake;G:\mh\game_server-develop\PhysX\physx\samples\compiler\cmake\windows\SampleFramework.cmake;G:\mh\game_server-develop\PhysX\physx\samples\compiler\cmake\windows\SamplePlatform.cmake;G:\mh\game_server-develop\PhysX\physx\samples\compiler\cmake\windows\SampleRenderer.cmake;G:\mh\game_server-develop\PhysX\physx\samples\compiler\cmake\windows\Samples.cmake;G:\mh\game_server-develop\PhysX\physx\samples\compiler\cmake\windows\SamplesToolkit.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='checked|x64'">G:\mh\game_server-develop\PhysX\physx\compiler\vc15win64\sdk_samples_bin\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='checked|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='profile|x64'">Building Custom Rule G:/mh/game_server-develop/PhysX/physx/samples/compiler/cmake/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='profile|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SG:/mh/game_server-develop/PhysX/physx/compiler/public -BG:/mh/game_server-develop/PhysX/physx/compiler/vc15win64 --check-stamp-file G:/mh/game_server-develop/PhysX/physx/compiler/vc15win64/sdk_samples_bin/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='profile|x64'">G:\mh\game_server-develop\PhysX\externals\cmakemodules\ConfigureFileMT.cmake;G:\mh\game_server-develop\PhysX\externals\cmakemodules\GetCompilerAndPlatform.cmake;G:\mh\game_server-develop\PhysX\externals\cmakemodules\NvidiaBuildOptions.cmake;G:\mh\game_server-develop\PhysX\externals\cmakemodules\SetOutputPaths.cmake;G:\mh\game_server-develop\PhysX\externals\targa\targa-config-version.cmake;G:\mh\game_server-develop\PhysX\externals\targa\targa-config.cmake;G:\mh\game_server-develop\PhysX\physx\samples\compiler\cmake\SampleBase.cmake;G:\mh\game_server-develop\PhysX\physx\samples\compiler\cmake\SampleFramework.cmake;G:\mh\game_server-develop\PhysX\physx\samples\compiler\cmake\SamplePlatform.cmake;G:\mh\game_server-develop\PhysX\physx\samples\compiler\cmake\SampleRenderer.cmake;G:\mh\game_server-develop\PhysX\physx\samples\compiler\cmake\Samples.cmake;G:\mh\game_server-develop\PhysX\physx\samples\compiler\cmake\SamplesToolkit.cmake;G:\mh\game_server-develop\PhysX\physx\samples\compiler\cmake\windows\CMakeLists.txt;G:\mh\game_server-develop\PhysX\physx\samples\compiler\cmake\windows\SampleBase.cmake;G:\mh\game_server-develop\PhysX\physx\samples\compiler\cmake\windows\SampleFramework.cmake;G:\mh\game_server-develop\PhysX\physx\samples\compiler\cmake\windows\SamplePlatform.cmake;G:\mh\game_server-develop\PhysX\physx\samples\compiler\cmake\windows\SampleRenderer.cmake;G:\mh\game_server-develop\PhysX\physx\samples\compiler\cmake\windows\Samples.cmake;G:\mh\game_server-develop\PhysX\physx\samples\compiler\cmake\windows\SamplesToolkit.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='profile|x64'">G:\mh\game_server-develop\PhysX\physx\compiler\vc15win64\sdk_samples_bin\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='profile|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='release|x64'">Building Custom Rule G:/mh/game_server-develop/PhysX/physx/samples/compiler/cmake/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='release|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SG:/mh/game_server-develop/PhysX/physx/compiler/public -BG:/mh/game_server-develop/PhysX/physx/compiler/vc15win64 --check-stamp-file G:/mh/game_server-develop/PhysX/physx/compiler/vc15win64/sdk_samples_bin/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='release|x64'">G:\mh\game_server-develop\PhysX\externals\cmakemodules\ConfigureFileMT.cmake;G:\mh\game_server-develop\PhysX\externals\cmakemodules\GetCompilerAndPlatform.cmake;G:\mh\game_server-develop\PhysX\externals\cmakemodules\NvidiaBuildOptions.cmake;G:\mh\game_server-develop\PhysX\externals\cmakemodules\SetOutputPaths.cmake;G:\mh\game_server-develop\PhysX\externals\targa\targa-config-version.cmake;G:\mh\game_server-develop\PhysX\externals\targa\targa-config.cmake;G:\mh\game_server-develop\PhysX\physx\samples\compiler\cmake\SampleBase.cmake;G:\mh\game_server-develop\PhysX\physx\samples\compiler\cmake\SampleFramework.cmake;G:\mh\game_server-develop\PhysX\physx\samples\compiler\cmake\SamplePlatform.cmake;G:\mh\game_server-develop\PhysX\physx\samples\compiler\cmake\SampleRenderer.cmake;G:\mh\game_server-develop\PhysX\physx\samples\compiler\cmake\Samples.cmake;G:\mh\game_server-develop\PhysX\physx\samples\compiler\cmake\SamplesToolkit.cmake;G:\mh\game_server-develop\PhysX\physx\samples\compiler\cmake\windows\CMakeLists.txt;G:\mh\game_server-develop\PhysX\physx\samples\compiler\cmake\windows\SampleBase.cmake;G:\mh\game_server-develop\PhysX\physx\samples\compiler\cmake\windows\SampleFramework.cmake;G:\mh\game_server-develop\PhysX\physx\samples\compiler\cmake\windows\SamplePlatform.cmake;G:\mh\game_server-develop\PhysX\physx\samples\compiler\cmake\windows\SampleRenderer.cmake;G:\mh\game_server-develop\PhysX\physx\samples\compiler\cmake\windows\Samples.cmake;G:\mh\game_server-develop\PhysX\physx\samples\compiler\cmake\windows\SamplesToolkit.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='release|x64'">G:\mh\game_server-develop\PhysX\physx\compiler\vc15win64\sdk_samples_bin\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='release|x64'">false</LinkObjects>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="G:\mh\game_server-develop\PhysX\physx\samples\samplebridges\SampleBridges.cpp" />
+    <ClInclude Include="G:\mh\game_server-develop\PhysX\physx\samples\samplebridges\SampleBridges.h" />
+    <ClCompile Include="G:\mh\game_server-develop\PhysX\physx\samples\samplebridges\SampleBridgesCCT.cpp" />
+    <ClInclude Include="G:\mh\game_server-develop\PhysX\physx\samples\samplebridges\SampleBridgesInputEventIds.h" />
+    <ClInclude Include="G:\mh\game_server-develop\PhysX\physx\samples\samplebridges\SampleBridgesSettings.h" />
+    <ClCompile Include="G:\mh\game_server-develop\PhysX\physx\samples\samplecustomgravity\Planet.cpp" />
+    <ClInclude Include="G:\mh\game_server-develop\PhysX\physx\samples\samplecustomgravity\Planet.h" />
+    <ClCompile Include="G:\mh\game_server-develop\PhysX\physx\samples\samplecustomgravity\SampleCustomGravity.cpp" />
+    <ClInclude Include="G:\mh\game_server-develop\PhysX\physx\samples\samplecustomgravity\SampleCustomGravity.h" />
+    <ClCompile Include="G:\mh\game_server-develop\PhysX\physx\samples\samplecustomgravity\SampleCustomGravity_CCT.cpp" />
+    <ClCompile Include="G:\mh\game_server-develop\PhysX\physx\samples\samplecustomgravity\SampleCustomGravityBuilder.cpp" />
+    <ClCompile Include="G:\mh\game_server-develop\PhysX\physx\samples\samplecustomgravity\SampleCustomGravityCameraController.cpp" />
+    <ClInclude Include="G:\mh\game_server-develop\PhysX\physx\samples\samplecustomgravity\SampleCustomGravityCameraController.h" />
+    <ClCompile Include="G:\mh\game_server-develop\PhysX\physx\samples\samplecustomgravity\SampleCustomGravityFilterShader.cpp" />
+    <ClInclude Include="G:\mh\game_server-develop\PhysX\physx\samples\samplecustomgravity\SampleCustomGravityInputEventIds.h" />
+    <ClInclude Include="G:\mh\game_server-develop\PhysX\physx\samples\samplehelloworld\SampleHelloWorld.h" />
+    <ClCompile Include="G:\mh\game_server-develop\PhysX\physx\samples\samplehelloworld\SampleHelloWorld.cpp" />
+    <ClCompile Include="G:\mh\game_server-develop\PhysX\physx\samples\samplelargeworld\ChunkLoader.cpp" />
+    <ClInclude Include="G:\mh\game_server-develop\PhysX\physx\samples\samplelargeworld\ChunkLoader.h" />
+    <ClCompile Include="G:\mh\game_server-develop\PhysX\physx\samples\samplelargeworld\MeshBuilder.cpp" />
+    <ClInclude Include="G:\mh\game_server-develop\PhysX\physx\samples\samplelargeworld\MeshBuilder.h" />
+    <ClCompile Include="G:\mh\game_server-develop\PhysX\physx\samples\samplelargeworld\SampleLargeWorld.cpp" />
+    <ClInclude Include="G:\mh\game_server-develop\PhysX\physx\samples\samplelargeworld\SampleLargeWorld.h" />
+    <ClCompile Include="G:\mh\game_server-develop\PhysX\physx\samples\samplelargeworld\SampleLargeWorldCCT.cpp" />
+    <ClInclude Include="G:\mh\game_server-develop\PhysX\physx\samples\samplelargeworld\SampleLargeWorldInputEventIds.h" />
+    <ClCompile Include="G:\mh\game_server-develop\PhysX\physx\samples\samplenorthpole\SampleNorthPole.cpp" />
+    <ClInclude Include="G:\mh\game_server-develop\PhysX\physx\samples\samplenorthpole\SampleNorthPole.h" />
+    <ClCompile Include="G:\mh\game_server-develop\PhysX\physx\samples\samplenorthpole\SampleNorthPoleBuilder.cpp" />
+    <ClCompile Include="G:\mh\game_server-develop\PhysX\physx\samples\samplenorthpole\SampleNorthPoleCameraController.cpp" />
+    <ClInclude Include="G:\mh\game_server-develop\PhysX\physx\samples\samplenorthpole\SampleNorthPoleCameraController.h" />
+    <ClCompile Include="G:\mh\game_server-develop\PhysX\physx\samples\samplenorthpole\SampleNorthPoleCCT.cpp" />
+    <ClCompile Include="G:\mh\game_server-develop\PhysX\physx\samples\samplenorthpole\SampleNorthPoleDynamics.cpp" />
+    <ClCompile Include="G:\mh\game_server-develop\PhysX\physx\samples\samplenorthpole\SampleNorthPoleFilterShader.cpp" />
+    <ClInclude Include="G:\mh\game_server-develop\PhysX\physx\samples\samplenorthpole\SampleNorthPoleInputEventIds.h" />
+    <ClCompile Include="G:\mh\game_server-develop\PhysX\physx\samples\samplesubmarine\Crab.cpp" />
+    <ClInclude Include="G:\mh\game_server-develop\PhysX\physx\samples\samplesubmarine\Crab.h" />
+    <ClCompile Include="G:\mh\game_server-develop\PhysX\physx\samples\samplesubmarine\SampleSubmarine.cpp" />
+    <ClInclude Include="G:\mh\game_server-develop\PhysX\physx\samples\samplesubmarine\SampleSubmarine.h" />
+    <ClInclude Include="G:\mh\game_server-develop\PhysX\physx\samples\samplesubmarine\SampleSubmarineInputEventIds.h" />
+    <ClInclude Include="G:\mh\game_server-develop\PhysX\physx\samples\samplesubmarine\SubmarineCameraController.h" />
+    <ClCompile Include="G:\mh\game_server-develop\PhysX\physx\samples\samplevehicle\SampleVehicle.cpp" />
+    <ClInclude Include="G:\mh\game_server-develop\PhysX\physx\samples\samplevehicle\SampleVehicle.h" />
+    <ClCompile Include="G:\mh\game_server-develop\PhysX\physx\samples\samplevehicle\SampleVehicleDebugRender.cpp" />
+    <ClInclude Include="G:\mh\game_server-develop\PhysX\physx\samples\samplevehicle\SampleVehicleInputEventIds.h" />
+    <ClCompile Include="G:\mh\game_server-develop\PhysX\physx\samples\samplevehicle\SampleVehicleTerrain.cpp" />
+    <ClCompile Include="G:\mh\game_server-develop\PhysX\physx\samples\samplevehicle\SampleVehicle_CameraController.cpp" />
+    <ClInclude Include="G:\mh\game_server-develop\PhysX\physx\samples\samplevehicle\SampleVehicle_CameraController.h" />
+    <ClCompile Include="G:\mh\game_server-develop\PhysX\physx\samples\samplevehicle\SampleVehicle_ControlInputs.cpp" />
+    <ClInclude Include="G:\mh\game_server-develop\PhysX\physx\samples\samplevehicle\SampleVehicle_ControlInputs.h" />
+    <ClCompile Include="G:\mh\game_server-develop\PhysX\physx\samples\samplevehicle\SampleVehicle_GameLogic.cpp" />
+    <ClInclude Include="G:\mh\game_server-develop\PhysX\physx\samples\samplevehicle\SampleVehicle_GameLogic.h" />
+    <ClCompile Include="G:\mh\game_server-develop\PhysX\physx\samples\samplevehicle\SampleVehicle_SceneQuery.cpp" />
+    <ClInclude Include="G:\mh\game_server-develop\PhysX\physx\samples\samplevehicle\SampleVehicle_SceneQuery.h" />
+    <ClCompile Include="G:\mh\game_server-develop\PhysX\physx\samples\samplevehicle\SampleVehicle_VehicleController.cpp" />
+    <ClInclude Include="G:\mh\game_server-develop\PhysX\physx\samples\samplevehicle\SampleVehicle_VehicleController.h" />
+    <ClCompile Include="G:\mh\game_server-develop\PhysX\physx\samples\samplevehicle\SampleVehicle_VehicleCooking.cpp" />
+    <ClInclude Include="G:\mh\game_server-develop\PhysX\physx\samples\samplevehicle\SampleVehicle_VehicleCooking.h" />
+    <ClCompile Include="G:\mh\game_server-develop\PhysX\physx\samples\samplevehicle\SampleVehicle_VehicleManager.cpp" />
+    <ClInclude Include="G:\mh\game_server-develop\PhysX\physx\samples\samplevehicle\SampleVehicle_VehicleManager.h" />
+    <ClCompile Include="G:\mh\game_server-develop\PhysX\physx\samples\samplevehicle\SampleVehicle_WheelQueryResults.cpp" />
+    <ClInclude Include="G:\mh\game_server-develop\PhysX\physx\samples\samplevehicle\SampleVehicle_WheelQueryResults.h" />
+    <ClCompile Include="G:\mh\game_server-develop\PhysX\physx\samples\samplecctsharedcode\KinematicPlatform.cpp" />
+    <ClInclude Include="G:\mh\game_server-develop\PhysX\physx\samples\samplecctsharedcode\KinematicPlatform.h" />
+    <ClCompile Include="G:\mh\game_server-develop\PhysX\physx\samples\samplecctsharedcode\SampleCCTActor.cpp" />
+    <ClInclude Include="G:\mh\game_server-develop\PhysX\physx\samples\samplecctsharedcode\SampleCCTActor.h" />
+    <ClCompile Include="G:\mh\game_server-develop\PhysX\physx\samples\samplecctsharedcode\SampleCCTCameraController.cpp" />
+    <ClInclude Include="G:\mh\game_server-develop\PhysX\physx\samples\samplecctsharedcode\SampleCCTCameraController.h" />
+    <ClCompile Include="G:\mh\game_server-develop\PhysX\physx\samples\samplecctsharedcode\SampleCCTJump.cpp" />
+    <ClInclude Include="G:\mh\game_server-develop\PhysX\physx\samples\samplecctsharedcode\SampleCCTJump.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="G:\mh\game_server-develop\PhysX\physx\compiler\vc15win64\ZERO_CHECK.vcxproj">
+      <Project>{9D9C65C8-9B8E-37B0-9802-E4F3ED9FAAF9}</Project>
+      <Name>ZERO_CHECK</Name>
+      <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </ProjectReference>
+    <ProjectReference Include="G:\mh\game_server-develop\PhysX\physx\compiler\vc15win64\sdk_source_bin\PhysX.vcxproj">
+      <Project>{313CF037-087B-3B41-9676-81694483A37B}</Project>
+      <Name>PhysX</Name>
+    </ProjectReference>
+    <ProjectReference Include="G:\mh\game_server-develop\PhysX\physx\compiler\vc15win64\sdk_source_bin\PhysXCharacterKinematic.vcxproj">
+      <Project>{7DDE5350-37AC-3EB1-8EE6-6A24547321D2}</Project>
+      <Name>PhysXCharacterKinematic</Name>
+    </ProjectReference>
+    <ProjectReference Include="G:\mh\game_server-develop\PhysX\physx\compiler\vc15win64\sdk_source_bin\PhysXCommon.vcxproj">
+      <Project>{A3480B7A-9408-3666-84B5-0D8833E30077}</Project>
+      <Name>PhysXCommon</Name>
+    </ProjectReference>
+    <ProjectReference Include="G:\mh\game_server-develop\PhysX\physx\compiler\vc15win64\sdk_source_bin\PhysXCooking.vcxproj">
+      <Project>{19A14B8D-9195-39AB-9147-4CE5AAD58F4C}</Project>
+      <Name>PhysXCooking</Name>
+    </ProjectReference>
+    <ProjectReference Include="G:\mh\game_server-develop\PhysX\physx\compiler\vc15win64\sdk_source_bin\PhysXExtensions.vcxproj">
+      <Project>{FB1953D3-872F-317F-A056-C8670B9ED9D3}</Project>
+      <Name>PhysXExtensions</Name>
+    </ProjectReference>
+    <ProjectReference Include="G:\mh\game_server-develop\PhysX\physx\compiler\vc15win64\sdk_source_bin\PhysXFoundation.vcxproj">
+      <Project>{2428D015-A1B4-3EDE-832C-C5A23A163C15}</Project>
+      <Name>PhysXFoundation</Name>
+    </ProjectReference>
+    <ProjectReference Include="G:\mh\game_server-develop\PhysX\physx\compiler\vc15win64\sdk_source_bin\PhysXPvdSDK.vcxproj">
+      <Project>{B9A332B6-6783-3779-BFC9-789A0075CA37}</Project>
+      <Name>PhysXPvdSDK</Name>
+    </ProjectReference>
+    <ProjectReference Include="G:\mh\game_server-develop\PhysX\physx\compiler\vc15win64\sdk_source_bin\PhysXVehicle.vcxproj">
+      <Project>{07C36BBD-2F3D-3414-A4B2-D26AAAE1BAF6}</Project>
+      <Name>PhysXVehicle</Name>
+    </ProjectReference>
+    <ProjectReference Include="G:\mh\game_server-develop\PhysX\physx\compiler\vc15win64\sdk_samples_bin\SampleBase.vcxproj">
+      <Project>{FF3F3BC7-727B-3BE4-A05F-1ACC0057322B}</Project>
+      <Name>SampleBase</Name>
+    </ProjectReference>
+    <ProjectReference Include="G:\mh\game_server-develop\PhysX\physx\compiler\vc15win64\sdk_samples_bin\SampleFramework.vcxproj">
+      <Project>{42347EE4-349E-3E9C-B24B-2392BD80C5DB}</Project>
+      <Name>SampleFramework</Name>
+    </ProjectReference>
+    <ProjectReference Include="G:\mh\game_server-develop\PhysX\physx\compiler\vc15win64\sdk_samples_bin\SamplePlatform.vcxproj">
+      <Project>{77539164-8FEF-39E0-9DE4-7B4628A5AEB4}</Project>
+      <Name>SamplePlatform</Name>
+    </ProjectReference>
+    <ProjectReference Include="G:\mh\game_server-develop\PhysX\physx\compiler\vc15win64\sdk_samples_bin\SampleRenderer.vcxproj">
+      <Project>{F700A9FE-44AA-3480-8E40-76BDE10B489E}</Project>
+      <Name>SampleRenderer</Name>
+    </ProjectReference>
+    <ProjectReference Include="G:\mh\game_server-develop\PhysX\physx\compiler\vc15win64\sdk_samples_bin\SampleToolkit.vcxproj">
+      <Project>{01EF2F16-6EDB-339A-8388-3D7378E05563}</Project>
+      <Name>SampleToolkit</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

@@ -260,21 +260,35 @@ bool sweepBox_CapsuleGeom(GU_BOX_SWEEP_FUNC_PARAMS)
 	return true;	
 }
 
+/**
+ * 	return func(geom1, pose1, boxGeom, pose0, box, unitDir, distance, sweepHit, hitFlags, inflation);
+ * @param geom 被扫描的图形
+ * @param pose 位置和四元素
+ * @param boxGeom_
+ * @param boxPose_
+ * @param box
+ * @param unitDir
+ * @param distance
+ * @param sweepHit
+ * @param hitFlags
+ * @param inflation
+ * @return
+ */
 bool sweepBox_BoxGeom(GU_BOX_SWEEP_FUNC_PARAMS)
 {
 	PX_ASSERT(geom.getType() == PxGeometryType::eBOX);
 	PX_UNUSED(boxGeom_);
 
-	const PxBoxGeometry& boxGeom = static_cast<const PxBoxGeometry&>(geom);
+	const PxBoxGeometry& boxGeom = static_cast<const PxBoxGeometry&>(geom); // 被扫描的图形 geom1
 
 	const FloatV zero = FZero();
 	const Vec3V zeroV = V3Zero();
-	const Vec3V boxExtents0 = V3LoadU(boxGeom.halfExtents);
+	const Vec3V boxExtents0 = V3LoadU(boxGeom.halfExtents); // geom1
 	const Vec3V boxExtents1 = V3LoadU(box.extents);
 	const FloatV worldDist = FLoad(distance);
 	const Vec3V  unitDirV = V3LoadU(unitDir);
 
-	const PsTransformV boxTrans0 = loadTransformU(pose);
+	const PsTransformV boxTrans0 = loadTransformU(pose); // geom1
 	const PsTransformV boxTrans1 = loadTransformU(boxPose_);
 
 	const PsMatTransformV aToB(boxTrans1.transformInv(boxTrans0));
@@ -282,6 +296,7 @@ bool sweepBox_BoxGeom(GU_BOX_SWEEP_FUNC_PARAMS)
 	BoxV box0(zeroV, boxExtents0);
 	BoxV box1(zeroV, boxExtents1);
 
+    // 应该是将 方向和长度转换为 有长度的方向向量
 	//transform into b space
 	const Vec3V dir = boxTrans1.rotateInv(V3Scale(unitDirV, worldDist));
 	const bool isMtd = hitFlags & PxHitFlag::eMTD;
@@ -289,7 +304,8 @@ bool sweepBox_BoxGeom(GU_BOX_SWEEP_FUNC_PARAMS)
 	Vec3V closestA, normal;//closestA and normal is in the local space of box
 	RelativeConvex<BoxV> convexA(box0, aToB);
 	LocalConvex<BoxV> convexB(box1);
-	if(!gjkRaycastPenetration<RelativeConvex<BoxV>, LocalConvex<BoxV> >(convexA, convexB, aToB.p, zero, zeroV, dir, toi, normal, closestA, inflation, isMtd))
+	if(!gjkRaycastPenetration<RelativeConvex<BoxV>, LocalConvex<BoxV> >
+	        (convexA, convexB, aToB.p, zero, zeroV, dir, toi, normal, closestA, inflation, isMtd))
 		return false;
 	
 	sweepHit.flags = PxHitFlag::eNORMAL;

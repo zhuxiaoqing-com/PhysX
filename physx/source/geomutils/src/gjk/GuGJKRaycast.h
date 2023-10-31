@@ -57,28 +57,32 @@ namespace Gu
 	
 	*/
 	template<class ConvexA, class ConvexB>
-	bool gjkRaycast(const ConvexA& a, const ConvexB& b, const Ps::aos::Vec3VArg initialDir, const Ps::aos::FloatVArg initialLambda, const Ps::aos::Vec3VArg s, const Ps::aos::Vec3VArg r, Ps::aos::FloatV& lambda, Ps::aos::Vec3V& normal, Ps::aos::Vec3V& closestA, const PxReal _inflation)
+	bool gjkRaycast(const ConvexA& a, const ConvexB& b, const Ps::aos::Vec3VArg initialDir, const Ps::aos::FloatVArg initialLambda,
+                    const Ps::aos::Vec3VArg s, const Ps::aos::Vec3VArg r, Ps::aos::FloatV& lambda, Ps::aos::Vec3V& normal,
+                    Ps::aos::Vec3V& closestA, const PxReal _inflation)
 	{
 		PX_UNUSED(initialLambda);
 
 		using namespace Ps::aos;
 
 		const FloatV inflation = FLoad(_inflation);
-		const Vec3V zeroV = V3Zero();
-		const FloatV zero = FZero();
-		const FloatV one = FOne();
-		const BoolV bTrue = BTTTT();
+		const Vec3V zeroV = V3Zero(); // vector 0,0,0
+		const FloatV zero = FZero(); // float 0
+		const FloatV one = FOne(); //float 1
+		const BoolV bTrue = BTTTT(); // true
 
-		const FloatV maxDist = FLoad(PX_MAX_REAL);
+		const FloatV maxDist = FLoad(PX_MAX_REAL); // float 最大值
 	
 		FloatV _lambda = zero;//initialLambda;
+        // r * _lambda + s 那不是等于0吗？
 		Vec3V x = V3ScaleAdd(r, _lambda, s);
 		PxU32 size=1;
 		
 		//const Vec3V dir = V3Sub(a.getCenter(), b.getCenter());
 		const Vec3V _initialSearchDir = V3Sel(FIsGrtr(V3Dot(initialDir, initialDir), FEps()), initialDir, V3UnitX());
-		const Vec3V initialSearchDir = V3Normalize(_initialSearchDir);
+		const Vec3V initialSearchDir = V3Normalize(_initialSearchDir); // 方向 a-b b是起点 a是终点
 
+        // 方向相反 初始支撑点
 		const Vec3V initialSupportA(a.ConvexA::support(V3Neg(initialSearchDir)));
 		const Vec3V initialSupportB( b.ConvexB::support(initialSearchDir));
 		 
@@ -87,10 +91,14 @@ namespace Gu
 		Vec3V B[4] = {initialSupportB, zeroV, zeroV, zeroV}; //ConvexHull b simplex set
 		 
 
-		Vec3V v = V3Neg(Q[0]);
+		Vec3V v = V3Neg(Q[0]); // 将第一支撑点取反当做第二个朝向;其实就是 origin-Q[0]
 		Vec3V supportA = initialSupportA;
 		Vec3V supportB = initialSupportB;
 		Vec3V support = Q[0];
+        /**
+         * RelativeConvex<BoxV> convexA(box0, aToB);
+	LocalConvex<BoxV> convexB(box1);
+         */
 
 		const FloatV minMargin = FMin(a.ConvexA::getSweepMargin(), b.ConvexB::getSweepMargin());
 		const FloatV eps1 = FMul(minMargin, FLoad(0.1f));
@@ -128,9 +136,9 @@ namespace Gu
 			support = V3Sub(supportA, supportB);
 			const Vec3V w = V3Neg(support);
 			const FloatV vw = FSub(V3Dot(vNorm, w), inflationPlusEps);
-			if(FAllGrtr(vw, zero))
+			if(FAllGrtr(vw, zero)) // 检测两个support之间的长度
 			{
-				const FloatV vr = V3Dot(vNorm, r);
+				const FloatV vr = V3Dot(vNorm, r); // dot是否大于0 检测是否有效
 				if(FAllGrtrOrEq(vr, zero))
 				{
 					return false;
@@ -215,10 +223,12 @@ namespace Gu
 		inflation		:	the amount by which we inflate the swept shape. If the inflated shapes aren't initially-touching, 
 							the TOI will return the time at which both shapes are at a distance equal to inflation separated. If inflation is 0
 							the TOI will return the time at which both shapes are touching.
-	
+	gjkRaycastPenetration<RelativeConvex<BoxV>, LocalConvex<BoxV> >
+	        (convexA , convexB, aToB.p, zero, zeroV, dir, toi, normal, closestA, inflation, isMtd)
 	*/
 	template<class ConvexA, class ConvexB>
-	bool gjkRaycastPenetration(const ConvexA& a, const ConvexB& b, const Ps::aos::Vec3VArg initialDir, const Ps::aos::FloatVArg initialLambda, const Ps::aos::Vec3VArg s, const Ps::aos::Vec3VArg r, Ps::aos::FloatV& lambda, 
+	bool gjkRaycastPenetration(const ConvexA& a, const ConvexB& b, const Ps::aos::Vec3VArg initialDir, const Ps::aos::FloatVArg initialLambda,
+                               const Ps::aos::Vec3VArg s, const Ps::aos::Vec3VArg r, Ps::aos::FloatV& lambda,
 		Ps::aos::Vec3V& normal, Ps::aos::Vec3V& closestA, const PxReal _inflation, const bool initialOverlap)
 	{
 		using namespace Ps::aos;

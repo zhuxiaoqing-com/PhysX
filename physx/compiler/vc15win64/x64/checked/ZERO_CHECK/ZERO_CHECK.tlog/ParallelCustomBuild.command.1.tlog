@@ -1,0 +1,10 @@
+^G:\MH\GAME_SERVER-DEVELOP\PHYSX\PHYSX\COMPILER\VC15WIN64\CMAKEFILES\4D67D5D2698E58F1061D0035AA3EFE06\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SG:/mh/game_server-develop/PhysX/physx/compiler/public -BG:/mh/game_server-develop/PhysX/physx/compiler/vc15win64 --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file G:/mh/game_server-develop/PhysX/physx/compiler/vc15win64/PhysXSDK.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

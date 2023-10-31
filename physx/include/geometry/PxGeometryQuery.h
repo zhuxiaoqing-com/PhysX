@@ -74,8 +74,8 @@ public:
 	\li PxBoxGeometry vs. {PxSphereGeometry, PxPlaneGeometry, PxCapsuleGeometry, PxBoxGeometry, PxConvexMeshGeometry, PxTriangleMeshGeometry, PxHeightFieldGeometry}
 	\li PxConvexMeshGeometry vs. {PxSphereGeometry, PxPlaneGeometry, PxCapsuleGeometry, PxBoxGeometry, PxConvexMeshGeometry, PxTriangleMeshGeometry, PxHeightFieldGeometry}
 
-	\param[in] unitDir Normalized direction along which object geom0 should be swept
-	\param[in] maxDist Maximum sweep distance, has to be in the [0, inf) range
+	\param[in] unitDir Normalized direction along which object geom0 should be swept 沿着geom0进行扫描
+	\param[in] maxDist Maximum sweep distance, has to be in the [0, inf) range 扫描的方向
 	\param[in] geom0 The geometry object to sweep. Supported geometries are #PxSphereGeometry, #PxCapsuleGeometry, #PxBoxGeometry and #PxConvexMeshGeometry
 	\param[in] pose0 Pose of the geometry object to sweep
 	\param[in] geom1 The geometry object to test the sweep against

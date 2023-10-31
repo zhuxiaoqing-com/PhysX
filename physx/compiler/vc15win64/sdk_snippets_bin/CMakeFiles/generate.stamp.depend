@@ -1,0 +1,15 @@
+# CMake generation dependency list for this directory.
+G:/mh/game_server-develop/PhysX/externals/cmakemodules/ConfigureFileMT.cmake
+G:/mh/game_server-develop/PhysX/externals/cmakemodules/GetCompilerAndPlatform.cmake
+G:/mh/game_server-develop/PhysX/externals/cmakemodules/NvidiaBuildOptions.cmake
+G:/mh/game_server-develop/PhysX/externals/cmakemodules/SetOutputPaths.cmake
+G:/mh/game_server-develop/PhysX/physx/snippets/compiler/cmake/CMakeLists.txt
+G:/mh/game_server-develop/PhysX/physx/snippets/compiler/cmake/SnippetRender.cmake
+G:/mh/game_server-develop/PhysX/physx/snippets/compiler/cmake/SnippetTemplate.cmake
+G:/mh/game_server-develop/PhysX/physx/snippets/compiler/cmake/SnippetUtils.cmake
+G:/mh/game_server-develop/PhysX/physx/snippets/compiler/cmake/SnippetVehicleTemplate.cmake
+G:/mh/game_server-develop/PhysX/physx/snippets/compiler/cmake/windows/CMakeLists.txt
+G:/mh/game_server-develop/PhysX/physx/snippets/compiler/cmake/windows/SnippetRender.cmake
+G:/mh/game_server-develop/PhysX/physx/snippets/compiler/cmake/windows/SnippetTemplate.cmake
+G:/mh/game_server-develop/PhysX/physx/snippets/compiler/cmake/windows/SnippetUtils.cmake
+G:/mh/game_server-develop/PhysX/physx/snippets/compiler/cmake/windows/SnippetVehicleTemplate.cmake

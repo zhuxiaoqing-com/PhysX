@@ -1,0 +1,21 @@
+# CMake generation dependency list for this directory.
+G:/mh/game_server-develop/PhysX/externals/cmakemodules/ConfigureFileMT.cmake
+G:/mh/game_server-develop/PhysX/externals/cmakemodules/GetCompilerAndPlatform.cmake
+G:/mh/game_server-develop/PhysX/externals/cmakemodules/NvidiaBuildOptions.cmake
+G:/mh/game_server-develop/PhysX/externals/cmakemodules/SetOutputPaths.cmake
+G:/mh/game_server-develop/PhysX/externals/targa/targa-config-version.cmake
+G:/mh/game_server-develop/PhysX/externals/targa/targa-config.cmake
+G:/mh/game_server-develop/PhysX/physx/samples/compiler/cmake/CMakeLists.txt
+G:/mh/game_server-develop/PhysX/physx/samples/compiler/cmake/SampleBase.cmake
+G:/mh/game_server-develop/PhysX/physx/samples/compiler/cmake/SampleFramework.cmake
+G:/mh/game_server-develop/PhysX/physx/samples/compiler/cmake/SamplePlatform.cmake
+G:/mh/game_server-develop/PhysX/physx/samples/compiler/cmake/SampleRenderer.cmake
+G:/mh/game_server-develop/PhysX/physx/samples/compiler/cmake/Samples.cmake
+G:/mh/game_server-develop/PhysX/physx/samples/compiler/cmake/SamplesToolkit.cmake
+G:/mh/game_server-develop/PhysX/physx/samples/compiler/cmake/windows/CMakeLists.txt
+G:/mh/game_server-develop/PhysX/physx/samples/compiler/cmake/windows/SampleBase.cmake
+G:/mh/game_server-develop/PhysX/physx/samples/compiler/cmake/windows/SampleFramework.cmake
+G:/mh/game_server-develop/PhysX/physx/samples/compiler/cmake/windows/SamplePlatform.cmake
+G:/mh/game_server-develop/PhysX/physx/samples/compiler/cmake/windows/SampleRenderer.cmake
+G:/mh/game_server-develop/PhysX/physx/samples/compiler/cmake/windows/Samples.cmake
+G:/mh/game_server-develop/PhysX/physx/samples/compiler/cmake/windows/SamplesToolkit.cmake

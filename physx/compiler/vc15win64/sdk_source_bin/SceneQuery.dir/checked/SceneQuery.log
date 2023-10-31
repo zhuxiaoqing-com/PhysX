@@ -1,0 +1,17 @@
+﻿  Building Custom Rule G:/mh/game_server-develop/PhysX/physx/source/compiler/cmake/CMakeLists.txt
+  SqAABBPruner.cpp
+  SqAABBTree.cpp
+  SqIncrementalAABBPruner.cpp
+  SqIncrementalAABBPrunerCore.cpp
+  SqIncrementalAABBTree.cpp
+  SqAABBTreeUpdateMap.cpp
+  SqBounds.cpp
+  SqCompoundPruner.cpp
+  SqCompoundPruningPool.cpp
+  SqBucketPruner.cpp
+  SqExtendedBucketPruner.cpp
+  SqMetaData.cpp
+  SqPruningPool.cpp
+  SqPruningStructure.cpp
+  SqSceneQueryManager.cpp
+  SceneQuery.vcxproj -> G:\mh\game_server-develop\PhysX\physx\bin\win.x86_64.vc141.mt\checked\SceneQuery_static_64.lib

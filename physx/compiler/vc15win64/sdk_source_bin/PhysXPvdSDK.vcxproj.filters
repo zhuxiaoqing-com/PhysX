@@ -1,0 +1,243 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="G:\mh\game_server-develop\PhysX\physx\source\pvd\src\PxProfileEventImpl.cpp">
+      <Filter>src\src</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\mh\game_server-develop\PhysX\physx\source\pvd\src\PxPvd.cpp">
+      <Filter>src\src</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\mh\game_server-develop\PhysX\physx\source\pvd\src\PxPvdDataStream.cpp">
+      <Filter>src\src</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\mh\game_server-develop\PhysX\physx\source\pvd\src\PxPvdDefaultFileTransport.cpp">
+      <Filter>src\src</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\mh\game_server-develop\PhysX\physx\source\pvd\src\PxPvdDefaultSocketTransport.cpp">
+      <Filter>src\src</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\mh\game_server-develop\PhysX\physx\source\pvd\src\PxPvdImpl.cpp">
+      <Filter>src\src</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\mh\game_server-develop\PhysX\physx\source\pvd\src\PxPvdMemClient.cpp">
+      <Filter>src\src</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\mh\game_server-develop\PhysX\physx\source\pvd\src\PxPvdObjectModelMetaData.cpp">
+      <Filter>src\src</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\mh\game_server-develop\PhysX\physx\source\pvd\src\PxPvdObjectRegistrar.cpp">
+      <Filter>src\src</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\mh\game_server-develop\PhysX\physx\source\pvd\src\PxPvdProfileZoneClient.cpp">
+      <Filter>src\src</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\mh\game_server-develop\PhysX\physx\source\pvd\src\PxPvdUserRenderer.cpp">
+      <Filter>src\src</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="G:\mh\game_server-develop\PhysX\physx\include\pvd\PxPvd.h">
+      <Filter>include</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\mh\game_server-develop\PhysX\physx\include\pvd\PxPvdTransport.h">
+      <Filter>include</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\mh\game_server-develop\PhysX\physx\source\filebuf\include\PsAsciiConversion.h">
+      <Filter>filebuf\include</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\mh\game_server-develop\PhysX\physx\source\filebuf\include\PsAsciiConversion.inl">
+      <Filter>filebuf\include</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\mh\game_server-develop\PhysX\physx\source\filebuf\include\PsFileBuffer.h">
+      <Filter>filebuf\include</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\mh\game_server-develop\PhysX\physx\source\filebuf\include\PsIOStream.h">
+      <Filter>filebuf\include</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\mh\game_server-develop\PhysX\physx\source\filebuf\include\PsIOStream.inl">
+      <Filter>filebuf\include</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\mh\game_server-develop\PhysX\physx\source\filebuf\include\PsMemoryBuffer.h">
+      <Filter>filebuf\include</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\mh\game_server-develop\PhysX\physx\source\pvd\include\PsPvd.h">
+      <Filter>src\include</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\mh\game_server-develop\PhysX\physx\source\pvd\include\PxProfileAllocatorWrapper.h">
+      <Filter>src\include</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\mh\game_server-develop\PhysX\physx\source\pvd\include\PxPvdClient.h">
+      <Filter>src\include</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\mh\game_server-develop\PhysX\physx\source\pvd\include\PxPvdDataStream.h">
+      <Filter>src\include</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\mh\game_server-develop\PhysX\physx\source\pvd\include\PxPvdDataStreamHelpers.h">
+      <Filter>src\include</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\mh\game_server-develop\PhysX\physx\source\pvd\include\PxPvdErrorCodes.h">
+      <Filter>src\include</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\mh\game_server-develop\PhysX\physx\source\pvd\include\PxPvdObjectModelBaseTypes.h">
+      <Filter>src\include</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\mh\game_server-develop\PhysX\physx\source\pvd\include\PxPvdRenderBuffer.h">
+      <Filter>src\include</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\mh\game_server-develop\PhysX\physx\source\pvd\include\PxPvdUserRenderer.h">
+      <Filter>src\include</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\mh\game_server-develop\PhysX\physx\source\pvd\src\PxProfileContextProvider.h">
+      <Filter>src\src</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\mh\game_server-develop\PhysX\physx\source\pvd\src\PxProfileContextProviderImpl.h">
+      <Filter>src\src</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\mh\game_server-develop\PhysX\physx\source\pvd\src\PxProfileDataBuffer.h">
+      <Filter>src\src</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\mh\game_server-develop\PhysX\physx\source\pvd\src\PxProfileDataParsing.h">
+      <Filter>src\src</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\mh\game_server-develop\PhysX\physx\source\pvd\src\PxProfileEventBuffer.h">
+      <Filter>src\src</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\mh\game_server-develop\PhysX\physx\source\pvd\src\PxProfileEventBufferAtomic.h">
+      <Filter>src\src</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\mh\game_server-develop\PhysX\physx\source\pvd\src\PxProfileEventBufferClient.h">
+      <Filter>src\src</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\mh\game_server-develop\PhysX\physx\source\pvd\src\PxProfileEventBufferClientManager.h">
+      <Filter>src\src</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\mh\game_server-develop\PhysX\physx\source\pvd\src\PxProfileEventId.h">
+      <Filter>src\src</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\mh\game_server-develop\PhysX\physx\source\pvd\src\PxProfileEventMutex.h">
+      <Filter>src\src</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\mh\game_server-develop\PhysX\physx\source\pvd\src\PxProfileEventNames.h">
+      <Filter>src\src</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\mh\game_server-develop\PhysX\physx\source\pvd\src\PxProfileEvents.h">
+      <Filter>src\src</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\mh\game_server-develop\PhysX\physx\source\pvd\src\PxProfileEventSender.h">
+      <Filter>src\src</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\mh\game_server-develop\PhysX\physx\source\pvd\src\PxProfileEventSerialization.h">
+      <Filter>src\src</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\mh\game_server-develop\PhysX\physx\source\pvd\src\PxProfileMemory.h">
+      <Filter>src\src</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\mh\game_server-develop\PhysX\physx\source\pvd\src\PxProfileMemoryBuffer.h">
+      <Filter>src\src</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\mh\game_server-develop\PhysX\physx\source\pvd\src\PxProfileMemoryEventBuffer.h">
+      <Filter>src\src</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\mh\game_server-develop\PhysX\physx\source\pvd\src\PxProfileMemoryEvents.h">
+      <Filter>src\src</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\mh\game_server-develop\PhysX\physx\source\pvd\src\PxProfileScopedEvent.h">
+      <Filter>src\src</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\mh\game_server-develop\PhysX\physx\source\pvd\src\PxProfileScopedMutexLock.h">
+      <Filter>src\src</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\mh\game_server-develop\PhysX\physx\source\pvd\src\PxPvdProfileZone.h">
+      <Filter>src\src</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\mh\game_server-develop\PhysX\physx\source\pvd\src\PxProfileZoneImpl.h">
+      <Filter>src\src</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\mh\game_server-develop\PhysX\physx\source\pvd\src\PxProfileZoneManager.h">
+      <Filter>src\src</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\mh\game_server-develop\PhysX\physx\source\pvd\src\PxProfileZoneManagerImpl.h">
+      <Filter>src\src</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\mh\game_server-develop\PhysX\physx\source\pvd\src\PxPvdBits.h">
+      <Filter>src\src</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\mh\game_server-develop\PhysX\physx\source\pvd\src\PxPvdByteStreams.h">
+      <Filter>src\src</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\mh\game_server-develop\PhysX\physx\source\pvd\src\PxPvdCommStreamEvents.h">
+      <Filter>src\src</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\mh\game_server-develop\PhysX\physx\source\pvd\src\PxPvdCommStreamEventSink.h">
+      <Filter>src\src</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\mh\game_server-develop\PhysX\physx\source\pvd\src\PxPvdCommStreamTypes.h">
+      <Filter>src\src</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\mh\game_server-develop\PhysX\physx\source\pvd\src\PxPvdDefaultFileTransport.h">
+      <Filter>src\src</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\mh\game_server-develop\PhysX\physx\source\pvd\src\PxPvdDefaultSocketTransport.h">
+      <Filter>src\src</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\mh\game_server-develop\PhysX\physx\source\pvd\src\PxPvdFoundation.h">
+      <Filter>src\src</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\mh\game_server-develop\PhysX\physx\source\pvd\src\PxPvdImpl.h">
+      <Filter>src\src</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\mh\game_server-develop\PhysX\physx\source\pvd\src\PxPvdInternalByteStreams.h">
+      <Filter>src\src</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\mh\game_server-develop\PhysX\physx\source\pvd\src\PxPvdMarshalling.h">
+      <Filter>src\src</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\mh\game_server-develop\PhysX\physx\source\pvd\src\PxPvdMemClient.h">
+      <Filter>src\src</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\mh\game_server-develop\PhysX\physx\source\pvd\src\PxPvdObjectModelInternalTypeDefs.h">
+      <Filter>src\src</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\mh\game_server-develop\PhysX\physx\source\pvd\src\PxPvdObjectModelInternalTypes.h">
+      <Filter>src\src</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\mh\game_server-develop\PhysX\physx\source\pvd\src\PxPvdObjectModelMetaData.h">
+      <Filter>src\src</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\mh\game_server-develop\PhysX\physx\source\pvd\src\PxPvdObjectRegistrar.h">
+      <Filter>src\src</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\mh\game_server-develop\PhysX\physx\source\pvd\src\PxPvdProfileZoneClient.h">
+      <Filter>src\src</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\mh\game_server-develop\PhysX\physx\source\pvd\src\PxPvdUserRenderImpl.h">
+      <Filter>src\src</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\mh\game_server-develop\PhysX\physx\source\pvd\src\PxPvdUserRenderTypes.h">
+      <Filter>src\src</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="G:\mh\game_server-develop\PhysX\physx\source\compiler\cmake\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="filebuf">
+      <UniqueIdentifier>{786E4466-AF16-322C-851F-8AED74DC7613}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="filebuf\include">
+      <UniqueIdentifier>{BAB03A3D-3C04-3A4F-A29E-DCAB4E42DF75}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include">
+      <UniqueIdentifier>{9480ADAD-2913-3008-9EBC-A0E3D5B9F1BA}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src">
+      <UniqueIdentifier>{EBF9BBF0-F9F4-3B5F-8A39-8AFD56DCF692}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\include">
+      <UniqueIdentifier>{77FFBEF7-FFC2-361E-B1A4-FDF2F4A8F368}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\src">
+      <UniqueIdentifier>{B2E5D66E-D3CD-3028-AE7C-C45C38D5303C}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

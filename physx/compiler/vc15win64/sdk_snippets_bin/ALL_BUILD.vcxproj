@@ -1,0 +1,324 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <ResolveNugetPackages>false</ResolveNugetPackages>
+  </PropertyGroup>
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="debug|x64">
+      <Configuration>debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="checked|x64">
+      <Configuration>checked</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="profile|x64">
+      <Configuration>profile</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="release|x64">
+      <Configuration>release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{B19426B4-496A-3A6A-BA7C-52E934A332A3}</ProjectGuid>
+    <Keyword>Win32Proj</Keyword>
+    <WindowsTargetPlatformVersion>10.0.17763.0</WindowsTargetPlatformVersion>
+    <Platform>x64</Platform>
+    <ProjectName>ALL_BUILD</ProjectName>
+    <VCProjectUpgraderObjectName>NoUpgrade</VCProjectUpgraderObjectName>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='debug|x64'" Label="Configuration">
+    <ConfigurationType>Utility</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v141</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='checked|x64'" Label="Configuration">
+    <ConfigurationType>Utility</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v141</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='profile|x64'" Label="Configuration">
+    <ConfigurationType>Utility</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v141</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='release|x64'" Label="Configuration">
+    <ConfigurationType>Utility</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v141</PlatformToolset>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup>
+    <_ProjectFileVersion>10.0.20506.1</_ProjectFileVersion>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='debug|x64'">$(Platform)\$(Configuration)\$(ProjectName)\</IntDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='checked|x64'">$(Platform)\$(Configuration)\$(ProjectName)\</IntDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='profile|x64'">$(Platform)\$(Configuration)\$(ProjectName)\</IntDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='release|x64'">$(Platform)\$(Configuration)\$(ProjectName)\</IntDir>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='debug|x64'">
+    <Midl>
+      <AdditionalIncludeDirectories>%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='checked|x64'">
+    <Midl>
+      <AdditionalIncludeDirectories>%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='profile|x64'">
+    <Midl>
+      <AdditionalIncludeDirectories>%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='release|x64'">
+    <Midl>
+      <AdditionalIncludeDirectories>%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <CustomBuild Include="G:\mh\game_server-develop\PhysX\physx\snippets\compiler\cmake\CMakeLists.txt">
+      <Message Condition="'$(Configuration)|$(Platform)'=='debug|x64'">Building Custom Rule G:/mh/game_server-develop/PhysX/physx/snippets/compiler/cmake/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='debug|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SG:/mh/game_server-develop/PhysX/physx/compiler/public -BG:/mh/game_server-develop/PhysX/physx/compiler/vc15win64 --check-stamp-file G:/mh/game_server-develop/PhysX/physx/compiler/vc15win64/sdk_snippets_bin/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='debug|x64'">G:\mh\game_server-develop\PhysX\externals\cmakemodules\ConfigureFileMT.cmake;G:\mh\game_server-develop\PhysX\externals\cmakemodules\GetCompilerAndPlatform.cmake;G:\mh\game_server-develop\PhysX\externals\cmakemodules\NvidiaBuildOptions.cmake;G:\mh\game_server-develop\PhysX\externals\cmakemodules\SetOutputPaths.cmake;G:\mh\game_server-develop\PhysX\physx\snippets\compiler\cmake\SnippetRender.cmake;G:\mh\game_server-develop\PhysX\physx\snippets\compiler\cmake\SnippetTemplate.cmake;G:\mh\game_server-develop\PhysX\physx\snippets\compiler\cmake\SnippetUtils.cmake;G:\mh\game_server-develop\PhysX\physx\snippets\compiler\cmake\SnippetVehicleTemplate.cmake;G:\mh\game_server-develop\PhysX\physx\snippets\compiler\cmake\windows\CMakeLists.txt;G:\mh\game_server-develop\PhysX\physx\snippets\compiler\cmake\windows\SnippetRender.cmake;G:\mh\game_server-develop\PhysX\physx\snippets\compiler\cmake\windows\SnippetTemplate.cmake;G:\mh\game_server-develop\PhysX\physx\snippets\compiler\cmake\windows\SnippetUtils.cmake;G:\mh\game_server-develop\PhysX\physx\snippets\compiler\cmake\windows\SnippetVehicleTemplate.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='debug|x64'">G:\mh\game_server-develop\PhysX\physx\compiler\vc15win64\sdk_snippets_bin\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='debug|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='checked|x64'">Building Custom Rule G:/mh/game_server-develop/PhysX/physx/snippets/compiler/cmake/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='checked|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SG:/mh/game_server-develop/PhysX/physx/compiler/public -BG:/mh/game_server-develop/PhysX/physx/compiler/vc15win64 --check-stamp-file G:/mh/game_server-develop/PhysX/physx/compiler/vc15win64/sdk_snippets_bin/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='checked|x64'">G:\mh\game_server-develop\PhysX\externals\cmakemodules\ConfigureFileMT.cmake;G:\mh\game_server-develop\PhysX\externals\cmakemodules\GetCompilerAndPlatform.cmake;G:\mh\game_server-develop\PhysX\externals\cmakemodules\NvidiaBuildOptions.cmake;G:\mh\game_server-develop\PhysX\externals\cmakemodules\SetOutputPaths.cmake;G:\mh\game_server-develop\PhysX\physx\snippets\compiler\cmake\SnippetRender.cmake;G:\mh\game_server-develop\PhysX\physx\snippets\compiler\cmake\SnippetTemplate.cmake;G:\mh\game_server-develop\PhysX\physx\snippets\compiler\cmake\SnippetUtils.cmake;G:\mh\game_server-develop\PhysX\physx\snippets\compiler\cmake\SnippetVehicleTemplate.cmake;G:\mh\game_server-develop\PhysX\physx\snippets\compiler\cmake\windows\CMakeLists.txt;G:\mh\game_server-develop\PhysX\physx\snippets\compiler\cmake\windows\SnippetRender.cmake;G:\mh\game_server-develop\PhysX\physx\snippets\compiler\cmake\windows\SnippetTemplate.cmake;G:\mh\game_server-develop\PhysX\physx\snippets\compiler\cmake\windows\SnippetUtils.cmake;G:\mh\game_server-develop\PhysX\physx\snippets\compiler\cmake\windows\SnippetVehicleTemplate.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='checked|x64'">G:\mh\game_server-develop\PhysX\physx\compiler\vc15win64\sdk_snippets_bin\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='checked|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='profile|x64'">Building Custom Rule G:/mh/game_server-develop/PhysX/physx/snippets/compiler/cmake/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='profile|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SG:/mh/game_server-develop/PhysX/physx/compiler/public -BG:/mh/game_server-develop/PhysX/physx/compiler/vc15win64 --check-stamp-file G:/mh/game_server-develop/PhysX/physx/compiler/vc15win64/sdk_snippets_bin/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='profile|x64'">G:\mh\game_server-develop\PhysX\externals\cmakemodules\ConfigureFileMT.cmake;G:\mh\game_server-develop\PhysX\externals\cmakemodules\GetCompilerAndPlatform.cmake;G:\mh\game_server-develop\PhysX\externals\cmakemodules\NvidiaBuildOptions.cmake;G:\mh\game_server-develop\PhysX\externals\cmakemodules\SetOutputPaths.cmake;G:\mh\game_server-develop\PhysX\physx\snippets\compiler\cmake\SnippetRender.cmake;G:\mh\game_server-develop\PhysX\physx\snippets\compiler\cmake\SnippetTemplate.cmake;G:\mh\game_server-develop\PhysX\physx\snippets\compiler\cmake\SnippetUtils.cmake;G:\mh\game_server-develop\PhysX\physx\snippets\compiler\cmake\SnippetVehicleTemplate.cmake;G:\mh\game_server-develop\PhysX\physx\snippets\compiler\cmake\windows\CMakeLists.txt;G:\mh\game_server-develop\PhysX\physx\snippets\compiler\cmake\windows\SnippetRender.cmake;G:\mh\game_server-develop\PhysX\physx\snippets\compiler\cmake\windows\SnippetTemplate.cmake;G:\mh\game_server-develop\PhysX\physx\snippets\compiler\cmake\windows\SnippetUtils.cmake;G:\mh\game_server-develop\PhysX\physx\snippets\compiler\cmake\windows\SnippetVehicleTemplate.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='profile|x64'">G:\mh\game_server-develop\PhysX\physx\compiler\vc15win64\sdk_snippets_bin\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='profile|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='release|x64'">Building Custom Rule G:/mh/game_server-develop/PhysX/physx/snippets/compiler/cmake/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='release|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SG:/mh/game_server-develop/PhysX/physx/compiler/public -BG:/mh/game_server-develop/PhysX/physx/compiler/vc15win64 --check-stamp-file G:/mh/game_server-develop/PhysX/physx/compiler/vc15win64/sdk_snippets_bin/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='release|x64'">G:\mh\game_server-develop\PhysX\externals\cmakemodules\ConfigureFileMT.cmake;G:\mh\game_server-develop\PhysX\externals\cmakemodules\GetCompilerAndPlatform.cmake;G:\mh\game_server-develop\PhysX\externals\cmakemodules\NvidiaBuildOptions.cmake;G:\mh\game_server-develop\PhysX\externals\cmakemodules\SetOutputPaths.cmake;G:\mh\game_server-develop\PhysX\physx\snippets\compiler\cmake\SnippetRender.cmake;G:\mh\game_server-develop\PhysX\physx\snippets\compiler\cmake\SnippetTemplate.cmake;G:\mh\game_server-develop\PhysX\physx\snippets\compiler\cmake\SnippetUtils.cmake;G:\mh\game_server-develop\PhysX\physx\snippets\compiler\cmake\SnippetVehicleTemplate.cmake;G:\mh\game_server-develop\PhysX\physx\snippets\compiler\cmake\windows\CMakeLists.txt;G:\mh\game_server-develop\PhysX\physx\snippets\compiler\cmake\windows\SnippetRender.cmake;G:\mh\game_server-develop\PhysX\physx\snippets\compiler\cmake\windows\SnippetTemplate.cmake;G:\mh\game_server-develop\PhysX\physx\snippets\compiler\cmake\windows\SnippetUtils.cmake;G:\mh\game_server-develop\PhysX\physx\snippets\compiler\cmake\windows\SnippetVehicleTemplate.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='release|x64'">G:\mh\game_server-develop\PhysX\physx\compiler\vc15win64\sdk_snippets_bin\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='release|x64'">false</LinkObjects>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="G:\mh\game_server-develop\PhysX\physx\compiler\vc15win64\ZERO_CHECK.vcxproj">
+      <Project>{9D9C65C8-9B8E-37B0-9802-E4F3ED9FAAF9}</Project>
+      <Name>ZERO_CHECK</Name>
+      <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </ProjectReference>
+    <ProjectReference Include="G:\mh\game_server-develop\PhysX\physx\compiler\vc15win64\sdk_snippets_bin\SnippetArticulation.vcxproj">
+      <Project>{F591EF79-8622-36E5-8A7F-79522B4D64B5}</Project>
+      <Name>SnippetArticulation</Name>
+    </ProjectReference>
+    <ProjectReference Include="G:\mh\game_server-develop\PhysX\physx\compiler\vc15win64\sdk_snippets_bin\SnippetBVHStructure.vcxproj">
+      <Project>{6096F5E6-B603-3B45-98E3-B880E2902D71}</Project>
+      <Name>SnippetBVHStructure</Name>
+    </ProjectReference>
+    <ProjectReference Include="G:\mh\game_server-develop\PhysX\physx\compiler\vc15win64\sdk_snippets_bin\SnippetContactModification.vcxproj">
+      <Project>{487C914E-E06E-3B30-9825-692DD6958AB4}</Project>
+      <Name>SnippetContactModification</Name>
+    </ProjectReference>
+    <ProjectReference Include="G:\mh\game_server-develop\PhysX\physx\compiler\vc15win64\sdk_snippets_bin\SnippetContactReport.vcxproj">
+      <Project>{7FAE0426-A098-37E4-A8AE-9A0C3826B447}</Project>
+      <Name>SnippetContactReport</Name>
+    </ProjectReference>
+    <ProjectReference Include="G:\mh\game_server-develop\PhysX\physx\compiler\vc15win64\sdk_snippets_bin\SnippetContactReportCCD.vcxproj">
+      <Project>{BB700F54-B8F3-30A6-8C45-7981B597928C}</Project>
+      <Name>SnippetContactReportCCD</Name>
+    </ProjectReference>
+    <ProjectReference Include="G:\mh\game_server-develop\PhysX\physx\compiler\vc15win64\sdk_snippets_bin\SnippetConvert.vcxproj">
+      <Project>{1CAA459B-CB90-328E-BE18-1552CC2FE3B1}</Project>
+      <Name>SnippetConvert</Name>
+    </ProjectReference>
+    <ProjectReference Include="G:\mh\game_server-develop\PhysX\physx\compiler\vc15win64\sdk_snippets_bin\SnippetConvexMeshCreate.vcxproj">
+      <Project>{BD121CF7-80DD-3547-B862-95375AD153FF}</Project>
+      <Name>SnippetConvexMeshCreate</Name>
+    </ProjectReference>
+    <ProjectReference Include="G:\mh\game_server-develop\PhysX\physx\compiler\vc15win64\sdk_snippets_bin\SnippetCustomJoint.vcxproj">
+      <Project>{0E1209B2-9FC3-3F56-AB02-88E8D63F963A}</Project>
+      <Name>SnippetCustomJoint</Name>
+    </ProjectReference>
+    <ProjectReference Include="G:\mh\game_server-develop\PhysX\physx\compiler\vc15win64\sdk_snippets_bin\SnippetCustomProfiler.vcxproj">
+      <Project>{6BF712C9-F0C5-3944-9510-DF3AEBE97752}</Project>
+      <Name>SnippetCustomProfiler</Name>
+    </ProjectReference>
+    <ProjectReference Include="G:\mh\game_server-develop\PhysX\physx\compiler\vc15win64\sdk_snippets_bin\SnippetDeformableMesh.vcxproj">
+      <Project>{3BDB0464-21E1-3122-9CC0-4A84A7ED24BC}</Project>
+      <Name>SnippetDeformableMesh</Name>
+    </ProjectReference>
+    <ProjectReference Include="G:\mh\game_server-develop\PhysX\physx\compiler\vc15win64\sdk_snippets_bin\SnippetDelayLoadHook.vcxproj">
+      <Project>{934422C5-52C1-3274-A211-F72F916D6023}</Project>
+      <Name>SnippetDelayLoadHook</Name>
+    </ProjectReference>
+    <ProjectReference Include="G:\mh\game_server-develop\PhysX\physx\compiler\vc15win64\sdk_snippets_bin\SnippetHelloGRB.vcxproj">
+      <Project>{87323E7E-2049-3FF9-ACE5-EA8476F264C1}</Project>
+      <Name>SnippetHelloGRB</Name>
+    </ProjectReference>
+    <ProjectReference Include="G:\mh\game_server-develop\PhysX\physx\compiler\vc15win64\sdk_snippets_bin\SnippetHelloWorld.vcxproj">
+      <Project>{50C49812-4737-3761-8603-7964EAB8C161}</Project>
+      <Name>SnippetHelloWorld</Name>
+    </ProjectReference>
+    <ProjectReference Include="G:\mh\game_server-develop\PhysX\physx\compiler\vc15win64\sdk_snippets_bin\SnippetImmediateArticulation.vcxproj">
+      <Project>{A0E5B5D7-812D-3D02-AA9F-B9435BD5D80A}</Project>
+      <Name>SnippetImmediateArticulation</Name>
+    </ProjectReference>
+    <ProjectReference Include="G:\mh\game_server-develop\PhysX\physx\compiler\vc15win64\sdk_snippets_bin\SnippetImmediateMode.vcxproj">
+      <Project>{FC2A0F63-2BFA-3EDA-858B-BC6F1D57B749}</Project>
+      <Name>SnippetImmediateMode</Name>
+    </ProjectReference>
+    <ProjectReference Include="G:\mh\game_server-develop\PhysX\physx\compiler\vc15win64\sdk_snippets_bin\SnippetJoint.vcxproj">
+      <Project>{B3A8BD45-99EC-3877-B25F-814B2C55C2B4}</Project>
+      <Name>SnippetJoint</Name>
+    </ProjectReference>
+    <ProjectReference Include="G:\mh\game_server-develop\PhysX\physx\compiler\vc15win64\sdk_snippets_bin\SnippetLoadCollection.vcxproj">
+      <Project>{EB76027B-6C78-305F-9577-B4C2B0455FB9}</Project>
+      <Name>SnippetLoadCollection</Name>
+    </ProjectReference>
+    <ProjectReference Include="G:\mh\game_server-develop\PhysX\physx\compiler\vc15win64\sdk_snippets_bin\SnippetMBP.vcxproj">
+      <Project>{FAA45A5A-43DA-3726-931A-2A451A2805D7}</Project>
+      <Name>SnippetMBP</Name>
+    </ProjectReference>
+    <ProjectReference Include="G:\mh\game_server-develop\PhysX\physx\compiler\vc15win64\sdk_snippets_bin\SnippetMultiThreading.vcxproj">
+      <Project>{8C100A48-F676-3441-9443-AF1026EEF6F0}</Project>
+      <Name>SnippetMultiThreading</Name>
+    </ProjectReference>
+    <ProjectReference Include="G:\mh\game_server-develop\PhysX\physx\compiler\vc15win64\sdk_snippets_bin\SnippetNestedScene.vcxproj">
+      <Project>{5F29633B-4993-3567-B9C4-2921CE4A1939}</Project>
+      <Name>SnippetNestedScene</Name>
+    </ProjectReference>
+    <ProjectReference Include="G:\mh\game_server-develop\PhysX\physx\compiler\vc15win64\sdk_snippets_bin\SnippetPrunerSerialization.vcxproj">
+      <Project>{A5B90956-B3F4-3F65-8F3C-EC7738A14BE3}</Project>
+      <Name>SnippetPrunerSerialization</Name>
+    </ProjectReference>
+    <ProjectReference Include="G:\mh\game_server-develop\PhysX\physx\compiler\vc15win64\sdk_snippets_bin\SnippetRaycastCCD.vcxproj">
+      <Project>{DE5F3044-4A8F-347A-B0C7-5546D46E3082}</Project>
+      <Name>SnippetRaycastCCD</Name>
+    </ProjectReference>
+    <ProjectReference Include="G:\mh\game_server-develop\PhysX\physx\compiler\vc15win64\sdk_snippets_bin\SnippetRender.vcxproj">
+      <Project>{C18EF64A-45FA-3123-8F34-69C382E97551}</Project>
+      <Name>SnippetRender</Name>
+    </ProjectReference>
+    <ProjectReference Include="G:\mh\game_server-develop\PhysX\physx\compiler\vc15win64\sdk_snippets_bin\SnippetSerialization.vcxproj">
+      <Project>{FF2EEB01-C4AD-34EC-801A-7199BB8246FC}</Project>
+      <Name>SnippetSerialization</Name>
+    </ProjectReference>
+    <ProjectReference Include="G:\mh\game_server-develop\PhysX\physx\compiler\vc15win64\sdk_snippets_bin\SnippetSplitFetchResults.vcxproj">
+      <Project>{21A3351A-DD44-3DE1-BBFF-76A50A834D9D}</Project>
+      <Name>SnippetSplitFetchResults</Name>
+    </ProjectReference>
+    <ProjectReference Include="G:\mh\game_server-develop\PhysX\physx\compiler\vc15win64\sdk_snippets_bin\SnippetSplitSim.vcxproj">
+      <Project>{32A989B8-C7EE-3514-A70A-A3800A7735F2}</Project>
+      <Name>SnippetSplitSim</Name>
+    </ProjectReference>
+    <ProjectReference Include="G:\mh\game_server-develop\PhysX\physx\compiler\vc15win64\sdk_snippets_bin\SnippetStepper.vcxproj">
+      <Project>{6065848B-A64B-32E1-B103-92B7A42D20B6}</Project>
+      <Name>SnippetStepper</Name>
+    </ProjectReference>
+    <ProjectReference Include="G:\mh\game_server-develop\PhysX\physx\compiler\vc15win64\sdk_snippets_bin\SnippetToleranceScale.vcxproj">
+      <Project>{6DC56659-6F8C-351A-A796-B374C3846886}</Project>
+      <Name>SnippetToleranceScale</Name>
+    </ProjectReference>
+    <ProjectReference Include="G:\mh\game_server-develop\PhysX\physx\compiler\vc15win64\sdk_snippets_bin\SnippetTriangleMeshCreate.vcxproj">
+      <Project>{D076F7A0-2B57-3CB6-A1D9-065F28F9A252}</Project>
+      <Name>SnippetTriangleMeshCreate</Name>
+    </ProjectReference>
+    <ProjectReference Include="G:\mh\game_server-develop\PhysX\physx\compiler\vc15win64\sdk_snippets_bin\SnippetTriggers.vcxproj">
+      <Project>{43FA3431-DAB5-3BE2-BFF6-1CB6908A4AD8}</Project>
+      <Name>SnippetTriggers</Name>
+    </ProjectReference>
+    <ProjectReference Include="G:\mh\game_server-develop\PhysX\physx\compiler\vc15win64\sdk_snippets_bin\SnippetUtils.vcxproj">
+      <Project>{39230D5E-3156-3D13-807A-3DFD8783C675}</Project>
+      <Name>SnippetUtils</Name>
+    </ProjectReference>
+    <ProjectReference Include="G:\mh\game_server-develop\PhysX\physx\compiler\vc15win64\sdk_snippets_bin\SnippetVehicle4W.vcxproj">
+      <Project>{79DE706C-A232-313C-BBFE-8B7553D0D730}</Project>
+      <Name>SnippetVehicle4W</Name>
+    </ProjectReference>
+    <ProjectReference Include="G:\mh\game_server-develop\PhysX\physx\compiler\vc15win64\sdk_snippets_bin\SnippetVehicleContactMod.vcxproj">
+      <Project>{AB62C256-9285-3B47-8503-8E45066FCD62}</Project>
+      <Name>SnippetVehicleContactMod</Name>
+    </ProjectReference>
+    <ProjectReference Include="G:\mh\game_server-develop\PhysX\physx\compiler\vc15win64\sdk_snippets_bin\SnippetVehicleMultiThreading.vcxproj">
+      <Project>{5CC0A124-486A-3DE9-A21E-368600951353}</Project>
+      <Name>SnippetVehicleMultiThreading</Name>
+    </ProjectReference>
+    <ProjectReference Include="G:\mh\game_server-develop\PhysX\physx\compiler\vc15win64\sdk_snippets_bin\SnippetVehicleNoDrive.vcxproj">
+      <Project>{5141D66B-03CA-3B32-A435-2C42DA45BEC9}</Project>
+      <Name>SnippetVehicleNoDrive</Name>
+    </ProjectReference>
+    <ProjectReference Include="G:\mh\game_server-develop\PhysX\physx\compiler\vc15win64\sdk_snippets_bin\SnippetVehicleScale.vcxproj">
+      <Project>{85D6A1BA-133C-3E93-AE30-3DF472BC5931}</Project>
+      <Name>SnippetVehicleScale</Name>
+    </ProjectReference>
+    <ProjectReference Include="G:\mh\game_server-develop\PhysX\physx\compiler\vc15win64\sdk_snippets_bin\SnippetVehicleTank.vcxproj">
+      <Project>{B2E16484-A193-3343-8CB5-0051B6F7BF6A}</Project>
+      <Name>SnippetVehicleTank</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

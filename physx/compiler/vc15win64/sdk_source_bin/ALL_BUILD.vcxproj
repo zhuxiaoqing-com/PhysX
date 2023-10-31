@@ -1,0 +1,238 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <ResolveNugetPackages>false</ResolveNugetPackages>
+  </PropertyGroup>
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="debug|x64">
+      <Configuration>debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="checked|x64">
+      <Configuration>checked</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="profile|x64">
+      <Configuration>profile</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="release|x64">
+      <Configuration>release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{B19426B4-496A-3A6A-BA7C-52E934A332A3}</ProjectGuid>
+    <Keyword>Win32Proj</Keyword>
+    <WindowsTargetPlatformVersion>10.0.17763.0</WindowsTargetPlatformVersion>
+    <Platform>x64</Platform>
+    <ProjectName>ALL_BUILD</ProjectName>
+    <VCProjectUpgraderObjectName>NoUpgrade</VCProjectUpgraderObjectName>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='debug|x64'" Label="Configuration">
+    <ConfigurationType>Utility</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v141</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='checked|x64'" Label="Configuration">
+    <ConfigurationType>Utility</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v141</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='profile|x64'" Label="Configuration">
+    <ConfigurationType>Utility</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v141</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='release|x64'" Label="Configuration">
+    <ConfigurationType>Utility</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v141</PlatformToolset>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup>
+    <_ProjectFileVersion>10.0.20506.1</_ProjectFileVersion>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='debug|x64'">$(Platform)\$(Configuration)\$(ProjectName)\</IntDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='checked|x64'">$(Platform)\$(Configuration)\$(ProjectName)\</IntDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='profile|x64'">$(Platform)\$(Configuration)\$(ProjectName)\</IntDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='release|x64'">$(Platform)\$(Configuration)\$(ProjectName)\</IntDir>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='debug|x64'">
+    <Midl>
+      <AdditionalIncludeDirectories>%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='checked|x64'">
+    <Midl>
+      <AdditionalIncludeDirectories>%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='profile|x64'">
+    <Midl>
+      <AdditionalIncludeDirectories>%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='release|x64'">
+    <Midl>
+      <AdditionalIncludeDirectories>%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <CustomBuild Include="G:\mh\game_server-develop\PhysX\physx\source\compiler\cmake\CMakeLists.txt">
+      <Message Condition="'$(Configuration)|$(Platform)'=='debug|x64'">Building Custom Rule G:/mh/game_server-develop/PhysX/physx/source/compiler/cmake/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='debug|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SG:/mh/game_server-develop/PhysX/physx/compiler/public -BG:/mh/game_server-develop/PhysX/physx/compiler/vc15win64 --check-stamp-file G:/mh/game_server-develop/PhysX/physx/compiler/vc15win64/sdk_source_bin/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='debug|x64'">G:\mh\game_server-develop\PhysX\externals\cmakemodules\GetCompilerAndPlatform.cmake;G:\mh\game_server-develop\PhysX\externals\cmakemodules\NvidiaBuildOptions.cmake;G:\mh\game_server-develop\PhysX\externals\cmakemodules\SetOutputPaths.cmake;G:\mh\game_server-develop\PhysX\externals\cmakemodules\template\PxIncludeTemplate.h;G:\mh\game_server-develop\PhysX\physx\source\compiler\cmake\FastXml.cmake;G:\mh\game_server-develop\PhysX\physx\source\compiler\cmake\LowLevel.cmake;G:\mh\game_server-develop\PhysX\physx\source\compiler\cmake\LowLevelAABB.cmake;G:\mh\game_server-develop\PhysX\physx\source\compiler\cmake\LowLevelDynamics.cmake;G:\mh\game_server-develop\PhysX\physx\source\compiler\cmake\PhysX.cmake;G:\mh\game_server-develop\PhysX\physx\source\compiler\cmake\PhysXCharacterKinematic.cmake;G:\mh\game_server-develop\PhysX\physx\source\compiler\cmake\PhysXCommon.cmake;G:\mh\game_server-develop\PhysX\physx\source\compiler\cmake\PhysXCooking.cmake;G:\mh\game_server-develop\PhysX\physx\source\compiler\cmake\PhysXExtensions.cmake;G:\mh\game_server-develop\PhysX\physx\source\compiler\cmake\PhysXFoundation.cmake;G:\mh\game_server-develop\PhysX\physx\source\compiler\cmake\PhysXPvdSDK.cmake;G:\mh\game_server-develop\PhysX\physx\source\compiler\cmake\PhysXTask.cmake;G:\mh\game_server-develop\PhysX\physx\source\compiler\cmake\PhysXVehicle.cmake;G:\mh\game_server-develop\PhysX\physx\source\compiler\cmake\SceneQuery.cmake;G:\mh\game_server-develop\PhysX\physx\source\compiler\cmake\SimulationController.cmake;G:\mh\game_server-develop\PhysX\physx\source\compiler\cmake\windows\CMakeLists.txt;G:\mh\game_server-develop\PhysX\physx\source\compiler\cmake\windows\FastXml.cmake;G:\mh\game_server-develop\PhysX\physx\source\compiler\cmake\windows\LowLevel.cmake;G:\mh\game_server-develop\PhysX\physx\source\compiler\cmake\windows\LowLevelAABB.cmake;G:\mh\game_server-develop\PhysX\physx\source\compiler\cmake\windows\LowLevelDynamics.cmake;G:\mh\game_server-develop\PhysX\physx\source\compiler\cmake\windows\PhysX.cmake;G:\mh\game_server-develop\PhysX\physx\source\compiler\cmake\windows\PhysXCharacterKinematic.cmake;G:\mh\game_server-develop\PhysX\physx\source\compiler\cmake\windows\PhysXCommon.cmake;G:\mh\game_server-develop\PhysX\physx\source\compiler\cmake\windows\PhysXCooking.cmake;G:\mh\game_server-develop\PhysX\physx\source\compiler\cmake\windows\PhysXExtensions.cmake;G:\mh\game_server-develop\PhysX\physx\source\compiler\cmake\windows\PhysXFoundation.cmake;G:\mh\game_server-develop\PhysX\physx\source\compiler\cmake\windows\PhysXPvdSDK.cmake;G:\mh\game_server-develop\PhysX\physx\source\compiler\cmake\windows\PhysXTask.cmake;G:\mh\game_server-develop\PhysX\physx\source\compiler\cmake\windows\PhysXVehicle.cmake;G:\mh\game_server-develop\PhysX\physx\source\compiler\cmake\windows\SceneQuery.cmake;G:\mh\game_server-develop\PhysX\physx\source\compiler\cmake\windows\SimulationController.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='debug|x64'">G:\mh\game_server-develop\PhysX\physx\compiler\vc15win64\sdk_source_bin\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='debug|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='checked|x64'">Building Custom Rule G:/mh/game_server-develop/PhysX/physx/source/compiler/cmake/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='checked|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SG:/mh/game_server-develop/PhysX/physx/compiler/public -BG:/mh/game_server-develop/PhysX/physx/compiler/vc15win64 --check-stamp-file G:/mh/game_server-develop/PhysX/physx/compiler/vc15win64/sdk_source_bin/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='checked|x64'">G:\mh\game_server-develop\PhysX\externals\cmakemodules\GetCompilerAndPlatform.cmake;G:\mh\game_server-develop\PhysX\externals\cmakemodules\NvidiaBuildOptions.cmake;G:\mh\game_server-develop\PhysX\externals\cmakemodules\SetOutputPaths.cmake;G:\mh\game_server-develop\PhysX\externals\cmakemodules\template\PxIncludeTemplate.h;G:\mh\game_server-develop\PhysX\physx\source\compiler\cmake\FastXml.cmake;G:\mh\game_server-develop\PhysX\physx\source\compiler\cmake\LowLevel.cmake;G:\mh\game_server-develop\PhysX\physx\source\compiler\cmake\LowLevelAABB.cmake;G:\mh\game_server-develop\PhysX\physx\source\compiler\cmake\LowLevelDynamics.cmake;G:\mh\game_server-develop\PhysX\physx\source\compiler\cmake\PhysX.cmake;G:\mh\game_server-develop\PhysX\physx\source\compiler\cmake\PhysXCharacterKinematic.cmake;G:\mh\game_server-develop\PhysX\physx\source\compiler\cmake\PhysXCommon.cmake;G:\mh\game_server-develop\PhysX\physx\source\compiler\cmake\PhysXCooking.cmake;G:\mh\game_server-develop\PhysX\physx\source\compiler\cmake\PhysXExtensions.cmake;G:\mh\game_server-develop\PhysX\physx\source\compiler\cmake\PhysXFoundation.cmake;G:\mh\game_server-develop\PhysX\physx\source\compiler\cmake\PhysXPvdSDK.cmake;G:\mh\game_server-develop\PhysX\physx\source\compiler\cmake\PhysXTask.cmake;G:\mh\game_server-develop\PhysX\physx\source\compiler\cmake\PhysXVehicle.cmake;G:\mh\game_server-develop\PhysX\physx\source\compiler\cmake\SceneQuery.cmake;G:\mh\game_server-develop\PhysX\physx\source\compiler\cmake\SimulationController.cmake;G:\mh\game_server-develop\PhysX\physx\source\compiler\cmake\windows\CMakeLists.txt;G:\mh\game_server-develop\PhysX\physx\source\compiler\cmake\windows\FastXml.cmake;G:\mh\game_server-develop\PhysX\physx\source\compiler\cmake\windows\LowLevel.cmake;G:\mh\game_server-develop\PhysX\physx\source\compiler\cmake\windows\LowLevelAABB.cmake;G:\mh\game_server-develop\PhysX\physx\source\compiler\cmake\windows\LowLevelDynamics.cmake;G:\mh\game_server-develop\PhysX\physx\source\compiler\cmake\windows\PhysX.cmake;G:\mh\game_server-develop\PhysX\physx\source\compiler\cmake\windows\PhysXCharacterKinematic.cmake;G:\mh\game_server-develop\PhysX\physx\source\compiler\cmake\windows\PhysXCommon.cmake;G:\mh\game_server-develop\PhysX\physx\source\compiler\cmake\windows\PhysXCooking.cmake;G:\mh\game_server-develop\PhysX\physx\source\compiler\cmake\windows\PhysXExtensions.cmake;G:\mh\game_server-develop\PhysX\physx\source\compiler\cmake\windows\PhysXFoundation.cmake;G:\mh\game_server-develop\PhysX\physx\source\compiler\cmake\windows\PhysXPvdSDK.cmake;G:\mh\game_server-develop\PhysX\physx\source\compiler\cmake\windows\PhysXTask.cmake;G:\mh\game_server-develop\PhysX\physx\source\compiler\cmake\windows\PhysXVehicle.cmake;G:\mh\game_server-develop\PhysX\physx\source\compiler\cmake\windows\SceneQuery.cmake;G:\mh\game_server-develop\PhysX\physx\source\compiler\cmake\windows\SimulationController.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='checked|x64'">G:\mh\game_server-develop\PhysX\physx\compiler\vc15win64\sdk_source_bin\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='checked|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='profile|x64'">Building Custom Rule G:/mh/game_server-develop/PhysX/physx/source/compiler/cmake/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='profile|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SG:/mh/game_server-develop/PhysX/physx/compiler/public -BG:/mh/game_server-develop/PhysX/physx/compiler/vc15win64 --check-stamp-file G:/mh/game_server-develop/PhysX/physx/compiler/vc15win64/sdk_source_bin/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='profile|x64'">G:\mh\game_server-develop\PhysX\externals\cmakemodules\GetCompilerAndPlatform.cmake;G:\mh\game_server-develop\PhysX\externals\cmakemodules\NvidiaBuildOptions.cmake;G:\mh\game_server-develop\PhysX\externals\cmakemodules\SetOutputPaths.cmake;G:\mh\game_server-develop\PhysX\externals\cmakemodules\template\PxIncludeTemplate.h;G:\mh\game_server-develop\PhysX\physx\source\compiler\cmake\FastXml.cmake;G:\mh\game_server-develop\PhysX\physx\source\compiler\cmake\LowLevel.cmake;G:\mh\game_server-develop\PhysX\physx\source\compiler\cmake\LowLevelAABB.cmake;G:\mh\game_server-develop\PhysX\physx\source\compiler\cmake\LowLevelDynamics.cmake;G:\mh\game_server-develop\PhysX\physx\source\compiler\cmake\PhysX.cmake;G:\mh\game_server-develop\PhysX\physx\source\compiler\cmake\PhysXCharacterKinematic.cmake;G:\mh\game_server-develop\PhysX\physx\source\compiler\cmake\PhysXCommon.cmake;G:\mh\game_server-develop\PhysX\physx\source\compiler\cmake\PhysXCooking.cmake;G:\mh\game_server-develop\PhysX\physx\source\compiler\cmake\PhysXExtensions.cmake;G:\mh\game_server-develop\PhysX\physx\source\compiler\cmake\PhysXFoundation.cmake;G:\mh\game_server-develop\PhysX\physx\source\compiler\cmake\PhysXPvdSDK.cmake;G:\mh\game_server-develop\PhysX\physx\source\compiler\cmake\PhysXTask.cmake;G:\mh\game_server-develop\PhysX\physx\source\compiler\cmake\PhysXVehicle.cmake;G:\mh\game_server-develop\PhysX\physx\source\compiler\cmake\SceneQuery.cmake;G:\mh\game_server-develop\PhysX\physx\source\compiler\cmake\SimulationController.cmake;G:\mh\game_server-develop\PhysX\physx\source\compiler\cmake\windows\CMakeLists.txt;G:\mh\game_server-develop\PhysX\physx\source\compiler\cmake\windows\FastXml.cmake;G:\mh\game_server-develop\PhysX\physx\source\compiler\cmake\windows\LowLevel.cmake;G:\mh\game_server-develop\PhysX\physx\source\compiler\cmake\windows\LowLevelAABB.cmake;G:\mh\game_server-develop\PhysX\physx\source\compiler\cmake\windows\LowLevelDynamics.cmake;G:\mh\game_server-develop\PhysX\physx\source\compiler\cmake\windows\PhysX.cmake;G:\mh\game_server-develop\PhysX\physx\source\compiler\cmake\windows\PhysXCharacterKinematic.cmake;G:\mh\game_server-develop\PhysX\physx\source\compiler\cmake\windows\PhysXCommon.cmake;G:\mh\game_server-develop\PhysX\physx\source\compiler\cmake\windows\PhysXCooking.cmake;G:\mh\game_server-develop\PhysX\physx\source\compiler\cmake\windows\PhysXExtensions.cmake;G:\mh\game_server-develop\PhysX\physx\source\compiler\cmake\windows\PhysXFoundation.cmake;G:\mh\game_server-develop\PhysX\physx\source\compiler\cmake\windows\PhysXPvdSDK.cmake;G:\mh\game_server-develop\PhysX\physx\source\compiler\cmake\windows\PhysXTask.cmake;G:\mh\game_server-develop\PhysX\physx\source\compiler\cmake\windows\PhysXVehicle.cmake;G:\mh\game_server-develop\PhysX\physx\source\compiler\cmake\windows\SceneQuery.cmake;G:\mh\game_server-develop\PhysX\physx\source\compiler\cmake\windows\SimulationController.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='profile|x64'">G:\mh\game_server-develop\PhysX\physx\compiler\vc15win64\sdk_source_bin\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='profile|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='release|x64'">Building Custom Rule G:/mh/game_server-develop/PhysX/physx/source/compiler/cmake/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='release|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SG:/mh/game_server-develop/PhysX/physx/compiler/public -BG:/mh/game_server-develop/PhysX/physx/compiler/vc15win64 --check-stamp-file G:/mh/game_server-develop/PhysX/physx/compiler/vc15win64/sdk_source_bin/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='release|x64'">G:\mh\game_server-develop\PhysX\externals\cmakemodules\GetCompilerAndPlatform.cmake;G:\mh\game_server-develop\PhysX\externals\cmakemodules\NvidiaBuildOptions.cmake;G:\mh\game_server-develop\PhysX\externals\cmakemodules\SetOutputPaths.cmake;G:\mh\game_server-develop\PhysX\externals\cmakemodules\template\PxIncludeTemplate.h;G:\mh\game_server-develop\PhysX\physx\source\compiler\cmake\FastXml.cmake;G:\mh\game_server-develop\PhysX\physx\source\compiler\cmake\LowLevel.cmake;G:\mh\game_server-develop\PhysX\physx\source\compiler\cmake\LowLevelAABB.cmake;G:\mh\game_server-develop\PhysX\physx\source\compiler\cmake\LowLevelDynamics.cmake;G:\mh\game_server-develop\PhysX\physx\source\compiler\cmake\PhysX.cmake;G:\mh\game_server-develop\PhysX\physx\source\compiler\cmake\PhysXCharacterKinematic.cmake;G:\mh\game_server-develop\PhysX\physx\source\compiler\cmake\PhysXCommon.cmake;G:\mh\game_server-develop\PhysX\physx\source\compiler\cmake\PhysXCooking.cmake;G:\mh\game_server-develop\PhysX\physx\source\compiler\cmake\PhysXExtensions.cmake;G:\mh\game_server-develop\PhysX\physx\source\compiler\cmake\PhysXFoundation.cmake;G:\mh\game_server-develop\PhysX\physx\source\compiler\cmake\PhysXPvdSDK.cmake;G:\mh\game_server-develop\PhysX\physx\source\compiler\cmake\PhysXTask.cmake;G:\mh\game_server-develop\PhysX\physx\source\compiler\cmake\PhysXVehicle.cmake;G:\mh\game_server-develop\PhysX\physx\source\compiler\cmake\SceneQuery.cmake;G:\mh\game_server-develop\PhysX\physx\source\compiler\cmake\SimulationController.cmake;G:\mh\game_server-develop\PhysX\physx\source\compiler\cmake\windows\CMakeLists.txt;G:\mh\game_server-develop\PhysX\physx\source\compiler\cmake\windows\FastXml.cmake;G:\mh\game_server-develop\PhysX\physx\source\compiler\cmake\windows\LowLevel.cmake;G:\mh\game_server-develop\PhysX\physx\source\compiler\cmake\windows\LowLevelAABB.cmake;G:\mh\game_server-develop\PhysX\physx\source\compiler\cmake\windows\LowLevelDynamics.cmake;G:\mh\game_server-develop\PhysX\physx\source\compiler\cmake\windows\PhysX.cmake;G:\mh\game_server-develop\PhysX\physx\source\compiler\cmake\windows\PhysXCharacterKinematic.cmake;G:\mh\game_server-develop\PhysX\physx\source\compiler\cmake\windows\PhysXCommon.cmake;G:\mh\game_server-develop\PhysX\physx\source\compiler\cmake\windows\PhysXCooking.cmake;G:\mh\game_server-develop\PhysX\physx\source\compiler\cmake\windows\PhysXExtensions.cmake;G:\mh\game_server-develop\PhysX\physx\source\compiler\cmake\windows\PhysXFoundation.cmake;G:\mh\game_server-develop\PhysX\physx\source\compiler\cmake\windows\PhysXPvdSDK.cmake;G:\mh\game_server-develop\PhysX\physx\source\compiler\cmake\windows\PhysXTask.cmake;G:\mh\game_server-develop\PhysX\physx\source\compiler\cmake\windows\PhysXVehicle.cmake;G:\mh\game_server-develop\PhysX\physx\source\compiler\cmake\windows\SceneQuery.cmake;G:\mh\game_server-develop\PhysX\physx\source\compiler\cmake\windows\SimulationController.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='release|x64'">G:\mh\game_server-develop\PhysX\physx\compiler\vc15win64\sdk_source_bin\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='release|x64'">false</LinkObjects>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="G:\mh\game_server-develop\PhysX\physx\compiler\vc15win64\ZERO_CHECK.vcxproj">
+      <Project>{9D9C65C8-9B8E-37B0-9802-E4F3ED9FAAF9}</Project>
+      <Name>ZERO_CHECK</Name>
+      <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </ProjectReference>
+    <ProjectReference Include="G:\mh\game_server-develop\PhysX\physx\compiler\vc15win64\sdk_source_bin\FastXml.vcxproj">
+      <Project>{62F47454-3C83-34B5-81C3-EB20A2D78B6C}</Project>
+      <Name>FastXml</Name>
+      <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </ProjectReference>
+    <ProjectReference Include="G:\mh\game_server-develop\PhysX\physx\compiler\vc15win64\sdk_source_bin\LowLevel.vcxproj">
+      <Project>{3A52CA31-6CCF-32D5-BB3F-0D0A15F5B8BC}</Project>
+      <Name>LowLevel</Name>
+    </ProjectReference>
+    <ProjectReference Include="G:\mh\game_server-develop\PhysX\physx\compiler\vc15win64\sdk_source_bin\LowLevelAABB.vcxproj">
+      <Project>{0C8D7C28-A277-3AD1-996C-95DB27F57781}</Project>
+      <Name>LowLevelAABB</Name>
+    </ProjectReference>
+    <ProjectReference Include="G:\mh\game_server-develop\PhysX\physx\compiler\vc15win64\sdk_source_bin\LowLevelDynamics.vcxproj">
+      <Project>{DFD5B03C-D687-34C5-AAA2-4F1189E1807E}</Project>
+      <Name>LowLevelDynamics</Name>
+    </ProjectReference>
+    <ProjectReference Include="G:\mh\game_server-develop\PhysX\physx\compiler\vc15win64\sdk_source_bin\PhysX.vcxproj">
+      <Project>{313CF037-087B-3B41-9676-81694483A37B}</Project>
+      <Name>PhysX</Name>
+    </ProjectReference>
+    <ProjectReference Include="G:\mh\game_server-develop\PhysX\physx\compiler\vc15win64\sdk_source_bin\PhysXCharacterKinematic.vcxproj">
+      <Project>{7DDE5350-37AC-3EB1-8EE6-6A24547321D2}</Project>
+      <Name>PhysXCharacterKinematic</Name>
+    </ProjectReference>
+    <ProjectReference Include="G:\mh\game_server-develop\PhysX\physx\compiler\vc15win64\sdk_source_bin\PhysXCommon.vcxproj">
+      <Project>{A3480B7A-9408-3666-84B5-0D8833E30077}</Project>
+      <Name>PhysXCommon</Name>
+    </ProjectReference>
+    <ProjectReference Include="G:\mh\game_server-develop\PhysX\physx\compiler\vc15win64\sdk_source_bin\PhysXCooking.vcxproj">
+      <Project>{19A14B8D-9195-39AB-9147-4CE5AAD58F4C}</Project>
+      <Name>PhysXCooking</Name>
+    </ProjectReference>
+    <ProjectReference Include="G:\mh\game_server-develop\PhysX\physx\compiler\vc15win64\sdk_source_bin\PhysXExtensions.vcxproj">
+      <Project>{FB1953D3-872F-317F-A056-C8670B9ED9D3}</Project>
+      <Name>PhysXExtensions</Name>
+    </ProjectReference>
+    <ProjectReference Include="G:\mh\game_server-develop\PhysX\physx\compiler\vc15win64\sdk_source_bin\PhysXFoundation.vcxproj">
+      <Project>{2428D015-A1B4-3EDE-832C-C5A23A163C15}</Project>
+      <Name>PhysXFoundation</Name>
+    </ProjectReference>
+    <ProjectReference Include="G:\mh\game_server-develop\PhysX\physx\compiler\vc15win64\sdk_source_bin\PhysXPvdSDK.vcxproj">
+      <Project>{B9A332B6-6783-3779-BFC9-789A0075CA37}</Project>
+      <Name>PhysXPvdSDK</Name>
+    </ProjectReference>
+    <ProjectReference Include="G:\mh\game_server-develop\PhysX\physx\compiler\vc15win64\sdk_source_bin\PhysXTask.vcxproj">
+      <Project>{9C553E48-58AC-3EB2-AE0C-0862953A11EB}</Project>
+      <Name>PhysXTask</Name>
+    </ProjectReference>
+    <ProjectReference Include="G:\mh\game_server-develop\PhysX\physx\compiler\vc15win64\sdk_source_bin\PhysXVehicle.vcxproj">
+      <Project>{07C36BBD-2F3D-3414-A4B2-D26AAAE1BAF6}</Project>
+      <Name>PhysXVehicle</Name>
+    </ProjectReference>
+    <ProjectReference Include="G:\mh\game_server-develop\PhysX\physx\compiler\vc15win64\sdk_source_bin\SceneQuery.vcxproj">
+      <Project>{9399C5DA-B9EE-3F2B-8C16-D84480C06261}</Project>
+      <Name>SceneQuery</Name>
+    </ProjectReference>
+    <ProjectReference Include="G:\mh\game_server-develop\PhysX\physx\compiler\vc15win64\sdk_source_bin\SimulationController.vcxproj">
+      <Project>{3656E663-7F60-3FAD-BA29-91CFAA2290F5}</Project>
+      <Name>SimulationController</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>
