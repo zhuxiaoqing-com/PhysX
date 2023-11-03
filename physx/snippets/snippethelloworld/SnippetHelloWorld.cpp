@@ -148,8 +148,19 @@ void keyPress(unsigned char key, const PxTransform& camera)
 	switch(toupper(key))
 	{
 	case 'B':	createStack(PxTransform(PxVec3(0,0,stackZ-=10.0f)), 10, 2.0f);						break;
-	case ' ':	createDynamic(camera, PxSphereGeometry(3.0f), camera.rotate(PxVec3(0,0,-1))*200);	break;
+	case ' ':	createDynamic(camera, PxBoxGeometry(3.0f,3.0f,3.0f), camera.rotate(PxVec3(0,0,-1))*200);	break;
 	}
+
+	PxVec3 unitDir(-1,1,-1);
+	PxReal distance = 100;
+	PxBoxGeometry geom0(3.0f, 3.0f, 3.0f);
+	PxTransform pose0(3, 3, 3);
+	PxBoxGeometry geom1(3.0f, 3.0f, 3.0f);
+	PxTransform pose1(4, 4, 4);
+	//PxTransform pose1(4, 4, 4,PxQuat(0.52f,PxVec3(0,1,0)));
+	PxSweepHit hit1;
+	physx::PxHitFlag::Enum hit_flags = PxHitFlag::eMTD;
+ 	physx::PxGeometryQuery::sweep(unitDir, distance, geom0, pose0, geom1, pose1, hit1, hit_flags);
 }
 
 int snippetMain(int, const char*const*)
@@ -165,5 +176,6 @@ int snippetMain(int, const char*const*)
 	cleanupPhysics(false);
 #endif
 
+	
 	return 0;
 }

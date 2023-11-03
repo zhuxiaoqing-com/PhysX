@@ -18,26 +18,66 @@
   ExtPrismaticJoint.cpp
   ExtPvd.cpp
   ExtPxStringTable.cpp
+G:\mh\game_server-develop\PhysX\physx\include\geometry/PxGeometryQuery.h : error C2220: 警告被视为错误 - 没有生成“object”文件 (编译源文件 G:\mh\game_server-develop\PhysX\physx\source\physxextensions\src\ExtDistanceJoint.cpp)
+G:\mh\game_server-develop\PhysX\physx\include\geometry/PxGeometryQuery.h : error C2220: 警告被视为错误 - 没有生成“object”文件 (编译源文件 G:\mh\game_server-develop\PhysX\physx\source\physxextensions\src\ExtD6Joint.cpp)
+G:\mh\game_server-develop\PhysX\physx\include\geometry/PxGeometryQuery.h : warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失 (编译源文件 G:\mh\game_server-develop\PhysX\physx\source\physxextensions\src\ExtDistanceJoint.cpp)
+G:\mh\game_server-develop\PhysX\physx\include\geometry/PxGeometryQuery.h : warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失 (编译源文件 G:\mh\game_server-develop\PhysX\physx\source\physxextensions\src\ExtD6Joint.cpp)
+G:\mh\game_server-develop\PhysX\physx\include\geometry/PxGeometryQuery.h : error C2220: 警告被视为错误 - 没有生成“object”文件 (编译源文件 G:\mh\game_server-develop\PhysX\physx\source\physxextensions\src\ExtContactJoint.cpp)
+G:\mh\game_server-develop\PhysX\physx\include\geometry/PxGeometryQuery.h : warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失 (编译源文件 G:\mh\game_server-develop\PhysX\physx\source\physxextensions\src\ExtContactJoint.cpp)
+G:\mh\game_server-develop\PhysX\physx\include\geometry/PxGeometryQuery.h : error C2220: 警告被视为错误 - 没有生成“object”文件 (编译源文件 G:\mh\game_server-develop\PhysX\physx\source\physxextensions\src\ExtExtensions.cpp)
+G:\mh\game_server-develop\PhysX\physx\include\geometry/PxGeometryQuery.h : warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失 (编译源文件 G:\mh\game_server-develop\PhysX\physx\source\physxextensions\src\ExtExtensions.cpp)
   ExtRaycastCCD.cpp
   ExtRevoluteJoint.cpp
+G:\mh\game_server-develop\PhysX\physx\include\geometry/PxGeometryQuery.h : error C2220: 警告被视为错误 - 没有生成“object”文件 (编译源文件 G:\mh\game_server-develop\PhysX\physx\source\physxextensions\src\ExtPvd.cpp)
+G:\mh\game_server-develop\PhysX\physx\include\geometry/PxGeometryQuery.h : warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失 (编译源文件 G:\mh\game_server-develop\PhysX\physx\source\physxextensions\src\ExtPvd.cpp)
+G:\mh\game_server-develop\PhysX\physx\include\geometry/PxGeometryQuery.h : error C2220: 警告被视为错误 - 没有生成“object”文件 (编译源文件 G:\mh\game_server-develop\PhysX\physx\source\physxextensions\src\ExtRaycastCCD.cpp)
+G:\mh\game_server-develop\PhysX\physx\include\geometry/PxGeometryQuery.h : warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失 (编译源文件 G:\mh\game_server-develop\PhysX\physx\source\physxextensions\src\ExtRaycastCCD.cpp)
+G:\mh\game_server-develop\PhysX\physx\include\geometry/PxGeometryQuery.h : error C2220: 警告被视为错误 - 没有生成“object”文件 (编译源文件 G:\mh\game_server-develop\PhysX\physx\source\physxextensions\src\ExtFixedJoint.cpp)
+G:\mh\game_server-develop\PhysX\physx\include\geometry/PxGeometryQuery.h : warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失 (编译源文件 G:\mh\game_server-develop\PhysX\physx\source\physxextensions\src\ExtFixedJoint.cpp)
+G:\mh\game_server-develop\PhysX\physx\include\geometry/PxGeometryQuery.h : error C2220: 警告被视为错误 - 没有生成“object”文件 (编译源文件 G:\mh\game_server-develop\PhysX\physx\source\physxextensions\src\ExtJoint.cpp)
+G:\mh\game_server-develop\PhysX\physx\include\geometry/PxGeometryQuery.h : warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失 (编译源文件 G:\mh\game_server-develop\PhysX\physx\source\physxextensions\src\ExtJoint.cpp)
+G:\mh\game_server-develop\PhysX\physx\include\geometry/PxGeometryQuery.h : error C2220: 警告被视为错误 - 没有生成“object”文件 (编译源文件 G:\mh\game_server-develop\PhysX\physx\source\physxextensions\src\ExtPrismaticJoint.cpp)
+G:\mh\game_server-develop\PhysX\physx\include\geometry/PxGeometryQuery.h : warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失 (编译源文件 G:\mh\game_server-develop\PhysX\physx\source\physxextensions\src\ExtPrismaticJoint.cpp)
   ExtRigidBodyExt.cpp
+G:\mh\game_server-develop\PhysX\physx\include\geometry/PxGeometryQuery.h : error C2220: 警告被视为错误 - 没有生成“object”文件 (编译源文件 G:\mh\game_server-develop\PhysX\physx\source\physxextensions\src\ExtMetaData.cpp)
+G:\mh\game_server-develop\PhysX\physx\include\geometry/PxGeometryQuery.h : warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失 (编译源文件 G:\mh\game_server-develop\PhysX\physx\source\physxextensions\src\ExtMetaData.cpp)
   ExtRigidActorExt.cpp
+G:\mh\game_server-develop\PhysX\physx\include\geometry/PxGeometryQuery.h : error C2220: 警告被视为错误 - 没有生成“object”文件 (编译源文件 G:\mh\game_server-develop\PhysX\physx\source\physxextensions\src\ExtRigidActorExt.cpp)
+G:\mh\game_server-develop\PhysX\physx\include\geometry/PxGeometryQuery.h : warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失 (编译源文件 G:\mh\game_server-develop\PhysX\physx\source\physxextensions\src\ExtRigidActorExt.cpp)
+G:\mh\game_server-develop\PhysX\physx\include\geometry/PxGeometryQuery.h : error C2220: 警告被视为错误 - 没有生成“object”文件 (编译源文件 G:\mh\game_server-develop\PhysX\physx\source\physxextensions\src\ExtRigidBodyExt.cpp)
+G:\mh\game_server-develop\PhysX\physx\include\geometry/PxGeometryQuery.h : warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失 (编译源文件 G:\mh\game_server-develop\PhysX\physx\source\physxextensions\src\ExtRigidBodyExt.cpp)
   ExtSceneQueryExt.cpp
   ExtSimpleFactory.cpp
   ExtSmoothNormals.cpp
   ExtSphericalJoint.cpp
   ExtTriangleMeshExt.cpp
+G:\mh\game_server-develop\PhysX\physx\include\geometry/PxGeometryQuery.h : error C2220: 警告被视为错误 - 没有生成“object”文件 (编译源文件 G:\mh\game_server-develop\PhysX\physx\source\physxextensions\src\ExtRevoluteJoint.cpp)
+G:\mh\game_server-develop\PhysX\physx\include\geometry/PxGeometryQuery.h : warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失 (编译源文件 G:\mh\game_server-develop\PhysX\physx\source\physxextensions\src\ExtRevoluteJoint.cpp)
   PxExtensionAutoGeneratedMetaDataObjects.cpp
   SnSerialization.cpp
   SnSerializationRegistry.cpp
+G:\mh\game_server-develop\PhysX\physx\include\geometry/PxGeometryQuery.h : error C2220: 警告被视为错误 - 没有生成“object”文件 (编译源文件 G:\mh\game_server-develop\PhysX\physx\source\physxextensions\src\ExtTriangleMeshExt.cpp)
+G:\mh\game_server-develop\PhysX\physx\include\geometry/PxGeometryQuery.h : warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失 (编译源文件 G:\mh\game_server-develop\PhysX\physx\source\physxextensions\src\ExtTriangleMeshExt.cpp)
   SnSerialUtils.cpp
   SnJointRepXSerializer.cpp
   SnRepXCoreSerializer.cpp
   SnRepXUpgrader.cpp
+G:\mh\game_server-develop\PhysX\physx\include\geometry/PxGeometryQuery.h : error C2220: 警告被视为错误 - 没有生成“object”文件 (编译源文件 G:\mh\game_server-develop\PhysX\physx\source\physxextensions\src\ExtSphericalJoint.cpp)
+G:\mh\game_server-develop\PhysX\physx\include\geometry/PxGeometryQuery.h : warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失 (编译源文件 G:\mh\game_server-develop\PhysX\physx\source\physxextensions\src\ExtSphericalJoint.cpp)
+g:\mh\game_server-develop\physx\physx\include\geometry/PxGeometryQuery.h : error C2220: 警告被视为错误 - 没有生成“object”文件 (编译源文件 G:\mh\game_server-develop\PhysX\physx\source\physxextensions\src\serialization\SnSerialization.cpp)
+g:\mh\game_server-develop\physx\physx\include\geometry/PxGeometryQuery.h : warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失 (编译源文件 G:\mh\game_server-develop\PhysX\physx\source\physxextensions\src\serialization\SnSerialization.cpp)
+g:\mh\game_server-develop\physx\physx\include\geometry/PxGeometryQuery.h : error C2220: 警告被视为错误 - 没有生成“object”文件 (编译源文件 G:\mh\game_server-develop\PhysX\physx\source\physxmetadata\extensions\src\PxExtensionAutoGeneratedMetaDataObjects.cpp)
+g:\mh\game_server-develop\physx\physx\include\geometry/PxGeometryQuery.h : warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失 (编译源文件 G:\mh\game_server-develop\PhysX\physx\source\physxmetadata\extensions\src\PxExtensionAutoGeneratedMetaDataObjects.cpp)
   SnXmlSerialization.cpp
+G:\mh\game_server-develop\PhysX\physx\include\geometry/PxGeometryQuery.h : error C2220: 警告被视为错误 - 没有生成“object”文件 (编译源文件 G:\mh\game_server-develop\PhysX\physx\source\physxextensions\src\serialization\Xml\SnJointRepXSerializer.cpp)
+G:\mh\game_server-develop\PhysX\physx\include\geometry/PxGeometryQuery.h : warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失 (编译源文件 G:\mh\game_server-develop\PhysX\physx\source\physxextensions\src\serialization\Xml\SnJointRepXSerializer.cpp)
   SnBinaryDeserialization.cpp
   SnBinarySerialization.cpp
+g:\mh\game_server-develop\physx\physx\include\geometry/PxGeometryQuery.h : error C2220: 警告被视为错误 - 没有生成“object”文件 (编译源文件 G:\mh\game_server-develop\PhysX\physx\source\physxextensions\src\serialization\Xml\SnRepXCoreSerializer.cpp)
+g:\mh\game_server-develop\physx\physx\include\geometry/PxGeometryQuery.h : warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失 (编译源文件 G:\mh\game_server-develop\PhysX\physx\source\physxextensions\src\serialization\Xml\SnRepXCoreSerializer.cpp)
   SnConvX.cpp
+g:\mh\game_server-develop\physx\physx\include\geometry/PxGeometryQuery.h : error C2220: 警告被视为错误 - 没有生成“object”文件 (编译源文件 G:\mh\game_server-develop\PhysX\physx\source\physxextensions\src\serialization\Xml\SnXmlSerialization.cpp)
+g:\mh\game_server-develop\physx\physx\include\geometry/PxGeometryQuery.h : warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失 (编译源文件 G:\mh\game_server-develop\PhysX\physx\source\physxextensions\src\serialization\Xml\SnXmlSerialization.cpp)
   SnConvX_Align.cpp
   SnConvX_Convert.cpp
   SnConvX_Error.cpp
@@ -45,4 +85,3 @@
   SnConvX_Output.cpp
   SnConvX_Union.cpp
   SnSerializationContext.cpp
-  PhysXExtensions.vcxproj -> G:\mh\game_server-develop\PhysX\physx\bin\win.x86_64.vc141.mt\checked\PhysXExtensions_static_64.lib

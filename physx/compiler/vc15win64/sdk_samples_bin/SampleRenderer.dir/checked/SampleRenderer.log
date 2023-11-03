@@ -1,0 +1,95 @@
+﻿  Building Custom Rule G:/mh/game_server-develop/PhysX/physx/samples/compiler/cmake/CMakeLists.txt
+  NULLRenderer.cpp
+  NULLRendererDirectionalLight.cpp
+  NULLRendererIndexBuffer.cpp
+  NULLRendererInstanceBuffer.cpp
+  NULLRendererMaterial.cpp
+  NULLRendererMesh.cpp
+  NULLRendererSpotLight.cpp
+  NULLRendererTexture2D.cpp
+  NULLRendererVertexBuffer.cpp
+  D3D9Renderer.cpp
+  D3D9RendererDirectionalLight.cpp
+  D3D9RendererIndexBuffer.cpp
+  D3D9RendererInstanceBuffer.cpp
+  D3D9RendererMaterial.cpp
+  D3D9RendererMesh.cpp
+g:\mh\game_server-develop\physx\physx\samples\sampleframework\renderer\src\d3d9\D3D9Renderer.h(42): fatal error C1083: 无法打开包括文件: “d3dx9.h”: No such file or directory (编译源文件 G:\mh\game_server-develop\PhysX\physx\samples\sampleframework\renderer\src\d3d9\D3D9RendererDirectionalLight.cpp)
+  D3D9RendererSpotLight.cpp
+g:\mh\game_server-develop\physx\physx\samples\sampleframework\renderer\src\d3d9\D3D9Renderer.h(42): fatal error C1083: 无法打开包括文件: “d3dx9.h”: No such file or directory (编译源文件 G:\mh\game_server-develop\PhysX\physx\samples\sampleframework\renderer\src\d3d9\D3D9Renderer.cpp)
+  D3D9RendererTarget.cpp
+  D3D9RendererTexture2D.cpp
+  D3D9RendererVertexBuffer.cpp
+  D3D9WPFRenderer.cpp
+  D3D11Renderer.cpp
+g:\mh\game_server-develop\physx\physx\samples\sampleframework\renderer\src\d3d9\D3D9Renderer.h(42): fatal error C1083: 无法打开包括文件: “d3dx9.h”: No such file or directory (编译源文件 G:\mh\game_server-develop\PhysX\physx\samples\sampleframework\renderer\src\d3d9\D3D9RendererIndexBuffer.cpp)
+  D3D11RendererDirectionalLight.cpp
+  D3D11RendererIndexBuffer.cpp
+g:\mh\game_server-develop\physx\physx\samples\sampleframework\renderer\src\d3d9\D3D9Renderer.h(42): fatal error C1083: 无法打开包括文件: “d3dx9.h”: No such file or directory (编译源文件 G:\mh\game_server-develop\PhysX\physx\samples\sampleframework\renderer\src\d3d9\D3D9RendererMesh.cpp)
+  D3D11RendererInstanceBuffer.cpp
+  D3D11RendererMaterial.cpp
+g:\mh\game_server-develop\physx\physx\samples\sampleframework\renderer\src\d3d9\D3D9Renderer.h(42): fatal error C1083: 无法打开包括文件: “d3dx9.h”: No such file or directory (编译源文件 G:\mh\game_server-develop\PhysX\physx\samples\sampleframework\renderer\src\d3d9\D3D9RendererMaterial.cpp)
+  D3D11RendererMesh.cpp
+g:\mh\game_server-develop\physx\physx\samples\sampleframework\renderer\src\d3d9\D3D9Renderer.h(42): fatal error C1083: 无法打开包括文件: “d3dx9.h”: No such file or directory (编译源文件 G:\mh\game_server-develop\PhysX\physx\samples\sampleframework\renderer\src\d3d9\D3D9RendererInstanceBuffer.cpp)
+  D3D11RendererSpotLight.cpp
+g:\mh\game_server-develop\physx\physx\samples\sampleframework\renderer\src\d3d9\D3D9Renderer.h(42): fatal error C1083: 无法打开包括文件: “d3dx9.h”: No such file or directory (编译源文件 G:\mh\game_server-develop\PhysX\physx\samples\sampleframework\renderer\src\d3d9\D3D9RendererTarget.cpp)
+  D3D11RendererTarget.cpp
+g:\mh\game_server-develop\physx\physx\samples\sampleframework\renderer\src\d3d9\D3D9Renderer.h(42): fatal error C1083: 无法打开包括文件: “d3dx9.h”: No such file or directory (编译源文件 G:\mh\game_server-develop\PhysX\physx\samples\sampleframework\renderer\src\d3d9\D3D9RendererSpotLight.cpp)
+  D3D11RendererTexture2D.cpp
+g:\mh\game_server-develop\physx\physx\samples\sampleframework\renderer\src\d3d9\D3D9Renderer.h(42): fatal error C1083: 无法打开包括文件: “d3dx9.h”: No such file or directory (编译源文件 G:\mh\game_server-develop\PhysX\physx\samples\sampleframework\renderer\src\d3d9\D3D9RendererTexture2D.cpp)
+  D3D11RendererTexture3D.cpp
+g:\mh\game_server-develop\physx\physx\samples\sampleframework\renderer\src\d3d9\D3D9Renderer.h(42): fatal error C1083: 无法打开包括文件: “d3dx9.h”: No such file or directory (编译源文件 G:\mh\game_server-develop\PhysX\physx\samples\sampleframework\renderer\src\d3d9\D3D9RendererVertexBuffer.cpp)
+g:\mh\game_server-develop\physx\physx\samples\sampleframework\renderer\src\d3d9\D3D9Renderer.h(42): fatal error C1083: 无法打开包括文件: “d3dx9.h”: No such file or directory (编译源文件 G:\mh\game_server-develop\PhysX\physx\samples\sampleframework\renderer\src\d3d9\D3D9WPFRenderer.cpp)
+  D3D11RendererUtils.cpp
+  D3D11RendererVariableManager.cpp
+g:\mh\game_server-develop\physx\physx\samples\sampleframework\renderer\src\d3d11\D3D11RendererUtils.h(38): fatal error C1083: 无法打开包括文件: “d3dx11tex.h”: No such file or directory (编译源文件 G:\mh\game_server-develop\PhysX\physx\samples\sampleframework\renderer\src\d3d11\D3D11Renderer.cpp)
+  D3D11RendererVertexBuffer.cpp
+g:\mh\game_server-develop\physx\physx\samples\sampleframework\renderer\src\d3d11\D3D11RendererUtils.h(38): fatal error C1083: 无法打开包括文件: “d3dx11tex.h”: No such file or directory (编译源文件 G:\mh\game_server-develop\PhysX\physx\samples\sampleframework\renderer\src\d3d11\D3D11RendererMaterial.cpp)
+  OGLRenderer.cpp
+  OGLRendererDirectionalLight.cpp
+  OGLRendererIndexBuffer.cpp
+  OGLRendererInstanceBuffer.cpp
+  OGLRendererMaterial.cpp
+g:\mh\game_server-develop\physx\physx\samples\sampleframework\renderer\src\d3d11\D3D11RendererUtils.h(38): fatal error C1083: 无法打开包括文件: “d3dx11tex.h”: No such file or directory (编译源文件 G:\mh\game_server-develop\PhysX\physx\samples\sampleframework\renderer\src\d3d11\D3D11RendererMesh.cpp)
+  OGLRendererMesh.cpp
+g:\mh\game_server-develop\physx\physx\samples\sampleframework\renderer\src\d3d11\D3D11RendererUtils.h(38): fatal error C1083: 无法打开包括文件: “d3dx11tex.h”: No such file or directory (编译源文件 G:\mh\game_server-develop\PhysX\physx\samples\sampleframework\renderer\src\d3d11\D3D11RendererUtils.cpp)
+g:\mh\game_server-develop\physx\physx\samples\sampleframework\renderer\src\d3d11\D3D11RendererUtils.h(38): fatal error C1083: 无法打开包括文件: “d3dx11tex.h”: No such file or directory (编译源文件 G:\mh\game_server-develop\PhysX\physx\samples\sampleframework\renderer\src\d3d11\D3D11RendererVariableManager.cpp)
+  OGLRendererSpotLight.cpp
+  OGLRendererTexture2D.cpp
+  OGLRendererVertexBuffer.cpp
+  Renderer.cpp
+  RendererBoxShape.cpp
+  RendererCapsuleShape.cpp
+  RendererColor.cpp
+  RendererDesc.cpp
+  RendererDirectionalLight.cpp
+  RendererDirectionalLightDesc.cpp
+  RendererGridShape.cpp
+  RendererIndexBuffer.cpp
+  RendererIndexBufferDesc.cpp
+  RendererInstanceBuffer.cpp
+  RendererInstanceBufferDesc.cpp
+  RendererLight.cpp
+  RendererLightDesc.cpp
+  RendererMaterial.cpp
+g:\mh\game_server-develop\physx\physx\samples\sampleframework\renderer\src\d3d9/D3D9Renderer.h(42): fatal error C1083: 无法打开包括文件: “d3dx9.h”: No such file or directory (编译源文件 G:\mh\game_server-develop\PhysX\physx\samples\sampleframework\renderer\src\Renderer.cpp)
+  RendererMaterialDesc.cpp
+  RendererMaterialInstance.cpp
+  RendererMesh.cpp
+  RendererMeshContext.cpp
+  RendererMeshDesc.cpp
+  RendererMeshShape.cpp
+  RendererProjection.cpp
+  RendererShape.cpp
+  RendererSpotLight.cpp
+  RendererSpotLightDesc.cpp
+  RendererTarget.cpp
+  RendererTargetDesc.cpp
+  RendererTerrainShape.cpp
+  RendererTexture.cpp
+  RendererTexture2D.cpp
+  RendererTexture2DDesc.cpp
+  RendererTextureDesc.cpp
+  RendererVertexBuffer.cpp
+  RendererVertexBufferDesc.cpp
+  RendererWindow.cpp

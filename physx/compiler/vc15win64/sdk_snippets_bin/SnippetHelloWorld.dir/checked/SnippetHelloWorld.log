@@ -2,4 +2,7 @@
   ClassicMain.cpp
   SnippetHelloWorld.cpp
   SnippetHelloWorldRender.cpp
-  SnippetHelloWorld.vcxproj -> G:\mh\game_server-develop\PhysX\physx\bin\win.x86_64.vc141.mt\checked\SnippetHelloWorld_64.exe
+g:\mh\game_server-develop\physx\physx\include\geometry/PxGeometryQuery.h : error C2220: 警告被视为错误 - 没有生成“object”文件 (编译源文件 G:\mh\game_server-develop\PhysX\physx\snippets\snippethelloworld\SnippetHelloWorld.cpp)
+g:\mh\game_server-develop\physx\physx\include\geometry/PxGeometryQuery.h : warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失 (编译源文件 G:\mh\game_server-develop\PhysX\physx\snippets\snippethelloworld\SnippetHelloWorld.cpp)
+g:\mh\game_server-develop\physx\physx\include\geometry/PxGeometryQuery.h : error C2220: 警告被视为错误 - 没有生成“object”文件 (编译源文件 G:\mh\game_server-develop\PhysX\physx\snippets\snippethelloworld\SnippetHelloWorldRender.cpp)
+g:\mh\game_server-develop\physx\physx\include\geometry/PxGeometryQuery.h : warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失 (编译源文件 G:\mh\game_server-develop\PhysX\physx\snippets\snippethelloworld\SnippetHelloWorldRender.cpp)

@@ -95,6 +95,7 @@ namespace Gu
 	}
 
 
+	// 其实就是找线段离原点最近的点
 	PX_NOALIAS PX_FORCE_INLINE Ps::aos::Vec3V closestPtPointSegment(Ps::aos::Vec3V* PX_RESTRICT Q, PxU32& size)
 	{
 		using namespace Ps::aos;
@@ -113,14 +114,15 @@ namespace Gu
 		const BoolV con = FIsGrtrOrEq(FEps(), denom);//FIsEq(denom, zero);
 		//TODO - can we get rid of this branch? The problem is size, which isn't a vector!
 		if(BAllEqTTTT(con))
-		{
+		{// 如果 两个支撑点基本坐标相等 就删除一个支撑点; 然后最近点就返回支撑点
 			size = 1;
 			return Q[0];
 		}
 
 	/*	const PxU32 count = BAllEq(con, bTrue);
 		size = 2 - count;*/
-		
+
+		// 将其原点投影到线段上的长度限制在 0~1之间
 		const FloatV tValue = FClamp(FDiv(nom, denom), zero, one);
 		return V3ScaleAdd(ab, tValue, a);
 	}
@@ -178,10 +180,10 @@ namespace Gu
 		const Vec3V ab = V3Sub(b, a);
 		const Vec3V ac = V3Sub(c, a);
 
-		const Vec3V n = V3Cross(ab, ac);
+		const Vec3V n = V3Cross(ab, ac); // 求出三角形的面积*2
 		//ML: if the shape is oblong, the degeneracy test sometime can't catch the degeneracy in the tetraheron. Therefore, we need to make sure we still can ternimate with the previous
 		//triangle by returning the maxinum distance. 
-		const FloatV nn = V3Dot(n, n);
+		const FloatV nn = V3Dot(n, n); // 再次检测三角形三条线是否共线
 		if (FAllEq(nn, zero))
 			return FMax();
 
@@ -196,24 +198,34 @@ namespace Gu
 		const VecCrossV crossA = V3PrepareCross(a);
 		const VecCrossV crossB = V3PrepareCross(b);
 		const VecCrossV crossC = V3PrepareCross(c);
-		const Vec3V bCrossC = V3Cross(crossB, crossC);
-		const Vec3V cCrossA = V3Cross(crossC, crossA);
-		const Vec3V aCrossB = V3Cross(crossA, crossB);
-
+		const Vec3V bCrossC = V3Cross(crossB, crossC);//bc的面积 这里是直接按 a-origin;b-origin;c-origin; 来计算的
+		const Vec3V cCrossA = V3Cross(crossC, crossA);//ca的面积
+		const Vec3V aCrossB = V3Cross(crossA, crossB);//ab的面积
+		
+		// 使用 沃罗诺伊地区(voronoi Regions)来分析 原点在哪条边
+		// 计算出来以后计算bc面积和三角形总面积的投影 如果都是正的说明 三角形包含了原点; 可以看 closestPtPointTriangleBaryCentric.jpg 方便理解
 		const FloatV va = V3Dot(n, bCrossC);//edge region of BC, signed area rbc, u = S(rbc)/S(abc) for a
 		const FloatV vb = V3Dot(n, cCrossA);//edge region of AC, signed area rac, v = S(rca)/S(abc) for b
 		const FloatV vc = V3Dot(n, aCrossB);//edge region of AB, signed area rab, w = S(rab)/S(abc) for c
 
+		// 三个面都是朝着原点的
 		const BoolV isFacePoints = BAnd(FIsGrtrOrEq(va, zero), BAnd(FIsGrtrOrEq(vb, zero), FIsGrtrOrEq(vc, zero)));
 
 
 		//face region
 		if(BAllEqTTTT(isFacePoints))
-		{	
+		{
+			/**
+			 *https://zhuanlan.zhihu.com/p/144360079
+			 * 这里用到了 重心坐标（Barycentric Coordinates）
+			 * 而这里的重心坐标的点p就是(0,0) n法向量是以p点左右基准点的
+			 * a投影到n法向量的话 就是a离圆心最近的点
+			 */
+			// n dot a / nn = n*a*cosa/nn = a投影在n上的值/n=t 
 			const FloatV t = FDiv(V3Dot(n, a), nn);
-			const Vec3V q = V3Scale(n, t);
+			const Vec3V q = V3Scale(n, t); // 求出距离原点最近的点
 			closestPt = q;
-			return V3Dot(q, q);
+			return V3Dot(q, q); // 原点点乘返回
 		}
 
 		const Vec3V ap = V3Neg(a);
@@ -325,10 +337,10 @@ namespace Gu
 		const Vec3V ab = V3Sub(b, a);
 		const Vec3V ac = V3Sub(c, a);
 		const Vec3V signArea = V3Cross(ab, ac);//0.5*(abXac)
-		const FloatV area = V3Dot(signArea, signArea);
-		if(FAllGrtrOrEq(eps, area))
+		const FloatV area = V3Dot(signArea, signArea);// 长度平方
+		if(FAllGrtrOrEq(eps, area))// 如果长度为0 说明abxac是在一条线上;
 		{
-			//degenerate
+			//degenerate 退化 删除一个点 用找线段离原点最近的点的算法
 			size = 2;
 			return closestPtPointSegment(Q, size);
 		}
@@ -419,11 +431,11 @@ namespace Gu
 		{
 		case 1:
 			{
-				return support;
+				return support;// 只有一个点最近点就是 支撑点
 			}
 		case 2:
 			{
-			return closestPtPointSegment(Q, size);
+			return closestPtPointSegment(Q, size);// 找原点投影在线段上最近的点
 			}
 		case 3:
 			{

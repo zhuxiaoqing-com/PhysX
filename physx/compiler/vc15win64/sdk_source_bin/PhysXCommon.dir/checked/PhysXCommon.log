@@ -13,6 +13,8 @@
   GuCCTSweepTests.cpp
   GuGeometryQuery.cpp
   GuGeometryUnion.cpp
+G:\mh\game_server-develop\PhysX\physx\include\geometry/PxGeometryQuery.h : error C2220: 警告被视为错误 - 没有生成“object”文件 (编译源文件 G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\GuGeometryQuery.cpp)
+G:\mh\game_server-develop\PhysX\physx\include\geometry/PxGeometryQuery.h : warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失 (编译源文件 G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\GuGeometryQuery.cpp)
   GuInternal.cpp
   GuMeshFactory.cpp
   GuMetaData.cpp
@@ -29,9 +31,17 @@
   GuCCDSweepPrimitives.cpp
   GuBarycentricCoordinates.cpp
   GuSeparatingAxes.cpp
+G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\gjk\GuGJKRaycast.h : error C2220: 警告被视为错误 - 没有生成“object”文件 (编译源文件 G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\GuSweepTests.cpp)
+G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\gjk\GuGJKRaycast.h : warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失 (编译源文件 G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\GuSweepTests.cpp)
   GuContactBoxBox.cpp
+G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\gjk\GuGJKRaycast.h : error C2220: 警告被视为错误 - 没有生成“object”文件 (编译源文件 G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\GuSweepSharedTests.cpp)
+G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\gjk\GuGJKRaycast.h : warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失 (编译源文件 G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\GuSweepSharedTests.cpp)
+G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\gjk\GuGJKRaycast.h : error C2220: 警告被视为错误 - 没有生成“object”文件 (编译源文件 G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\ccd\GuCCDSweepConvexMesh.cpp)
+G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\gjk\GuGJKRaycast.h : warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失 (编译源文件 G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\ccd\GuCCDSweepConvexMesh.cpp)
   GuContactCapsuleBox.cpp
   GuContactCapsuleCapsule.cpp
+G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\gjk\GuGJKRaycast.h : error C2220: 警告被视为错误 - 没有生成“object”文件 (编译源文件 G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\ccd\GuCCDSweepPrimitives.cpp)
+G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\gjk\GuGJKRaycast.h : warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失 (编译源文件 G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\ccd\GuCCDSweepPrimitives.cpp)
   GuContactCapsuleConvex.cpp
   GuContactCapsuleMesh.cpp
   GuContactConvexConvex.cpp
@@ -69,7 +79,11 @@
   GuIntersectionCapsuleTriangle.cpp
   GuIntersectionEdgeEdge.cpp
   GuIntersectionRayBox.cpp
+g:\mh\game_server-develop\physx\physx\source\geomutils\src\gjk\GuGJKRaycast.h : error C2220: 警告被视为错误 - 没有生成“object”文件 (编译源文件 G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\gjk\GuGJKTest.cpp)
+g:\mh\game_server-develop\physx\physx\source\geomutils\src\gjk\GuGJKRaycast.h : warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失 (编译源文件 G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\gjk\GuGJKTest.cpp)
   GuIntersectionRayCapsule.cpp
+G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\gjk\GuGJKRaycast.h : error C2220: 警告被视为错误 - 没有生成“object”文件 (编译源文件 G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\hf\GuSweepsHF.cpp)
+G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\gjk\GuGJKRaycast.h : warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失 (编译源文件 G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\hf\GuSweepsHF.cpp)
   GuIntersectionRaySphere.cpp
   GuIntersectionSphereBox.cpp
   GuIntersectionTriangleBox.cpp
@@ -86,6 +100,8 @@
   GuMidphaseBV4.cpp
   GuMeshQuery.cpp
   GuMidphaseRTree.cpp
+G:\mh\game_server-develop\PhysX\physx\include\geometry/PxGeometryQuery.h : error C2220: 警告被视为错误 - 没有生成“object”文件 (编译源文件 G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\mesh\GuMeshQuery.cpp)
+G:\mh\game_server-develop\PhysX\physx\include\geometry/PxGeometryQuery.h : warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失 (编译源文件 G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\mesh\GuMeshQuery.cpp)
   GuOverlapTestsMesh.cpp
   GuRTree.cpp
   GuRTreeQueries.cpp
@@ -97,6 +113,8 @@
   GuBV32Build.cpp
   GuPCMContactBoxBox.cpp
   GuPCMContactBoxConvex.cpp
+G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\gjk\GuGJKRaycast.h : error C2220: 警告被视为错误 - 没有生成“object”文件 (编译源文件 G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\mesh\GuSweepsMesh.cpp)
+G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\gjk\GuGJKRaycast.h : warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失 (编译源文件 G:\mh\game_server-develop\PhysX\physx\source\geomutils\src\mesh\GuSweepsMesh.cpp)
   GuPCMContactCapsuleBox.cpp
   GuPCMContactCapsuleCapsule.cpp
   GuPCMContactCapsuleConvex.cpp
@@ -132,5 +150,3 @@
   GuSweepSphereSphere.cpp
   GuSweepSphereTriangle.cpp
   GuSweepTriangleUtils.cpp
-    正在创建库 G:/mh/game_server-develop/PhysX/physx/bin/win.x86_64.vc141.mt/checked/PhysXCommon_64.lib 和对象 G:/mh/game_server-develop/PhysX/physx/bin/win.x86_64.vc141.mt/checked/PhysXCommon_64.exp
-  PhysXCommon.vcxproj -> G:\mh\game_server-develop\PhysX\physx\bin\win.x86_64.vc141.mt\checked\PhysXCommon_64.dll

@@ -9,4 +9,23 @@
   CctSweptBox.cpp
   CctSweptCapsule.cpp
   CctSweptVolume.cpp
-  PhysXCharacterKinematic.vcxproj -> G:\mh\game_server-develop\PhysX\physx\bin\win.x86_64.vc141.mt\checked\PhysXCharacterKinematic_static_64.lib
+G:\mh\game_server-develop\PhysX\physx\include\geometry/PxGeometryQuery.h : error C2220: 警告被视为错误 - 没有生成“object”文件 (编译源文件 G:\mh\game_server-develop\PhysX\physx\source\physxcharacterkinematic\src\CctCharacterController.cpp)
+G:\mh\game_server-develop\PhysX\physx\include\geometry/PxGeometryQuery.h : warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失 (编译源文件 G:\mh\game_server-develop\PhysX\physx\source\physxcharacterkinematic\src\CctCharacterController.cpp)
+G:\mh\game_server-develop\PhysX\physx\include\geometry/PxGeometryQuery.h : error C2220: 警告被视为错误 - 没有生成“object”文件 (编译源文件 G:\mh\game_server-develop\PhysX\physx\source\physxcharacterkinematic\src\CctSweptCapsule.cpp)
+G:\mh\game_server-develop\PhysX\physx\include\geometry/PxGeometryQuery.h : warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失 (编译源文件 G:\mh\game_server-develop\PhysX\physx\source\physxcharacterkinematic\src\CctSweptCapsule.cpp)
+G:\mh\game_server-develop\PhysX\physx\include\geometry/PxGeometryQuery.h : error C2220: 警告被视为错误 - 没有生成“object”文件 (编译源文件 G:\mh\game_server-develop\PhysX\physx\source\physxcharacterkinematic\src\CctCapsuleController.cpp)
+G:\mh\game_server-develop\PhysX\physx\include\geometry/PxGeometryQuery.h : warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失 (编译源文件 G:\mh\game_server-develop\PhysX\physx\source\physxcharacterkinematic\src\CctCapsuleController.cpp)
+G:\mh\game_server-develop\PhysX\physx\include\geometry/PxGeometryQuery.h : error C2220: 警告被视为错误 - 没有生成“object”文件 (编译源文件 G:\mh\game_server-develop\PhysX\physx\source\physxcharacterkinematic\src\CctObstacleContext.cpp)
+G:\mh\game_server-develop\PhysX\physx\include\geometry/PxGeometryQuery.h : warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失 (编译源文件 G:\mh\game_server-develop\PhysX\physx\source\physxcharacterkinematic\src\CctObstacleContext.cpp)
+G:\mh\game_server-develop\PhysX\physx\include\geometry/PxGeometryQuery.h : error C2220: 警告被视为错误 - 没有生成“object”文件 (编译源文件 G:\mh\game_server-develop\PhysX\physx\source\physxcharacterkinematic\src\CctSweptBox.cpp)
+G:\mh\game_server-develop\PhysX\physx\include\geometry/PxGeometryQuery.h : warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失 (编译源文件 G:\mh\game_server-develop\PhysX\physx\source\physxcharacterkinematic\src\CctSweptBox.cpp)
+G:\mh\game_server-develop\PhysX\physx\include\geometry/PxGeometryQuery.h : error C2220: 警告被视为错误 - 没有生成“object”文件 (编译源文件 G:\mh\game_server-develop\PhysX\physx\source\physxcharacterkinematic\src\CctCharacterControllerCallbacks.cpp)
+G:\mh\game_server-develop\PhysX\physx\include\geometry/PxGeometryQuery.h : warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失 (编译源文件 G:\mh\game_server-develop\PhysX\physx\source\physxcharacterkinematic\src\CctCharacterControllerCallbacks.cpp)
+G:\mh\game_server-develop\PhysX\physx\include\geometry/PxGeometryQuery.h : error C2220: 警告被视为错误 - 没有生成“object”文件 (编译源文件 G:\mh\game_server-develop\PhysX\physx\source\physxcharacterkinematic\src\CctSweptVolume.cpp)
+G:\mh\game_server-develop\PhysX\physx\include\geometry/PxGeometryQuery.h : error C2220: 警告被视为错误 - 没有生成“object”文件 (编译源文件 G:\mh\game_server-develop\PhysX\physx\source\physxcharacterkinematic\src\CctCharacterControllerManager.cpp)
+G:\mh\game_server-develop\PhysX\physx\include\geometry/PxGeometryQuery.h : warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失 (编译源文件 G:\mh\game_server-develop\PhysX\physx\source\physxcharacterkinematic\src\CctSweptVolume.cpp)
+G:\mh\game_server-develop\PhysX\physx\include\geometry/PxGeometryQuery.h : warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失 (编译源文件 G:\mh\game_server-develop\PhysX\physx\source\physxcharacterkinematic\src\CctCharacterControllerManager.cpp)
+G:\mh\game_server-develop\PhysX\physx\include\geometry/PxGeometryQuery.h : error C2220: 警告被视为错误 - 没有生成“object”文件 (编译源文件 G:\mh\game_server-develop\PhysX\physx\source\physxcharacterkinematic\src\CctBoxController.cpp)
+G:\mh\game_server-develop\PhysX\physx\include\geometry/PxGeometryQuery.h : warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失 (编译源文件 G:\mh\game_server-develop\PhysX\physx\source\physxcharacterkinematic\src\CctBoxController.cpp)
+G:\mh\game_server-develop\PhysX\physx\include\geometry/PxGeometryQuery.h : error C2220: 警告被视为错误 - 没有生成“object”文件 (编译源文件 G:\mh\game_server-develop\PhysX\physx\source\physxcharacterkinematic\src\CctController.cpp)
+G:\mh\game_server-develop\PhysX\physx\include\geometry/PxGeometryQuery.h : warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失 (编译源文件 G:\mh\game_server-develop\PhysX\physx\source\physxcharacterkinematic\src\CctController.cpp)

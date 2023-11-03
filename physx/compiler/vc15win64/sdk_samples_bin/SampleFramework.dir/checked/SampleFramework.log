@@ -1,0 +1,18 @@
+﻿  Building Custom Rule G:/mh/game_server-develop/PhysX/physx/samples/compiler/cmake/CMakeLists.txt
+  WindowsSampleAssetManager.cpp
+  nv_dds.cpp
+  ODBlock.cpp
+  SampleApplication.cpp
+  SampleAsset.cpp
+  SampleAssetManager.cpp
+  SampleCommandLine.cpp
+  SampleDirManager.cpp
+  SampleInputAsset.cpp
+  SampleLineDebugRender.cpp
+  SampleMaterialAsset.cpp
+  SamplePointDebugRender.cpp
+  SampleTextureAsset.cpp
+  SampleTree.cpp
+  SampleTriangleDebugRender.cpp
+  targa.cpp
+  SampleFramework.vcxproj -> G:\mh\game_server-develop\PhysX\physx\bin\win.x86_64.vc141.mt\checked\SampleFramework_static_64.lib

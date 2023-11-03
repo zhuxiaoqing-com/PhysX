@@ -221,6 +221,10 @@ if %errorlevel% neq 0 goto :VCEnd</Command>
       <Project>{50C49812-4737-3761-8603-7964EAB8C161}</Project>
       <Name>SnippetHelloWorld</Name>
     </ProjectReference>
+    <ProjectReference Include="G:\mh\game_server-develop\PhysX\physx\compiler\vc15win64\sdk_snippets_bin\SnippetHelloWorld_my.vcxproj">
+      <Project>{8EF0FEEE-1B1B-3C27-9C8A-2A34374E6826}</Project>
+      <Name>SnippetHelloWorld_my</Name>
+    </ProjectReference>
     <ProjectReference Include="G:\mh\game_server-develop\PhysX\physx\compiler\vc15win64\sdk_snippets_bin\SnippetImmediateArticulation.vcxproj">
       <Project>{A0E5B5D7-812D-3D02-AA9F-B9435BD5D80A}</Project>
       <Name>SnippetImmediateArticulation</Name>

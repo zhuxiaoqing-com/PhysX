@@ -5,6 +5,6 @@
 
 int snippetMain(int, const char*const*) {
     printf("hello world\n");
-    physx::PxGeometryQuery::sweep()
+    //physx::PxGeometryQuery::sweep();
     return 0;
 }

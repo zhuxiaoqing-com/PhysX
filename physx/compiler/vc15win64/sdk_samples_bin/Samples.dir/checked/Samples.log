@@ -1,0 +1,93 @@
+﻿  Building Custom Rule G:/mh/game_server-develop/PhysX/physx/samples/compiler/cmake/CMakeLists.txt
+  SampleBridges.cpp
+  SampleBridgesCCT.cpp
+  Planet.cpp
+  SampleCustomGravity.cpp
+  SampleCustomGravity_CCT.cpp
+  SampleCustomGravityBuilder.cpp
+  SampleCustomGravityCameraController.cpp
+  SampleCustomGravityFilterShader.cpp
+  SampleHelloWorld.cpp
+  ChunkLoader.cpp
+  MeshBuilder.cpp
+  SampleLargeWorld.cpp
+g:\mh\game_server-develop\physx\physx\include\geometry/PxGeometryQuery.h : error C2220: 警告被视为错误 - 没有生成“object”文件 (编译源文件 G:\mh\game_server-develop\PhysX\physx\samples\samplecustomgravity\SampleCustomGravityFilterShader.cpp)
+g:\mh\game_server-develop\physx\physx\include\geometry/PxGeometryQuery.h : warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失 (编译源文件 G:\mh\game_server-develop\PhysX\physx\samples\samplecustomgravity\SampleCustomGravityFilterShader.cpp)
+g:\mh\game_server-develop\physx\physx\include\geometry/PxGeometryQuery.h : error C2220: 警告被视为错误 - 没有生成“object”文件 (编译源文件 G:\mh\game_server-develop\PhysX\physx\samples\samplecustomgravity\SampleCustomGravity_CCT.cpp)
+g:\mh\game_server-develop\physx\physx\include\geometry/PxGeometryQuery.h : warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失 (编译源文件 G:\mh\game_server-develop\PhysX\physx\samples\samplecustomgravity\SampleCustomGravity_CCT.cpp)
+g:\mh\game_server-develop\physx\physx\include\geometry/PxGeometryQuery.h : error C2220: 警告被视为错误 - 没有生成“object”文件 (编译源文件 G:\mh\game_server-develop\PhysX\physx\samples\samplecustomgravity\SampleCustomGravityBuilder.cpp)
+g:\mh\game_server-develop\physx\physx\include\geometry/PxGeometryQuery.h : warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失 (编译源文件 G:\mh\game_server-develop\PhysX\physx\samples\samplecustomgravity\SampleCustomGravityBuilder.cpp)
+g:\mh\game_server-develop\physx\physx\include\geometry/PxGeometryQuery.h : error C2220: 警告被视为错误 - 没有生成“object”文件 (编译源文件 G:\mh\game_server-develop\PhysX\physx\samples\samplecustomgravity\SampleCustomGravity.cpp)
+g:\mh\game_server-develop\physx\physx\include\geometry/PxGeometryQuery.h : warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失 (编译源文件 G:\mh\game_server-develop\PhysX\physx\samples\samplecustomgravity\SampleCustomGravity.cpp)
+  SampleLargeWorldCCT.cpp
+g:\mh\game_server-develop\physx\physx\include\geometry/PxGeometryQuery.h : error C2220: 警告被视为错误 - 没有生成“object”文件 (编译源文件 G:\mh\game_server-develop\PhysX\physx\samples\samplecustomgravity\SampleCustomGravityCameraController.cpp)
+g:\mh\game_server-develop\physx\physx\include\geometry/PxGeometryQuery.h : warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失 (编译源文件 G:\mh\game_server-develop\PhysX\physx\samples\samplecustomgravity\SampleCustomGravityCameraController.cpp)
+g:\mh\game_server-develop\physx\physx\include\geometry/PxGeometryQuery.h : error C2220: 警告被视为错误 - 没有生成“object”文件 (编译源文件 G:\mh\game_server-develop\PhysX\physx\samples\samplebridges\SampleBridges.cpp)
+g:\mh\game_server-develop\physx\physx\include\geometry/PxGeometryQuery.h : warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失 (编译源文件 G:\mh\game_server-develop\PhysX\physx\samples\samplebridges\SampleBridges.cpp)
+g:\mh\game_server-develop\physx\physx\include\geometry/PxGeometryQuery.h : error C2220: 警告被视为错误 - 没有生成“object”文件 (编译源文件 G:\mh\game_server-develop\PhysX\physx\samples\samplebridges\SampleBridgesCCT.cpp)
+g:\mh\game_server-develop\physx\physx\include\geometry/PxGeometryQuery.h : warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失 (编译源文件 G:\mh\game_server-develop\PhysX\physx\samples\samplebridges\SampleBridgesCCT.cpp)
+g:\mh\game_server-develop\physx\physx\include\geometry/PxGeometryQuery.h : error C2220: 警告被视为错误 - 没有生成“object”文件 (编译源文件 G:\mh\game_server-develop\PhysX\physx\samples\samplelargeworld\ChunkLoader.cpp)
+g:\mh\game_server-develop\physx\physx\include\geometry/PxGeometryQuery.h : warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失 (编译源文件 G:\mh\game_server-develop\PhysX\physx\samples\samplelargeworld\ChunkLoader.cpp)
+g:\mh\game_server-develop\physx\physx\include\geometry/PxGeometryQuery.h : error C2220: 警告被视为错误 - 没有生成“object”文件 (编译源文件 G:\mh\game_server-develop\PhysX\physx\samples\samplehelloworld\SampleHelloWorld.cpp)
+g:\mh\game_server-develop\physx\physx\include\geometry/PxGeometryQuery.h : warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失 (编译源文件 G:\mh\game_server-develop\PhysX\physx\samples\samplehelloworld\SampleHelloWorld.cpp)
+g:\mh\game_server-develop\physx\physx\include\geometry/PxGeometryQuery.h : error C2220: 警告被视为错误 - 没有生成“object”文件 (编译源文件 G:\mh\game_server-develop\PhysX\physx\samples\samplelargeworld\SampleLargeWorld.cpp)
+g:\mh\game_server-develop\physx\physx\include\geometry/PxGeometryQuery.h : warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失 (编译源文件 G:\mh\game_server-develop\PhysX\physx\samples\samplelargeworld\SampleLargeWorld.cpp)
+g:\mh\game_server-develop\physx\physx\include\geometry/PxGeometryQuery.h : error C2220: 警告被视为错误 - 没有生成“object”文件 (编译源文件 G:\mh\game_server-develop\PhysX\physx\samples\samplelargeworld\MeshBuilder.cpp)
+g:\mh\game_server-develop\physx\physx\include\geometry/PxGeometryQuery.h : warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失 (编译源文件 G:\mh\game_server-develop\PhysX\physx\samples\samplelargeworld\MeshBuilder.cpp)
+  SampleNorthPole.cpp
+  SampleNorthPoleBuilder.cpp
+  SampleNorthPoleCameraController.cpp
+  SampleNorthPoleCCT.cpp
+  SampleNorthPoleDynamics.cpp
+  SampleNorthPoleFilterShader.cpp
+  Crab.cpp
+  SampleSubmarine.cpp
+g:\mh\game_server-develop\physx\physx\include\geometry/PxGeometryQuery.h : error C2220: 警告被视为错误 - 没有生成“object”文件 (编译源文件 G:\mh\game_server-develop\PhysX\physx\samples\samplelargeworld\SampleLargeWorldCCT.cpp)
+g:\mh\game_server-develop\physx\physx\include\geometry/PxGeometryQuery.h : warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失 (编译源文件 G:\mh\game_server-develop\PhysX\physx\samples\samplelargeworld\SampleLargeWorldCCT.cpp)
+g:\mh\game_server-develop\physx\physx\include\geometry/PxGeometryQuery.h : error C2220: 警告被视为错误 - 没有生成“object”文件 (编译源文件 G:\mh\game_server-develop\PhysX\physx\samples\samplenorthpole\SampleNorthPole.cpp)
+g:\mh\game_server-develop\physx\physx\include\geometry/PxGeometryQuery.h : warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失 (编译源文件 G:\mh\game_server-develop\PhysX\physx\samples\samplenorthpole\SampleNorthPole.cpp)
+g:\mh\game_server-develop\physx\physx\include\geometry/PxGeometryQuery.h : error C2220: 警告被视为错误 - 没有生成“object”文件 (编译源文件 G:\mh\game_server-develop\PhysX\physx\samples\samplenorthpole\SampleNorthPoleBuilder.cpp)
+g:\mh\game_server-develop\physx\physx\include\geometry/PxGeometryQuery.h : warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失 (编译源文件 G:\mh\game_server-develop\PhysX\physx\samples\samplenorthpole\SampleNorthPoleBuilder.cpp)
+  SampleVehicle.cpp
+g:\mh\game_server-develop\physx\physx\include\geometry/PxGeometryQuery.h : error C2220: 警告被视为错误 - 没有生成“object”文件 (编译源文件 G:\mh\game_server-develop\PhysX\physx\samples\samplenorthpole\SampleNorthPoleCCT.cpp)
+g:\mh\game_server-develop\physx\physx\include\geometry/PxGeometryQuery.h : warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失 (编译源文件 G:\mh\game_server-develop\PhysX\physx\samples\samplenorthpole\SampleNorthPoleCCT.cpp)
+g:\mh\game_server-develop\physx\physx\include\geometry/PxGeometryQuery.h : error C2220: 警告被视为错误 - 没有生成“object”文件 (编译源文件 G:\mh\game_server-develop\PhysX\physx\samples\samplenorthpole\SampleNorthPoleDynamics.cpp)
+g:\mh\game_server-develop\physx\physx\include\geometry/PxGeometryQuery.h : warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失 (编译源文件 G:\mh\game_server-develop\PhysX\physx\samples\samplenorthpole\SampleNorthPoleDynamics.cpp)
+  SampleVehicleDebugRender.cpp
+  SampleVehicleTerrain.cpp
+g:\mh\game_server-develop\physx\physx\include\geometry/PxGeometryQuery.h : error C2220: 警告被视为错误 - 没有生成“object”文件 (编译源文件 G:\mh\game_server-develop\PhysX\physx\samples\samplesubmarine\Crab.cpp)
+g:\mh\game_server-develop\physx\physx\include\geometry/PxGeometryQuery.h : error C2220: 警告被视为错误 - 没有生成“object”文件 (编译源文件 G:\mh\game_server-develop\PhysX\physx\samples\samplenorthpole\SampleNorthPoleFilterShader.cpp)
+g:\mh\game_server-develop\physx\physx\include\geometry/PxGeometryQuery.h : warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失 (编译源文件 G:\mh\game_server-develop\PhysX\physx\samples\samplesubmarine\Crab.cpp)
+g:\mh\game_server-develop\physx\physx\include\geometry/PxGeometryQuery.h : warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失 (编译源文件 G:\mh\game_server-develop\PhysX\physx\samples\samplenorthpole\SampleNorthPoleFilterShader.cpp)
+  SampleVehicle_CameraController.cpp
+g:\mh\game_server-develop\physx\physx\include\geometry/PxGeometryQuery.h : error C2220: 警告被视为错误 - 没有生成“object”文件 (编译源文件 G:\mh\game_server-develop\PhysX\physx\samples\samplenorthpole\SampleNorthPoleCameraController.cpp)
+g:\mh\game_server-develop\physx\physx\include\geometry/PxGeometryQuery.h : warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失 (编译源文件 G:\mh\game_server-develop\PhysX\physx\samples\samplenorthpole\SampleNorthPoleCameraController.cpp)
+g:\mh\game_server-develop\physx\physx\include\geometry/PxGeometryQuery.h : error C2220: 警告被视为错误 - 没有生成“object”文件 (编译源文件 G:\mh\game_server-develop\PhysX\physx\samples\samplesubmarine\SampleSubmarine.cpp)
+g:\mh\game_server-develop\physx\physx\include\geometry/PxGeometryQuery.h : warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失 (编译源文件 G:\mh\game_server-develop\PhysX\physx\samples\samplesubmarine\SampleSubmarine.cpp)
+g:\mh\game_server-develop\physx\physx\include\geometry/PxGeometryQuery.h : error C2220: 警告被视为错误 - 没有生成“object”文件 (编译源文件 G:\mh\game_server-develop\PhysX\physx\samples\samplevehicle\SampleVehicle.cpp)
+g:\mh\game_server-develop\physx\physx\include\geometry/PxGeometryQuery.h : warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失 (编译源文件 G:\mh\game_server-develop\PhysX\physx\samples\samplevehicle\SampleVehicle.cpp)
+g:\mh\game_server-develop\physx\physx\include\geometry/PxGeometryQuery.h : error C2220: 警告被视为错误 - 没有生成“object”文件 (编译源文件 G:\mh\game_server-develop\PhysX\physx\samples\samplevehicle\SampleVehicleDebugRender.cpp)
+g:\mh\game_server-develop\physx\physx\include\geometry/PxGeometryQuery.h : warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失 (编译源文件 G:\mh\game_server-develop\PhysX\physx\samples\samplevehicle\SampleVehicleDebugRender.cpp)
+g:\mh\game_server-develop\physx\physx\include\geometry/PxGeometryQuery.h : error C2220: 警告被视为错误 - 没有生成“object”文件 (编译源文件 G:\mh\game_server-develop\PhysX\physx\samples\samplevehicle\SampleVehicleTerrain.cpp)
+g:\mh\game_server-develop\physx\physx\include\geometry/PxGeometryQuery.h : warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失 (编译源文件 G:\mh\game_server-develop\PhysX\physx\samples\samplevehicle\SampleVehicleTerrain.cpp)
+  SampleVehicle_ControlInputs.cpp
+  SampleVehicle_GameLogic.cpp
+  SampleVehicle_SceneQuery.cpp
+  SampleVehicle_VehicleController.cpp
+  SampleVehicle_VehicleCooking.cpp
+  SampleVehicle_VehicleManager.cpp
+  SampleVehicle_WheelQueryResults.cpp
+  KinematicPlatform.cpp
+  SampleCCTActor.cpp
+g:\mh\game_server-develop\physx\physx\include\geometry/PxGeometryQuery.h : error C2220: 警告被视为错误 - 没有生成“object”文件 (编译源文件 G:\mh\game_server-develop\PhysX\physx\samples\samplevehicle\SampleVehicle_VehicleCooking.cpp)
+g:\mh\game_server-develop\physx\physx\include\geometry/PxGeometryQuery.h : warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失 (编译源文件 G:\mh\game_server-develop\PhysX\physx\samples\samplevehicle\SampleVehicle_VehicleCooking.cpp)
+  SampleCCTCameraController.cpp
+  SampleCCTJump.cpp
+g:\mh\game_server-develop\physx\physx\include\geometry/PxGeometryQuery.h : error C2220: 警告被视为错误 - 没有生成“object”文件 (编译源文件 G:\mh\game_server-develop\PhysX\physx\samples\samplevehicle\SampleVehicle_VehicleManager.cpp)
+g:\mh\game_server-develop\physx\physx\include\geometry/PxGeometryQuery.h : warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失 (编译源文件 G:\mh\game_server-develop\PhysX\physx\samples\samplevehicle\SampleVehicle_VehicleManager.cpp)
+g:\mh\game_server-develop\physx\physx\include\geometry/PxGeometryQuery.h : error C2220: 警告被视为错误 - 没有生成“object”文件 (编译源文件 G:\mh\game_server-develop\PhysX\physx\samples\samplevehicle\SampleVehicle_VehicleController.cpp)
+g:\mh\game_server-develop\physx\physx\include\geometry/PxGeometryQuery.h : warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失 (编译源文件 G:\mh\game_server-develop\PhysX\physx\samples\samplevehicle\SampleVehicle_VehicleController.cpp)
+g:\mh\game_server-develop\physx\physx\include\geometry/PxGeometryQuery.h : error C2220: 警告被视为错误 - 没有生成“object”文件 (编译源文件 G:\mh\game_server-develop\PhysX\physx\samples\samplecctsharedcode\SampleCCTCameraController.cpp)
+g:\mh\game_server-develop\physx\physx\include\geometry/PxGeometryQuery.h : warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失 (编译源文件 G:\mh\game_server-develop\PhysX\physx\samples\samplecctsharedcode\SampleCCTCameraController.cpp)
+g:\mh\game_server-develop\physx\physx\include\geometry/PxGeometryQuery.h : error C2220: 警告被视为错误 - 没有生成“object”文件 (编译源文件 G:\mh\game_server-develop\PhysX\physx\samples\samplecctsharedcode\SampleCCTActor.cpp)
+g:\mh\game_server-develop\physx\physx\include\geometry/PxGeometryQuery.h : warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失 (编译源文件 G:\mh\game_server-develop\PhysX\physx\samples\samplecctsharedcode\SampleCCTActor.cpp)

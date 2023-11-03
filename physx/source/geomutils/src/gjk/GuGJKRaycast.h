@@ -76,6 +76,7 @@ namespace Gu
 		FloatV _lambda = zero;//initialLambda;
         // r * _lambda + s 那不是等于0吗？
 		Vec3V x = V3ScaleAdd(r, _lambda, s);
+        
 		PxU32 size=1;
 		
 		//const Vec3V dir = V3Sub(a.getCenter(), b.getCenter());
@@ -136,15 +137,42 @@ namespace Gu
 			support = V3Sub(supportA, supportB);
 			const Vec3V w = V3Neg(support);
 			const FloatV vw = FSub(V3Dot(vNorm, w), inflationPlusEps);
-			if(FAllGrtr(vw, zero)) // 检测两个support之间的长度
+			if(FAllGrtr(vw, zero)) // false: convex intersect  true: not intersect check extend cast
 			{
-				const FloatV vr = V3Dot(vNorm, r); // dot是否大于0 检测是否有效
+				
+				/**
+				*
+				这里是 A-B = subSupport 
+				vNorm 是 A的support
+				NvNorm 是 B的support
+				现在 support 在 vNorm 方向 不够长(不能跨越原点) 要改变 B 让 subSupport 足够长 那就是 B需要再小点;
+				也就是说 B 的延长线 必须和 vNorm  是反方向的 才能足够小
+
+				vw代表了 还差多远才能过原点; vr代表了整个射线距离原点的长度 是反着的
+				
+				 */
+				const FloatV vr = V3Dot(vNorm, r);  // check b has valid support
 				if(FAllGrtrOrEq(vr, zero))
 				{
 					return false;
 				}
 				else
 				{
+					/*
+				 * 1  0 -0.1 = 0.1
+				 * 2    0.1  -0.05 = 0.05
+				 *
+				 *
+				 * FDiv(vw, vr) 表示 vw是vr的百分之多少 因为 vr肯定是负数; 所以取出来的值也是负数
+				 * FSub(_lambda, FDiv(vw, vr)) 其实就是  _lambda - 负数 = _lambda+正数
+				 * 其实就是每次都加一点;
+				 *FAllGrtr(_lambda, one) 其实判断的是 需要延长的长度 有没有超出 r 的长度;如果>1就是超过了其100%就是不相交
+				 *
+				 *_oldLambda 代表b已经延长过多少了
+				 *_lambda 代表着 这次还需要延长r的百分之多少
+				 *FDiv(vw, vr) 求出来是个负数 就是说 -需要延长多少
+				 *FSub(_lambda, FDiv(vw, vr)) 就是之前延长的多少+当次需要延长的多少 = 当前总延长
+				 */
 					const FloatV _oldLambda = _lambda;
 					_lambda = FSub(_lambda, FDiv(vw, vr));
 					if(FAllGrtr(_lambda, _oldLambda))
@@ -153,9 +181,11 @@ namespace Gu
 						{
 							return false;
 						}
+						// 这里_lambda 已经是当前需要延长的百分比;
 						const Vec3V bPreCenter = x;
 						x = V3ScaleAdd(r, _lambda, s);
-						
+
+						// 要减去之前延长的x 得出新的偏移值 将B和 support值重新算过
 						const Vec3V offSet =V3Sub(x, bPreCenter);
 						const Vec3V b0 = V3Add(B[0], offSet);
 						const Vec3V b1 = V3Add(B[1], offSet);
@@ -169,9 +199,10 @@ namespace Gu
 						Q[1]=V3Sub(A[1], b1);
 						Q[2]=V3Sub(A[2], b2);
 
+						// 重新求 supportB
 						supportB = V3Add(x, b.ConvexB::support(nvNorm));
 						support = V3Sub(supportA, supportB);
-						minDist = maxDist;
+						minDist = maxDist;// 这个方法是要求最小长度;因为b已经被重新延长过了  所以最小长度可能是不正确的 将其置为最大值重新计算
 						nor = v;
 						//size=0;
 					}
@@ -185,10 +216,12 @@ namespace Gu
 	
 			//calculate the closest point between two convex hull
 			clos = GJKCPairDoSimplex(Q, A, B, support, size);
-			v = V3Neg(clos);
-			sDist = V3Dot(clos, clos);
+			v = V3Neg(clos); // 求出的最近点 将其向原点方向偏移
+			sDist = V3Dot(clos, clos); // 求出和原点的位置平方
 			
-			bNotDegenerated = FIsGrtr(minDist, sDist);
+			bNotDegenerated = FIsGrtr(minDist, sDist);// true : 最小长度需要变化 false:最小长度不需要变化
+			// 最小长度 > 0 & 最小长度是否需要变化
+			// 也就是说 最小长度<=0 或者 最小长度不需要变化的时候 while就结束了
 			bNotTerminated = BAnd(FIsGrtr(sDist, inflation2), bNotDegenerated);
 		}
 

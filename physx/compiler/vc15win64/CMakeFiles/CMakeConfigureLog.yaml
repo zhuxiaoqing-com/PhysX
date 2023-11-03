@@ -26,7 +26,7 @@ events:
       用于 .NET Framework 的 Microsoft (R) 生成引擎版本 15.9.21+g9802d43bc3
       版权所有(C) Microsoft Corporation。保留所有权利。
       
-      生成启动时间为 2023/10/30 11:08:55。
+      生成启动时间为 2023/10/31 16:54:10。
       节点 1 上的项目“G:\\mh\\game_server-develop\\PhysX\\physx\\compiler\\vc15win64\\CMakeFiles\\3.28.0-rc1\\CompilerIdC\\CompilerIdC.vcxproj”(默认目标)。
       PrepareForBuild:
         正在创建目录“Debug\\”。
@@ -52,7 +52,7 @@ events:
           0 个警告
           0 个错误
       
-      已用时间 00:00:00.67
+      已用时间 00:00:00.71
       
       
       Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "CompilerIdC.exe"
@@ -80,7 +80,7 @@ events:
       用于 .NET Framework 的 Microsoft (R) 生成引擎版本 15.9.21+g9802d43bc3
       版权所有(C) Microsoft Corporation。保留所有权利。
       
-      生成启动时间为 2023/10/30 11:08:56。
+      生成启动时间为 2023/10/31 16:54:11。
       节点 1 上的项目“G:\\mh\\game_server-develop\\PhysX\\physx\\compiler\\vc15win64\\CMakeFiles\\3.28.0-rc1\\CompilerIdCXX\\CompilerIdCXX.vcxproj”(默认目标)。
       PrepareForBuild:
         正在创建目录“Debug\\”。
@@ -106,7 +106,7 @@ events:
           0 个警告
           0 个错误
       
-      已用时间 00:00:00.95
+      已用时间 00:00:00.58
       
       
       Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "CompilerIdCXX.exe"
@@ -125,8 +125,8 @@ events:
     checks:
       - "Detecting C compiler ABI info"
     directories:
-      source: "G:/mh/game_server-develop/PhysX/physx/compiler/vc15win64/CMakeFiles/CMakeScratch/TryCompile-aeqpyx"
-      binary: "G:/mh/game_server-develop/PhysX/physx/compiler/vc15win64/CMakeFiles/CMakeScratch/TryCompile-aeqpyx"
+      source: "G:/mh/game_server-develop/PhysX/physx/compiler/vc15win64/CMakeFiles/CMakeScratch/TryCompile-5mie2r"
+      binary: "G:/mh/game_server-develop/PhysX/physx/compiler/vc15win64/CMakeFiles/CMakeScratch/TryCompile-5mie2r"
     cmakeVariables:
       CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS /W3"
       CMAKE_C_FLAGS_DEBUG: "/MDd /Zi /Ob0 /Od /RTC1"
@@ -135,41 +135,41 @@ events:
       variable: "CMAKE_C_ABI_COMPILED"
       cached: true
       stdout: |
-        Change Dir: 'G:/mh/game_server-develop/PhysX/physx/compiler/vc15win64/CMakeFiles/CMakeScratch/TryCompile-aeqpyx'
+        Change Dir: 'G:/mh/game_server-develop/PhysX/physx/compiler/vc15win64/CMakeFiles/CMakeScratch/TryCompile-5mie2r'
         
-        Run Build Command(s): "C:/Program Files (x86)/Microsoft Visual Studio/2017/Professional/MSBuild/15.0/Bin/MSBuild.exe" cmTC_34a3f.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=15.0 /v:n
+        Run Build Command(s): "C:/Program Files (x86)/Microsoft Visual Studio/2017/Professional/MSBuild/15.0/Bin/MSBuild.exe" cmTC_90cea.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=15.0 /v:n
         用于 .NET Framework 的 Microsoft (R) 生成引擎版本 15.9.21+g9802d43bc3
         版权所有(C) Microsoft Corporation。保留所有权利。
         
-        生成启动时间为 2023/10/30 11:08:57。
-        节点 1 上的项目“G:\\mh\\game_server-develop\\PhysX\\physx\\compiler\\vc15win64\\CMakeFiles\\CMakeScratch\\TryCompile-aeqpyx\\cmTC_34a3f.vcxproj”(默认目标)。
+        生成启动时间为 2023/10/31 16:54:12。
+        节点 1 上的项目“G:\\mh\\game_server-develop\\PhysX\\physx\\compiler\\vc15win64\\CMakeFiles\\CMakeScratch\\TryCompile-5mie2r\\cmTC_90cea.vcxproj”(默认目标)。
         PrepareForBuild:
-          正在创建目录“cmTC_34a3f.dir\\Debug\\”。
-          正在创建目录“G:\\mh\\game_server-develop\\PhysX\\physx\\compiler\\vc15win64\\CMakeFiles\\CMakeScratch\\TryCompile-aeqpyx\\Debug\\”。
-          正在创建目录“cmTC_34a3f.dir\\Debug\\cmTC_34a3f.tlog\\”。
+          正在创建目录“cmTC_90cea.dir\\Debug\\”。
+          正在创建目录“G:\\mh\\game_server-develop\\PhysX\\physx\\compiler\\vc15win64\\CMakeFiles\\CMakeScratch\\TryCompile-5mie2r\\Debug\\”。
+          正在创建目录“cmTC_90cea.dir\\Debug\\cmTC_90cea.tlog\\”。
         InitializeBuildStatus:
-          正在创建“cmTC_34a3f.dir\\Debug\\cmTC_34a3f.tlog\\unsuccessfulbuild”，因为已指定“AlwaysCreate”。
+          正在创建“cmTC_90cea.dir\\Debug\\cmTC_90cea.tlog\\unsuccessfulbuild”，因为已指定“AlwaysCreate”。
         ClCompile:
-          C:\\Program Files (x86)\\Microsoft Visual Studio\\2017\\Professional\\VC\\Tools\\MSVC\\14.16.27023\\bin\\HostX86\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:classic /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /Gm- /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_34a3f.dir\\Debug\\\\" /Fd"cmTC_34a3f.dir\\Debug\\vc141.pdb" /Gd /TC /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-3.28\\Modules\\CMakeCCompilerABI.c"
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2017\\Professional\\VC\\Tools\\MSVC\\14.16.27023\\bin\\HostX86\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:classic /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /Gm- /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_90cea.dir\\Debug\\\\" /Fd"cmTC_90cea.dir\\Debug\\vc141.pdb" /Gd /TC /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-3.28\\Modules\\CMakeCCompilerABI.c"
           用于 x64 的 Microsoft (R) C/C++ 优化编译器 19.16.27051 版
           版权所有(C) Microsoft Corporation。保留所有权利。
           
-          cl /c /Zi /W3 /WX- /diagnostics:classic /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /Gm- /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_34a3f.dir\\Debug\\\\" /Fd"cmTC_34a3f.dir\\Debug\\vc141.pdb" /Gd /TC /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-3.28\\Modules\\CMakeCCompilerABI.c"
+          cl /c /Zi /W3 /WX- /diagnostics:classic /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /Gm- /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_90cea.dir\\Debug\\\\" /Fd"cmTC_90cea.dir\\Debug\\vc141.pdb" /Gd /TC /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-3.28\\Modules\\CMakeCCompilerABI.c"
           CMakeCCompilerABI.c
           
         Link:
-          C:\\Program Files (x86)\\Microsoft Visual Studio\\2017\\Professional\\VC\\Tools\\MSVC\\14.16.27023\\bin\\HostX86\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:"G:\\mh\\game_server-develop\\PhysX\\physx\\compiler\\vc15win64\\CMakeFiles\\CMakeScratch\\TryCompile-aeqpyx\\Debug\\cmTC_34a3f.exe" /INCREMENTAL /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"G:/mh/game_server-develop/PhysX/physx/compiler/vc15win64/CMakeFiles/CMakeScratch/TryCompile-aeqpyx/Debug/cmTC_34a3f.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"G:/mh/game_server-develop/PhysX/physx/compiler/vc15win64/CMakeFiles/CMakeScratch/TryCompile-aeqpyx/Debug/cmTC_34a3f.lib" /MACHINE:X64  /machine:x64 cmTC_34a3f.dir\\Debug\\CMakeCCompilerABI.obj
-          cmTC_34a3f.vcxproj -> G:\\mh\\game_server-develop\\PhysX\\physx\\compiler\\vc15win64\\CMakeFiles\\CMakeScratch\\TryCompile-aeqpyx\\Debug\\cmTC_34a3f.exe
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2017\\Professional\\VC\\Tools\\MSVC\\14.16.27023\\bin\\HostX86\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:"G:\\mh\\game_server-develop\\PhysX\\physx\\compiler\\vc15win64\\CMakeFiles\\CMakeScratch\\TryCompile-5mie2r\\Debug\\cmTC_90cea.exe" /INCREMENTAL /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"G:/mh/game_server-develop/PhysX/physx/compiler/vc15win64/CMakeFiles/CMakeScratch/TryCompile-5mie2r/Debug/cmTC_90cea.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"G:/mh/game_server-develop/PhysX/physx/compiler/vc15win64/CMakeFiles/CMakeScratch/TryCompile-5mie2r/Debug/cmTC_90cea.lib" /MACHINE:X64  /machine:x64 cmTC_90cea.dir\\Debug\\CMakeCCompilerABI.obj
+          cmTC_90cea.vcxproj -> G:\\mh\\game_server-develop\\PhysX\\physx\\compiler\\vc15win64\\CMakeFiles\\CMakeScratch\\TryCompile-5mie2r\\Debug\\cmTC_90cea.exe
         FinalizeBuildStatus:
-          正在删除文件“cmTC_34a3f.dir\\Debug\\cmTC_34a3f.tlog\\unsuccessfulbuild”。
-          正在对“cmTC_34a3f.dir\\Debug\\cmTC_34a3f.tlog\\cmTC_34a3f.lastbuildstate”执行 Touch 任务。
-        已完成生成项目“G:\\mh\\game_server-develop\\PhysX\\physx\\compiler\\vc15win64\\CMakeFiles\\CMakeScratch\\TryCompile-aeqpyx\\cmTC_34a3f.vcxproj”(默认目标)的操作。
+          正在删除文件“cmTC_90cea.dir\\Debug\\cmTC_90cea.tlog\\unsuccessfulbuild”。
+          正在对“cmTC_90cea.dir\\Debug\\cmTC_90cea.tlog\\cmTC_90cea.lastbuildstate”执行 Touch 任务。
+        已完成生成项目“G:\\mh\\game_server-develop\\PhysX\\physx\\compiler\\vc15win64\\CMakeFiles\\CMakeScratch\\TryCompile-5mie2r\\cmTC_90cea.vcxproj”(默认目标)的操作。
         
         已成功生成。
             0 个警告
             0 个错误
         
-        已用时间 00:00:01.11
+        已用时间 00:00:00.54
         
       exitCode: 0
   -
@@ -181,8 +181,8 @@ events:
     checks:
       - "Detecting CXX compiler ABI info"
     directories:
-      source: "G:/mh/game_server-develop/PhysX/physx/compiler/vc15win64/CMakeFiles/CMakeScratch/TryCompile-hwm8h6"
-      binary: "G:/mh/game_server-develop/PhysX/physx/compiler/vc15win64/CMakeFiles/CMakeScratch/TryCompile-hwm8h6"
+      source: "G:/mh/game_server-develop/PhysX/physx/compiler/vc15win64/CMakeFiles/CMakeScratch/TryCompile-7oy6kw"
+      binary: "G:/mh/game_server-develop/PhysX/physx/compiler/vc15win64/CMakeFiles/CMakeScratch/TryCompile-7oy6kw"
     cmakeVariables:
       CMAKE_CXX_FLAGS: "/DWIN32 /D_WINDOWS /W3 /GR /EHsc"
       CMAKE_CXX_FLAGS_DEBUG: "/MDd /Zi /Ob0 /Od /RTC1"
@@ -191,41 +191,41 @@ events:
       variable: "CMAKE_CXX_ABI_COMPILED"
       cached: true
       stdout: |
-        Change Dir: 'G:/mh/game_server-develop/PhysX/physx/compiler/vc15win64/CMakeFiles/CMakeScratch/TryCompile-hwm8h6'
+        Change Dir: 'G:/mh/game_server-develop/PhysX/physx/compiler/vc15win64/CMakeFiles/CMakeScratch/TryCompile-7oy6kw'
         
-        Run Build Command(s): "C:/Program Files (x86)/Microsoft Visual Studio/2017/Professional/MSBuild/15.0/Bin/MSBuild.exe" cmTC_ed5c3.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=15.0 /v:n
+        Run Build Command(s): "C:/Program Files (x86)/Microsoft Visual Studio/2017/Professional/MSBuild/15.0/Bin/MSBuild.exe" cmTC_5b9c4.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=15.0 /v:n
         用于 .NET Framework 的 Microsoft (R) 生成引擎版本 15.9.21+g9802d43bc3
         版权所有(C) Microsoft Corporation。保留所有权利。
         
-        生成启动时间为 2023/10/30 11:08:58。
-        节点 1 上的项目“G:\\mh\\game_server-develop\\PhysX\\physx\\compiler\\vc15win64\\CMakeFiles\\CMakeScratch\\TryCompile-hwm8h6\\cmTC_ed5c3.vcxproj”(默认目标)。
+        生成启动时间为 2023/10/31 16:54:13。
+        节点 1 上的项目“G:\\mh\\game_server-develop\\PhysX\\physx\\compiler\\vc15win64\\CMakeFiles\\CMakeScratch\\TryCompile-7oy6kw\\cmTC_5b9c4.vcxproj”(默认目标)。
         PrepareForBuild:
-          正在创建目录“cmTC_ed5c3.dir\\Debug\\”。
-          正在创建目录“G:\\mh\\game_server-develop\\PhysX\\physx\\compiler\\vc15win64\\CMakeFiles\\CMakeScratch\\TryCompile-hwm8h6\\Debug\\”。
-          正在创建目录“cmTC_ed5c3.dir\\Debug\\cmTC_ed5c3.tlog\\”。
+          正在创建目录“cmTC_5b9c4.dir\\Debug\\”。
+          正在创建目录“G:\\mh\\game_server-develop\\PhysX\\physx\\compiler\\vc15win64\\CMakeFiles\\CMakeScratch\\TryCompile-7oy6kw\\Debug\\”。
+          正在创建目录“cmTC_5b9c4.dir\\Debug\\cmTC_5b9c4.tlog\\”。
         InitializeBuildStatus:
-          正在创建“cmTC_ed5c3.dir\\Debug\\cmTC_ed5c3.tlog\\unsuccessfulbuild”，因为已指定“AlwaysCreate”。
+          正在创建“cmTC_5b9c4.dir\\Debug\\cmTC_5b9c4.tlog\\unsuccessfulbuild”，因为已指定“AlwaysCreate”。
         ClCompile:
-          C:\\Program Files (x86)\\Microsoft Visual Studio\\2017\\Professional\\VC\\Tools\\MSVC\\14.16.27023\\bin\\HostX86\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:classic /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /GR /Fo"cmTC_ed5c3.dir\\Debug\\\\" /Fd"cmTC_ed5c3.dir\\Debug\\vc141.pdb" /Gd /TP /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-3.28\\Modules\\CMakeCXXCompilerABI.cpp"
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2017\\Professional\\VC\\Tools\\MSVC\\14.16.27023\\bin\\HostX86\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:classic /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /GR /Fo"cmTC_5b9c4.dir\\Debug\\\\" /Fd"cmTC_5b9c4.dir\\Debug\\vc141.pdb" /Gd /TP /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-3.28\\Modules\\CMakeCXXCompilerABI.cpp"
           用于 x64 的 Microsoft (R) C/C++ 优化编译器 19.16.27051 版
           版权所有(C) Microsoft Corporation。保留所有权利。
           
-          cl /c /Zi /W3 /WX- /diagnostics:classic /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /GR /Fo"cmTC_ed5c3.dir\\Debug\\\\" /Fd"cmTC_ed5c3.dir\\Debug\\vc141.pdb" /Gd /TP /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-3.28\\Modules\\CMakeCXXCompilerABI.cpp"
+          cl /c /Zi /W3 /WX- /diagnostics:classic /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /GR /Fo"cmTC_5b9c4.dir\\Debug\\\\" /Fd"cmTC_5b9c4.dir\\Debug\\vc141.pdb" /Gd /TP /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-3.28\\Modules\\CMakeCXXCompilerABI.cpp"
           CMakeCXXCompilerABI.cpp
           
         Link:
-          C:\\Program Files (x86)\\Microsoft Visual Studio\\2017\\Professional\\VC\\Tools\\MSVC\\14.16.27023\\bin\\HostX86\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:"G:\\mh\\game_server-develop\\PhysX\\physx\\compiler\\vc15win64\\CMakeFiles\\CMakeScratch\\TryCompile-hwm8h6\\Debug\\cmTC_ed5c3.exe" /INCREMENTAL /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"G:/mh/game_server-develop/PhysX/physx/compiler/vc15win64/CMakeFiles/CMakeScratch/TryCompile-hwm8h6/Debug/cmTC_ed5c3.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"G:/mh/game_server-develop/PhysX/physx/compiler/vc15win64/CMakeFiles/CMakeScratch/TryCompile-hwm8h6/Debug/cmTC_ed5c3.lib" /MACHINE:X64  /machine:x64 cmTC_ed5c3.dir\\Debug\\CMakeCXXCompilerABI.obj
-          cmTC_ed5c3.vcxproj -> G:\\mh\\game_server-develop\\PhysX\\physx\\compiler\\vc15win64\\CMakeFiles\\CMakeScratch\\TryCompile-hwm8h6\\Debug\\cmTC_ed5c3.exe
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2017\\Professional\\VC\\Tools\\MSVC\\14.16.27023\\bin\\HostX86\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:"G:\\mh\\game_server-develop\\PhysX\\physx\\compiler\\vc15win64\\CMakeFiles\\CMakeScratch\\TryCompile-7oy6kw\\Debug\\cmTC_5b9c4.exe" /INCREMENTAL /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"G:/mh/game_server-develop/PhysX/physx/compiler/vc15win64/CMakeFiles/CMakeScratch/TryCompile-7oy6kw/Debug/cmTC_5b9c4.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"G:/mh/game_server-develop/PhysX/physx/compiler/vc15win64/CMakeFiles/CMakeScratch/TryCompile-7oy6kw/Debug/cmTC_5b9c4.lib" /MACHINE:X64  /machine:x64 cmTC_5b9c4.dir\\Debug\\CMakeCXXCompilerABI.obj
+          cmTC_5b9c4.vcxproj -> G:\\mh\\game_server-develop\\PhysX\\physx\\compiler\\vc15win64\\CMakeFiles\\CMakeScratch\\TryCompile-7oy6kw\\Debug\\cmTC_5b9c4.exe
         FinalizeBuildStatus:
-          正在删除文件“cmTC_ed5c3.dir\\Debug\\cmTC_ed5c3.tlog\\unsuccessfulbuild”。
-          正在对“cmTC_ed5c3.dir\\Debug\\cmTC_ed5c3.tlog\\cmTC_ed5c3.lastbuildstate”执行 Touch 任务。
-        已完成生成项目“G:\\mh\\game_server-develop\\PhysX\\physx\\compiler\\vc15win64\\CMakeFiles\\CMakeScratch\\TryCompile-hwm8h6\\cmTC_ed5c3.vcxproj”(默认目标)的操作。
+          正在删除文件“cmTC_5b9c4.dir\\Debug\\cmTC_5b9c4.tlog\\unsuccessfulbuild”。
+          正在对“cmTC_5b9c4.dir\\Debug\\cmTC_5b9c4.tlog\\cmTC_5b9c4.lastbuildstate”执行 Touch 任务。
+        已完成生成项目“G:\\mh\\game_server-develop\\PhysX\\physx\\compiler\\vc15win64\\CMakeFiles\\CMakeScratch\\TryCompile-7oy6kw\\cmTC_5b9c4.vcxproj”(默认目标)的操作。
         
         已成功生成。
             0 个警告
             0 个错误
         
-        已用时间 00:00:00.62
+        已用时间 00:00:00.56
         
       exitCode: 0
 ...

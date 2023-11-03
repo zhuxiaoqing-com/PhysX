@@ -1,0 +1,6 @@
+﻿  Building Custom Rule G:/mh/game_server-develop/PhysX/physx/samples/compiler/cmake/CMakeLists.txt
+  WindowsSamplePlatform.cpp
+  WindowsSampleUserInput.cpp
+  SamplePlatform.cpp
+  SampleUserInput.cpp
+G:\mh\game_server-develop\PhysX\physx\samples\sampleframework\platform\src\windows\WindowsSamplePlatform.cpp(43): fatal error C1083: 无法打开包括文件: “d3dx9.h”: No such file or directory

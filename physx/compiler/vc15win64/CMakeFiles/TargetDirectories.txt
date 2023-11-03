@@ -44,6 +44,7 @@ G:/mh/game_server-develop/PhysX/physx/compiler/vc15win64/sdk_snippets_bin/CMakeF
 G:/mh/game_server-develop/PhysX/physx/compiler/vc15win64/sdk_snippets_bin/CMakeFiles/SnippetToleranceScale.dir
 G:/mh/game_server-develop/PhysX/physx/compiler/vc15win64/sdk_snippets_bin/CMakeFiles/SnippetTriangleMeshCreate.dir
 G:/mh/game_server-develop/PhysX/physx/compiler/vc15win64/sdk_snippets_bin/CMakeFiles/SnippetTriggers.dir
+G:/mh/game_server-develop/PhysX/physx/compiler/vc15win64/sdk_snippets_bin/CMakeFiles/SnippetHelloWorld_my.dir
 G:/mh/game_server-develop/PhysX/physx/compiler/vc15win64/sdk_snippets_bin/CMakeFiles/SnippetConvert.dir
 G:/mh/game_server-develop/PhysX/physx/compiler/vc15win64/sdk_snippets_bin/CMakeFiles/SnippetLoadCollection.dir
 G:/mh/game_server-develop/PhysX/physx/compiler/vc15win64/sdk_snippets_bin/CMakeFiles/SnippetDelayLoadHook.dir
