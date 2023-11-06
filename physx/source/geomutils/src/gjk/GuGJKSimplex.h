@@ -168,6 +168,12 @@ namespace Gu
 		};
 	}
 
+	/**
+	 *具体看
+	 *https://www.cnblogs.com/tsecer/p/16916791.html
+	 *https://blackpawn.com/texts/pointinpoly/default.html
+	 *https://ceng2.ktu.edu.tr/~cakir/files/grafikler/Texture_Mapping.pdf
+	 */
 	PX_NOALIAS PX_GJK_FORCE_INLINE Ps::aos::FloatV closestPtPointTriangleBaryCentric(const Ps::aos::Vec3VArg a, const Ps::aos::Vec3VArg b, const Ps::aos::Vec3VArg c, 
 		PxU32* PX_RESTRICT indices, PxU32& size, Ps::aos::Vec3V& closestPt)
 	{
@@ -234,7 +240,7 @@ namespace Gu
 
 		const FloatV d1 = V3Dot(ab, ap); //  snom
 		const FloatV d2 = V3Dot(ac, ap); //  tnom
-		const FloatV d3 = V3Dot(ab, bp); // -sdenom
+		const FloatV d3 = V3Dot(ab, bp); // -sdenom bp=ab-ap; ab.(ab-ap)=ab.ab-ab.ap
 		const FloatV d4 = V3Dot(ac, bp); //  unom = d4 - d3
 		const FloatV d5 = V3Dot(ab, cp); //  udenom = d5 - d6
 		const FloatV d6 = V3Dot(ac, cp); // -tdenom

@@ -151,7 +151,7 @@ void keyPress(unsigned char key, const PxTransform& camera)
 	case ' ':	createDynamic(camera, PxBoxGeometry(3.0f,3.0f,3.0f), camera.rotate(PxVec3(0,0,-1))*200);	break;
 	}
 
-    
+
 	PxVec3 unitDir(-1,1,-1);
 	PxReal distance = 100;
 	PxBoxGeometry geom0(3.0f, 3.0f, 3.0f);
