@@ -117,7 +117,7 @@ namespace Gu
 		// This adjusts the termination condition based on the length of v
 		// which avoids ill-conditioned terminations. 
 		const FloatV epsRel = FLoad(0.000225f);//1.5%.
-		const FloatV relDif = FSub(FOne(), epsRel);
+		const FloatV relDif = FSub(FOne(), epsRel);// 基本就是1
 
 		const FloatV zero = FZero();
 		
@@ -154,6 +154,8 @@ namespace Gu
 		PxU32 size = 0;//_size;
 		
 
+		//ML: if _size!=0，这意味着我们传入前一帧单纯形，这样我们就可以预热启动单纯形。在这种情况下，GJK通常会在一次迭代中终止
+		// 这里应该只的是前一帧遍历过了 但是遍历途中终止了 将已经遍历过的数据恢复下 不需要重复遍历了
 		//ML: if _size!=0, which means we pass in the previous frame simplex so that we can warm-start the simplex. 
 		//In this case, GJK will normally terminate in one iteration
 		if(warmStartSize != 0)
@@ -170,6 +172,7 @@ namespace Gu
 				support = V3Sub(supportA, supportB);
 
 #if	GJK_VALIDATE
+				//ML:这是用来改变我们是否会有重复的顶点在暖启动值。如果这个函数被触发，这意味着有些事情不正确，我们需要调查
 				//ML: this is used to varify whether we will have duplicate vertices in the warm-start value. If this function get triggered,
 				//this means something isn't right and we need to investigate
 				validateDuplicateVertex(Q, support, size);
@@ -178,12 +181,13 @@ namespace Gu
 				B[size] =  supportB;
 				Q[size++] =	support;
 			}
-
+			
+			//运行单纯形解算器来确定点是否足够近，以便GJK可以终止
 			//run simplex solver to determine whether the point is closest enough so that gjk can terminate
 			closest = GJKCPairDoSimplex(Q, A, B, aInd, bInd, support, size);
-			dist = V3Length(closest);
+			dist = V3Length(closest);// closest 长度
 			//sDist = V3Dot(closest, closest);
-			v = V3ScaleInv(closest, dist);
+			v = V3ScaleInv(closest, dist);// 将其标准化
 			prevDist = dist;
 			prevClos = closest;
 			
@@ -195,7 +199,13 @@ namespace Gu
 			closest = V3Sel(FIsGrtr(V3Dot(initialSearchDir, initialSearchDir), zero), initialSearchDir, V3UnitX());
 			v = V3Normalize(closest);
 		}
-		
+
+		/*
+		 * 终止条件：
+		 * 1、两个形状重叠。GJK将基于sq(v)<eps2终止.并表示两个形状重叠
+		 * 2、两个形状是分开的。如果sq(vw) > sqMargin * sq(v)表示原始对象不相交，则GJK终止于GJK_NON_INTERSECT。
+		* 3、)两个形状不重叠。然而，它们在边缘距离内相交。如果sq(v)- vw < epsRel2*sq(v)，这意味着收缩的形状在边缘处相交，// GJK终止于GJK_CONTACT。
+		 */
 		
 		// ML : termination condition
 		//(1)two shapes overlap. GJK will terminate based on sq(v) < eps2 and indicate that two shapes are overlapping.
@@ -204,6 +214,7 @@ namespace Gu
 		//   GJK terminate with GJK_CONTACT.
 		while(BAllEqTTTT(bNotTerminated))
 		{
+			//使用prevDist, prevClos来存储前一次迭代的最近点和Mincowski空间中最近点到原点的平方距离
 			//prevDist, prevClos are used to store the previous iteration's closest point and the square distance from the closest point
 			//to origin in Mincowski space
 			prevDist = dist;
@@ -217,14 +228,14 @@ namespace Gu
 			support = V3Sub(supportA, supportB);
 
 			const FloatV vw = V3Dot(v, support);
-			if(FAllGrtr(vw, sumExpandedMargin))
+			if(FAllGrtr(vw, sumExpandedMargin))// 大于sumExpandedMargin(几乎等于0) 说明没有跨越原点
 			{
 				assignWarmStartValue(aIndices, bIndices, warmStartSize, aInd, bInd, size);
 				return GJK_NON_INTERSECT;
 			}
 			
 			//if(FAllGrtr(FMul(epsRel, dist), FSub(dist, vw)))
-			if(FAllGrtr(vw, FMul(dist, relDif)))
+			if(FAllGrtr(vw, FMul(dist, relDif))) // vw>dist 就需要更新dist 这里是正好边界交集
 			{
 				assignWarmStartValue(aIndices, bIndices, warmStartSize, aInd, bInd, size);
 				PX_ASSERT(FAllGrtr(dist, FEps()));
@@ -232,6 +243,7 @@ namespace Gu
 				output.normal = v; 
 				Vec3V closA, closB;
 				getClosestPoint(Q, A, B, closest, closA, closB, size);
+				//ML:如果其中一个形状是球体/胶囊，并且takeco重塑标志为true，那么球体/胶囊的接触点将是球体中心或胶囊段中的一个点。这将增加歧管回收代码的稳定性。否则，当takeco重塑标志设置为false时，我们将返回球体/胶囊表面上的接触点
 				//ML: if one of the shape is sphere/capsule and the takeCoreShape flag is true, the contact point for sphere/capsule will be the sphere center or a point in the
 				//capsule segment. This will increase the stability for the manifold recycling code. Otherwise, we will return a contact point on the surface for sphere/capsule
 				//while the takeCoreShape flag is set to be false
@@ -244,6 +256,7 @@ namespace Gu
 				}
 				else
 				{
+					//这是胶囊/球体想要取的表面点。对于box/convex，我们需要去掉边距
 					//This is for capsule/sphere want to take the surface point. For box/convex,
 					//we need to get rid of margin 
 					output.closestA = V3NegScaleSub(v, tMarginA, closA);

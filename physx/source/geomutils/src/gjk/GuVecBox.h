@@ -165,9 +165,13 @@ namespace Gu
 		}  
 
 		PX_FORCE_INLINE void getIndex(const Ps::aos::BoolV con, PxI32& index)const 
-		{ 
+		{
+			//xyz比较 大于0是 1否则是0 
 			using namespace Ps::aos;
-			index = PxI32(BGetBitMask(con) & 0x7); 
+			// // 二进制 111 表示xyz都大于0 011 表示x<=0 yz>0
+			PxU32 b_get_bit_mask = BGetBitMask(con);
+			// index 表示 xyz是否>0的标识
+			index = PxI32(b_get_bit_mask & 0x7); 
 		}
 
 		PX_FORCE_INLINE Ps::aos::Vec3V supportLocal(const Ps::aos::Vec3VArg dir)const  

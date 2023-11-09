@@ -284,15 +284,15 @@ namespace Gu
 		const FloatV y = V3GetY(absV);
 		const FloatV z = V3GetZ(absV);
 
-		Vec3V axis = V3UnitX();
+		Vec3V axis = V3UnitX();// x值最小 就是离原点最近的轴
 		const BoolV con0 = BAnd(FIsGrtr(x, y), FIsGrtr(z, y));
 		if (BAllEqTTTT(con0))
 		{
-			axis = V3UnitY();
+			axis = V3UnitY();// y值最小 就是离原点最近的轴
 		}
 		else if(FAllGrtr(x, z))
 		{
-			axis = V3UnitZ();
+			axis = V3UnitZ();// z值最小 就是离原点最近的轴
 		}
 		
 		const Vec3V n = V3Normalize(V3Cross(axis, v));
@@ -389,6 +389,7 @@ namespace Gu
 		{
 		case 1:
 			{
+				// 接触点。是的，我们有一个碰撞，穿透将为零
 				// Touching contact. Yes, we have a collision and the penetration will be zero
 				if(!expandPoint(a, b, numVertsLocal, upper_bound))
 					return EPA_FAIL;
@@ -396,6 +397,7 @@ namespace Gu
 			}
 		case 2: 
 			{
+				// 在闵可夫斯基和中有一条线段包含原点。我们需要构造两个背靠背的三角形，它们彼此相连
 				// We have a line segment inside the Minkowski sum containing the
 				// origin. we need to construct two back to back triangles which link to each other
 				if(!expandSegment(a, b, numVertsLocal, upper_bound))
@@ -404,6 +406,7 @@ namespace Gu
 			}
 		case 3: 
 			{
+				// 在闵可夫斯基和中有一个三角形包含了原点。我们需要构造两个背靠背的三角形，它们彼此相连
 				// We have a triangle inside the Minkowski sum containing
 				// the origin. We need to construct two back to back triangles which link to each other
 				if(!expandTriangle(numVertsLocal, upper_bound))
@@ -414,6 +417,8 @@ namespace Gu
 			}
 		case 4:
 			{
+				////检查输入面是否正常。这个四面体的所有面法线都应该指向内或指向外。如果所有的面法线都指向外面，我们就可以开始了。
+				///否则，我们需要对输入顶点进行洗牌，并确保所有面的法线都指向外
 				//check for input face normal. All face normals in this tetrahedron should be all pointing either inwards or outwards. If all face normals are pointing outward, we are good to go. Otherwise, we need to 
 				//shuffle the input vertexes and make sure all face normals are pointing outward
 				const Vec3V pa0(aBuf[0]);

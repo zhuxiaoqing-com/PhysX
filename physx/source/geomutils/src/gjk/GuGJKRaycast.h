@@ -230,6 +230,7 @@ namespace Gu
 		//ML:if the Minkowski sum of two objects are too close to the original(eps2 > sDist), we can't take v because we will lose lots of precision. Therefore, we will take
 		//previous configuration's normal which should give us a reasonable approximation. This effectively means that, when we do a sweep with inflation, we always keep v because
 		//the shapes converge separated. If we do a sweep without inflation, we will usually use the previous configuration's normal.
+		// 最近点和原点距离>0 && 最小长度还需要变化(就是这一次的 v是有效的) 就取v 否则就取nor 因为要是最近点就是原点那这个v基本上也就是0
 		nor = V3Sel(BAnd(FIsGrtr(sDist, eps2), bNotDegenerated), v, nor);
 		nor = V3Neg(V3NormalizeSafe(nor, V3Zero()));
 		normal = nor;
@@ -272,6 +273,7 @@ namespace Gu
 		{
 			const FloatV zero = FZero();
 			lambda = _lambda;
+			// 如果_lambda(延长了射线的百分之多少) =0 并且有穿透深度标识
 			if(FAllEq(_lambda, zero) && initialOverlap)
 			{
 

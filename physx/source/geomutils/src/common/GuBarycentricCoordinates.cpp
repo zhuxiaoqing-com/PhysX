@@ -35,11 +35,23 @@ using namespace Ps::aos;
 
 void Gu::barycentricCoordinates(const Vec3VArg p, const Vec3VArg a, const Vec3VArg b, FloatV& v)
 {
+	/*
+	 * pa = a-p;
+	 * pb = b-p;
+	 * d = pb-pa = b-a=ab
+	 * denominator = ab.ab 
+	 * numerator = ap.ab
+	 * 检测 denominator 是否<=0 这里看应该是0 因为是 d的平方 不可能是负数
+	 * 取 denominator 为倒数,也就是 1/denominator
+	 * 然后denom *1/denominator 也就是 denom/denominator
+	 * 其实就是取 ap段是ab段的百分之多少
+	 * 
+	 */
 	const Vec3V v0 = V3Sub(a, p);
 	const Vec3V v1 = V3Sub(b, p);
 	const Vec3V d = V3Sub(v1, v0);
 	const FloatV denominator = V3Dot(d, d);
-	const FloatV numerator = V3Dot(V3Neg(v0), d);
+	const FloatV numerator = V3Dot(V3Neg(v0 ), d);
 	const FloatV zero = FZero();
 	const FloatV denom = FSel(FIsGrtr(denominator, zero), FRecip(denominator), zero);
 	v = FMul(numerator, denom);
