@@ -53,7 +53,7 @@ namespace physx
 namespace Gu
 {
 	const PxU32 lookUp[3] = {1, 2, 0};
-	
+	// 这个应该指的是 0下标和1下标的相连 传入0 return1; 其他同理
 	PX_FORCE_INLINE PxU32 incMod3(PxU32 i) { return lookUp[i]; } 
 	
 	class EdgeBuffer;

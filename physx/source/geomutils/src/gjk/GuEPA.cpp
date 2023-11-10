@@ -175,6 +175,7 @@ namespace Gu
 		return BAnd(con, FIsGrtrOrEq(upper, planeDist));
 	}
 
+	//ML:如果三角形是有效的(没有退化并且在下界和上界之内)，我们需要将它添加到堆中。否则，我们只返回三角形，这样面就可以链接到扩展多面体中的其他面。
 	//ML: if the triangle is valid(not degenerate and within lower and upper bound), we need to add it into the heap. Otherwise, we just return
 	//the triangle so that the facet can be linked to other facets in the expanded polytope.
 	Facet* EPA::addFacet(const PxU32 i0, const PxU32 i1, const PxU32 i2, const Ps::aos::FloatVArg upper)
@@ -223,7 +224,11 @@ namespace Gu
 				//ML: if the point is above the facet, the facet has an reflex edge, which will make the polytope concave. Therefore, we need to 
 				//remove this facet and make sure the expanded polytope is convex.
 				const FloatV pointPlaneDist = f->getPlaneDist(w, aBuf, bBuf);
-				
+				/*
+				 * 点在平面上面(和法向量同一侧时)，这样最终组成的闵可夫斯基差集(Minkowski Difference)多边形就是凹的
+				 * 所以一点出现的新的support在平面的法线方向(法线的起点是origin出来的), 那最终的闵可夫斯基差集(Minkowski Difference)多边形就是凹的;
+				 * 所以这里需要把这个平面删除组成一个新的平面
+				 */
 				if(FAllGrtr(zero, pointPlaneDist))
 				{
 					//ML: facet isn't visible from w (we don't have a reflex edge), this facet will be on the boundary and part of the new polytope so that
@@ -306,12 +311,17 @@ namespace Gu
 	{
 		numVerts = 3;
 
+		// 这是两个一样的三角形 但是边的方向相反; 012是顺时针 102是逆时针 
 		Facet * PX_RESTRICT f0 = addFacet(0, 1, 2, upperBound);
 		Facet * PX_RESTRICT f1 = addFacet(1, 0, 2, upperBound);
 
 		if(heap.empty())
 			return false;
 
+		// edge0_dege1 顶点0.顶点1组成一个边
+		// 0_0 0.1 1.0
+		// 1_2 1.2 2.1
+		// 2_1 2.0 0.2
 		f0->link(0, f1, 0);
 		f0->link(1, f1, 2);
 		f0->link(2, f1, 1);
