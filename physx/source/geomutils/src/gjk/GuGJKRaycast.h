@@ -103,7 +103,8 @@ namespace Gu
 
 		const FloatV minMargin = FMin(a.ConvexA::getSweepMargin(), b.ConvexB::getSweepMargin());
 		const FloatV eps1 = FMul(minMargin, FLoad(0.1f));
-		const FloatV inflationPlusEps(FAdd(eps1, inflation));
+		// 并且如果是圆形打多边形的话 就会将圆形和多边形调换个位置;并且调换射线方向;使其变成多边形打圆形 如果是圆形打圆形的话就不需要gjk算法了 有另外的更快速简单的算法
+		const FloatV inflationPlusEps(FAdd(eps1, inflation));// 如果是圆形的话 inflation就是其半径 如果是多边形的话inflation就是0
 		const FloatV eps2 = FMul(eps1, eps1);
 
 		const FloatV inflation2 = FMul(inflationPlusEps, inflationPlusEps);
@@ -119,6 +120,7 @@ namespace Gu
 		BoolV bNotTerminated = FIsGrtr(sDist, eps2);
 		BoolV bNotDegenerated = bTrue;
 
+		// 这个值只有在射线被延长的时候才会被赋值
 		Vec3V nor = v;
 		
 		while(BAllEqTTTT(bNotTerminated))
@@ -136,6 +138,9 @@ namespace Gu
 			//calculate the support point
 			support = V3Sub(supportA, supportB);
 			const Vec3V w = V3Neg(support);
+			//V3Dot(vNorm, w)计算出来的是support距离原点的距离;如果a是圆形的话,是用中心点再计算的
+			// support=a(a可能是圆形)-b; 如果是圆形的话那就还需要减去其半径才是真正的距离原点的距离
+			// 这里假设a的圆心和b的最远的点没有相交(a-b还是大于0);但是如果a取圆的边的话和b的最远的点就会相交; 所以这里要可能的让其小于0;所有这里要减
 			const FloatV vw = FSub(V3Dot(vNorm, w), inflationPlusEps);
 			if(FAllGrtr(vw, zero)) // false: convex intersect  true: not intersect check extend cast
 			{
@@ -199,7 +204,7 @@ namespace Gu
 						Q[1]=V3Sub(A[1], b1);
 						Q[2]=V3Sub(A[2], b2);
 
-						// 重新求 supportB
+						// 重新求 supportB supportB这次被延长了 x距离
 						supportB = V3Add(x, b.ConvexB::support(nvNorm));
 						support = V3Sub(supportA, supportB);
 						minDist = maxDist;// 这个方法是要求最小长度;因为b已经被重新延长过了  所以最小长度可能是不正确的 将其置为最大值重新计算
@@ -220,25 +225,27 @@ namespace Gu
 			sDist = V3Dot(clos, clos); // 求出和原点的位置平方
 			
 			bNotDegenerated = FIsGrtr(minDist, sDist);// true : 最小长度需要变化 false:最小长度不需要变化
-			// 最小长度 > 0 & 最小长度是否需要变化
-			// 也就是说 最小长度<=0 或者 最小长度不需要变化的时候 while就结束了
+			// 最小长度 > inflation2 & 最小长度是否需要变化
+			// 也就是说 最小长度<=inflation2 或者 最小长度不需要变化的时候 while就结束了
 			bNotTerminated = BAnd(FIsGrtr(sDist, inflation2), bNotDegenerated);
 		}
 
-		
+
+		// Margin 是否是半径;
 		const BoolV aQuadratic = a.isMarginEqRadius();
 		//ML:if the Minkowski sum of two objects are too close to the original(eps2 > sDist), we can't take v because we will lose lots of precision. Therefore, we will take
 		//previous configuration's normal which should give us a reasonable approximation. This effectively means that, when we do a sweep with inflation, we always keep v because
 		//the shapes converge separated. If we do a sweep without inflation, we will usually use the previous configuration's normal.
 		// 最近点和原点距离>0 && 最小长度还需要变化(就是这一次的 v是有效的) 就取v 否则就取nor 因为要是最近点就是原点那这个v基本上也就是0
 		nor = V3Sel(BAnd(FIsGrtr(sDist, eps2), bNotDegenerated), v, nor);
-		nor = V3Neg(V3NormalizeSafe(nor, V3Zero()));
+		nor = V3Neg(V3NormalizeSafe(nor, V3Zero()));// 如果nor的长度<=0就返回zero
 		normal = nor;
 		lambda = _lambda;
 		
 		const Vec3V closestP = V3Sel(bNotDegenerated, clos, preClos);
 		Vec3V closA = zeroV, closB = zeroV;
 		getClosestPoint(Q, A, B, closestP, closA, closB, size);
+		// 如果margin是半径的话那最终的最近点就需要-margin值
 		closestA = V3Sel(aQuadratic, V3NegScaleSub(nor, a.getMargin(), closA), closA);  
 		
 		return true;
